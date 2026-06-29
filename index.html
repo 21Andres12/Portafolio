@@ -1,0 +1,3672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio Digital — IF7200 Métodos Cuantitativos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="header-icon">📘</div>
+  <div class="header-text">
+    <h1>Portafolio Digital de Aprendizaje</h1>
+    <p>IF7200 · Métodos Cuantitativos para la Toma de Decisiones · UCR Sede del Caribe · I-2026</p>
+  </div>
+</header>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="nav-item active" data-topic="inicio">
+      <span class="nav-num nav-home">⌂</span>
+      Inicio
+    </div>
+    <div class="nav-label">Temas</div>
+    <div class="nav-item" data-topic="tema1">
+      <span class="nav-num">1</span>
+      Transporte y Asignación
+    </div>
+    <div class="nav-group">Tema 3 · Redes</div>
+    <div class="nav-item" data-topic="tema3">
+      <span class="nav-num">3</span> Modelos de Redes
+    </div>
+    <div class="nav-group">Tema 2 · Programación</div>
+    <div class="nav-item sub" data-topic="tema21">
+      <span class="nav-num wide">2.1</span> Programación Entera
+    </div>
+    <div class="nav-item sub" data-topic="tema22">
+      <span class="nav-num wide">2.2</span> Prog. por Metas
+    </div>
+    <div class="nav-item sub" data-topic="tema23">
+      <span class="nav-num wide">2.3</span> Prog. No Lineal
+    </div>
+    <div class="nav-group">Tema 4 · Simulación</div>
+    <div class="nav-item" data-topic="tema4">
+      <span class="nav-num">4</span> Monte Carlo
+    </div>
+    <div class="nav-group">Tema 5 · Markov</div>
+    <div class="nav-item" data-topic="tema5">
+      <span class="nav-num">5</span> Cadenas de Markov
+    </div>
+    <div class="nav-group">Tema 6 · Control</div>
+    <div class="nav-item" data-topic="tema6">
+      <span class="nav-num">6</span> Control Estadístico
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         INICIO — PORTADA
+    ══════════════════════════════════════════ -->
+    <div id="inicio" class="topic-panel active">
+
+      <!-- Hero -->
+      <div class="portada-hero">
+        <div class="portada-ucr-badge">Universidad de Costa Rica · Sede del Caribe</div>
+        <div class="portada-title">Portafolio Digital de Aprendizaje</div>
+        <div class="portada-course">IF7200 · Métodos Cuantitativos para la Toma de Decisiones</div>
+        <div class="portada-divider"></div>
+        <div class="portada-student">
+          <div class="portada-avatar">SA</div>
+          <div class="portada-info">
+            <div class="portada-name">Steven Alvarado Guzmán</div>
+            <div class="portada-carnet">Carné: C30333</div>
+          </div>
+        </div>
+        <div class="portada-meta">
+          <span>Profesora: Michelle Jiménez Coronado</span>
+          <span>·</span>
+          <span>I Semestre 2026</span>
+        </div>
+      </div>
+
+      <!-- Índice de temas -->
+      <div class="portada-index-label">Contenido del Portafolio</div>
+      <div class="portada-grid">
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema1]').click()">
+          <div class="portada-tema-num">1</div>
+          <h4>Transporte y Asignación</h4>
+          <p>Modelo de transporte (Vogel + Salto de Piedra) y asignación con Método Húngaro. Maximización de ganancias logísticas en Limón.</p>
+        </div>
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema21]').click()">
+          <div class="portada-tema-num">2</div>
+          <h4>Programación Matemática</h4>
+          <p>Programación entera, por metas y no lineal. Resolución de problemas de optimización con restricciones complejas.</p>
+        </div>
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema3]').click()">
+          <div class="portada-tema-num">3</div>
+          <h4>Modelos de Redes</h4>
+          <p>Ruta más corta con Dijkstra y árbol de expansión mínima con Kruskal. Optimización de redes logísticas.</p>
+        </div>
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema4]').click()">
+          <div class="portada-tema-num">4</div>
+          <h4>Simulación Monte Carlo</h4>
+          <p>Modelado estocástico mediante números aleatorios para análisis de sistemas logísticos portuarios.</p>
+        </div>
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema5]').click()">
+          <div class="portada-tema-num">5</div>
+          <h4>Cadenas de Markov</h4>
+          <p>Análisis de procesos estocásticos con matrices de transición para modelar estados futuros.</p>
+        </div>
+
+        <div class="portada-tema-card" onclick="document.querySelector('[data-topic=tema6]').click()">
+          <div class="portada-tema-num">6</div>
+          <h4>Control Estadístico</h4>
+          <p>Cartas de control para monitoreo de procesos, análisis de variabilidad e identificación de causas especiales.</p>
+        </div>
+
+      </div>
+
+      <div class="portada-footer">
+        <strong>Curso:</strong> IF7200 Métodos Cuantitativos para la Toma de Decisiones &nbsp;·&nbsp;
+        <strong>Carrera:</strong> Informática Empresarial &nbsp;·&nbsp;
+        <strong>Año:</strong> 2026
+      </div>
+
+    </div><!-- /inicio -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 1: MODELOS DE TRANSPORTE Y ASIGNACIÓN
+    ══════════════════════════════════════════ -->
+    <div id="tema1" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 1</div>
+        <h2>Modelos de Transporte y Asignación en Investigación de Operaciones</h2>
+        <p>Exposición del grupo: Alejandro Zuñiga · Deymer Jiménez · Henry González · Jordi Mendoza</p>
+      </div>
+
+      <!-- INNER TABS -->
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t1-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t1-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t1-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🚚</span> ¿Qué es un Modelo de Transporte?</h3>
+          <p>
+            Un modelo de transporte es una herramienta de investigación de operaciones que permite
+            determinar <strong>cuántas unidades enviar desde cada punto de origen hacia cada punto de destino</strong>,
+            respetando las capacidades de oferta y los requerimientos de demanda, con el objetivo de
+            optimizar (minimizar costos o maximizar ganancias) la función objetivo total.
+          </p>
+          <p style="margin-top:10px">
+            A diferencia de la programación lineal general, este modelo aprovecha la estructura
+            especial de la red origen-destino para resolverse de forma algorítmica y eficiente.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📊</span> Tipos de Modelos de Transporte</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Minimización</h4>
+              <p>Busca reducir el costo, tiempo o distancia total del traslado de bienes entre orígenes y destinos.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Maximización</h4>
+              <p>Busca obtener la mayor ganancia, utilidad o beneficio posible al distribuir los recursos disponibles.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Modelo Balanceado</h4>
+              <p>La oferta total es igual a la demanda total. No se requieren filas ni columnas ficticias. Se puede aplicar el algoritmo directamente.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Modelo Desbalanceado</h4>
+              <p>La oferta y la demanda difieren. Se agrega una <em>fila ficticia</em> (si demanda &gt; oferta) o una <em>columna ficticia</em> (si oferta &gt; demanda) con costos cero para equilibrar el sistema.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚖️</span> Transporte vs. Asignación: Dos Enfoques del Mismo Desafío Logístico</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Modelo de Transporte</h4>
+              <p>Distribuye bienes desde múltiples orígenes hacia múltiples destinos. Las capacidades de oferta y demanda son variables. El objetivo clásico es minimizar el costo total de envío.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Modelo de Asignación</h4>
+              <p>Es un caso especial del transporte donde la oferta y la demanda son exactamente 1 en cada nodo. Se aplica para asignaciones 1:1 (por ejemplo, un trabajador a una tarea), buscando minimizar el costo o tiempo total.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚙️</span> El Motor de Optimización: De la Aproximación a la Perfección</h3>
+          <p>Para resolver estos modelos se sigue un proceso de dos fases:</p>
+          <div class="concept-grid" style="margin-top:14px">
+            <div class="concept-card">
+              <h4>Fase 1 — Aproximación de Vogel</h4>
+              <p>
+                Método heurístico basado en penalizaciones. Para cada fila y columna se calcula
+                la diferencia entre los dos costos más bajos (o ganancias más altas). Se asigna
+                el máximo posible a la celda óptima de la fila/columna con mayor penalización.
+                Produce una solución básica de alta calidad como punto de partida.
+              </p>
+            </div>
+            <div class="concept-card">
+              <h4>Fase 2 — Salto de Piedra en Piedra</h4>
+              <p>
+                Prueba matemática de optimalidad. Para cada celda vacía de la solución de Vogel
+                se traza un circuito cerrado alternando signos (+, −, +, −). Si ningún circuito
+                mejora el objetivo, la solución es óptima. Si alguno lo mejora (Δ &gt; 0 en
+                maximización), se realinea la distribución.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🔄</span> Resolución del Modelo de Asignación (Método Húngaro Adaptado)</h3>
+          <p>Cuando el problema es de maximización en una matriz de asignación, se sigue este procedimiento:</p>
+          <ol style="margin-top:10px">
+            <li>Tomar el <strong>valor máximo</strong> de toda la matriz y restarlo con cada celda para obtener una matriz de costos de oportunidad.</li>
+            <li>Para cada fila, restar el <strong>mínimo de la fila</strong> a todas sus celdas.</li>
+            <li>Para cada columna, restar el <strong>mínimo de la columna</strong> a todas sus celdas.</li>
+            <li>Seleccionar las celdas en <strong>cero</strong> como las asignaciones óptimas y calcular la función objetivo usando los valores originales.</li>
+          </ol>
+          <div class="formula-box" style="margin-top:14px">
+            <strong>Función objetivo (ejemplo):</strong><br>
+            Z = Σ(valor original de cada celda asignada) = máximo impacto total
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> Los modelos de transporte y asignación son herramientas
+          poderosas para la toma de decisiones logísticas. Su valor radica en que transforman un
+          problema de distribución complejo en un algoritmo estructurado que garantiza la solución
+          óptima. La clave está en identificar correctamente el tipo de modelo (minimización o
+          maximización, balanceado o no), aplicar Vogel para obtener una buena solución inicial
+          y verificar su optimalidad con el método de Salto de Piedra.
+        </div>
+
+      </div><!-- /t1-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t1-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Caso de Contextualización — Distribución Logística en Limón</h3>
+          <p>
+            Una empresa distribuidora recibe mercancía en Moín y la almacena en <strong>3 bodegas (orígenes)</strong>.
+            Debe abastecer <strong>4 centros de distribución (destinos)</strong>. La matriz indica la
+            <strong>ganancia en miles de ₡</strong> por tonelada enviada. Objetivo: <strong>MAXIMIZAR</strong> la ganancia total.
+          </p>
+          <div style="display:flex; gap:28px; flex-wrap:wrap; margin-top:16px;">
+            <div>
+              <p style="font-weight:700; color:var(--green-dark); margin-bottom:8px;">Orígenes (Bodegas)</p>
+              <span class="pill">🏭 O1 Moín: 120 ton</span>
+              <span class="pill">🏭 O2 Cieneguita: 100 ton</span>
+              <span class="pill">🏭 O3 Liverpool: 80 ton</span>
+              <br><span class="pill" style="margin-top:6px; background:#e0e8df">Total oferta: 300 ton</span>
+            </div>
+            <div>
+              <p style="font-weight:700; color:var(--green-dark); margin-bottom:8px;">Destinos (Centros)</p>
+              <span class="pill">📦 D1 Limón Centro: 70 ton</span>
+              <span class="pill">📦 D2 Siquirres: 90 ton</span>
+              <span class="pill">📦 D3 Guápiles: 80 ton</span>
+              <span class="pill">📦 D4 Talamanca: 60 ton</span>
+              <br><span class="pill" style="margin-top:6px; background:#e0e8df">Total demanda: 300 ton</span>
+            </div>
+          </div>
+          <div class="result-box" style="margin-top:14px">
+            <div class="result-title">Verificación de balance</div>
+            Oferta total (120 + 100 + 80) = Demanda total (70 + 90 + 80 + 60) = <strong>300</strong>
+            → <strong>Modelo Balanceado ✔</strong> (no se requieren filas ni columnas ficticias)
+          </div>
+        </div>
+
+        <p style="font-weight:700; color:var(--green-dark); font-size:.95rem; margin-bottom:16px;">
+          Parte A: Modelo de Transporte (Maximización — Vogel + Salto de Piedra)
+        </p>
+
+        <!-- PASO 1 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Modelo Matemático</h4>
+          </div>
+          <div class="step-body">
+            <p><strong>Variable de decisión:</strong> X<sub>ij</sub> = toneladas enviadas desde la bodega <em>i</em> hacia el destino <em>j</em>.</p>
+            <div class="formula-box" style="margin-top:12px">
+              <strong>Función objetivo (maximizar ganancia total en miles de ₡):</strong><br>
+              Max Z = 16X<sub>11</sub> + 11X<sub>12</sub> + 8X<sub>13</sub> + 5X<sub>14</sub>
+                    + 15X<sub>21</sub> + 12X<sub>22</sub> + 9X<sub>23</sub> + 6X<sub>24</sub>
+                    + 14X<sub>31</sub> + 13X<sub>32</sub> + 10X<sub>33</sub> + 7X<sub>34</sub>
+            </div>
+            <div class="tbl-wrap" style="margin-top:14px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Origen / Destino</th>
+                    <th>D1 Limón C.</th><th>D2 Siquirres</th>
+                    <th>D3 Guápiles</th><th>D4 Talamanca</th><th>Oferta</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">O1 Moín</td><td>16</td><td>11</td><td>8</td><td>5</td><td>120</td></tr>
+                  <tr><td class="origin">O2 Cieneguita</td><td>15</td><td>12</td><td>9</td><td>6</td><td>100</td></tr>
+                  <tr><td class="origin">O3 Liverpool</td><td>14</td><td>13</td><td>10</td><td>7</td><td>80</td></tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">70</td><td class="demand-row">90</td>
+                    <td class="demand-row">80</td><td class="demand-row">60</td><td class="demand-row">300</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:10px"><strong>Restricciones de oferta:</strong> X<sub>11</sub>+X<sub>12</sub>+X<sub>13</sub>+X<sub>14</sub>=120 &nbsp;|&nbsp; X<sub>21</sub>+X<sub>22</sub>+X<sub>23</sub>+X<sub>24</sub>=100 &nbsp;|&nbsp; X<sub>31</sub>+X<sub>32</sub>+X<sub>33</sub>+X<sub>34</sub>=80</p>
+            <p style="margin-top:6px"><strong>Restricciones de demanda:</strong> X<sub>11</sub>+X<sub>21</sub>+X<sub>31</sub>=70 &nbsp;|&nbsp; X<sub>12</sub>+X<sub>22</sub>+X<sub>32</sub>=90 &nbsp;|&nbsp; X<sub>13</sub>+X<sub>23</sub>+X<sub>33</sub>=80 &nbsp;|&nbsp; X<sub>14</sub>+X<sub>24</sub>+X<sub>34</sub>=60</p>
+          </div>
+        </div>
+
+        <!-- PASO 2 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Conversión a Matriz de Costo de Oportunidad</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              El Método de Vogel trabaja con penalizaciones de minimización. Como este problema es de
+              <strong>maximización</strong>, se convierte la matriz restando cada ganancia del valor máximo global (16):
+            </p>
+            <div class="formula-box" style="margin-top:10px">
+              <strong>Costo de oportunidad = 16 − ganancia de la celda</strong><br>
+              Ejemplo: O1 → D2 = 16 − 11 = <strong>5</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Origen / Destino</th>
+                    <th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>Oferta</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">O1 Moín</td>
+                    <td class="highlight">0</td><td>5</td><td>8</td><td>11</td><td>120</td>
+                  </tr>
+                  <tr><td class="origin">O2 Cieneguita</td><td>1</td><td>4</td><td>7</td><td>10</td><td>100</td></tr>
+                  <tr><td class="origin">O3 Liverpool</td><td>2</td><td>3</td><td>6</td><td>9</td><td>80</td></tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">70</td><td class="demand-row">90</td>
+                    <td class="demand-row">80</td><td class="demand-row">60</td><td class="demand-row">300</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 3 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Método de Vogel — Iteración 1</h4>
+          </div>
+          <div class="step-body">
+            <p>Penalizaciones (diferencia entre los dos costos de oportunidad más bajos de cada fila/columna):</p>
+            <ul>
+              <li><strong>Filas:</strong> O1 = 5−0 = <strong>5</strong> &nbsp;·&nbsp; O2 = 4−1 = 3 &nbsp;·&nbsp; O3 = 3−2 = 1</li>
+              <li><strong>Columnas:</strong> D1 = 1 &nbsp;·&nbsp; D2 = 1 &nbsp;·&nbsp; D3 = 1 &nbsp;·&nbsp; D4 = 1</li>
+            </ul>
+            <p style="margin-top:10px">
+              Mayor penalización = <strong>5 (fila O1)</strong>. Celda de menor costo en O1 → D1 (costo 0).
+              Se asigna min(120, 70) = <strong>70 ton</strong>.
+            </p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Origen / Destino</th><th>D1</th><th>D2</th><th>D3</th><th>D4</th><th>Oferta</th><th class="penalty">Penal.</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">O1 Moín</td>
+                    <td class="assigned">70→(0)</td><td>5</td><td>8</td><td>11</td>
+                    <td>120→50</td><td class="penalty-val">5 ✔</td>
+                  </tr>
+                  <tr><td class="origin">O2 Cieneguita</td><td>1</td><td>4</td><td>7</td><td>10</td><td>100</td><td class="penalty-val">3</td></tr>
+                  <tr><td class="origin">O3 Liverpool</td><td>2</td><td>3</td><td>6</td><td>9</td><td>80</td><td class="penalty-val">1</td></tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">70→0</td><td class="demand-row">90</td>
+                    <td class="demand-row">80</td><td class="demand-row">60</td>
+                    <td class="demand-row">—</td><td class="demand-row">—</td>
+                  </tr>
+                  <tr><td class="origin">Penal.</td><td class="penalty-val">1</td><td class="penalty-val">1</td><td class="penalty-val">1</td><td class="penalty-val">1</td><td>—</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box">
+              <div class="result-title">Resultado Iteración 1</div>
+              O1 Moín → D1 Limón Centro = <strong>70 ton</strong>. D1 satisfecho. Oferta restante O1: <strong>50 ton</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 4 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Método de Vogel — Iteración 2</h4>
+          </div>
+          <div class="step-body">
+            <p>Se elimina D1. Nuevas penalizaciones: O1=8−5=3 · O2=7−4=3 · O3=6−3=<strong>3</strong>. Columnas: D2=1 · D3=1 · D4=1.</p>
+            <p style="margin-top:8px">Empate en 3. Menor costo disponible = O3–D2 (costo 3). Se asigna min(80, 90) = <strong>80 ton</strong>.</p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Origen / Destino</th><th>D2</th><th>D3</th><th>D4</th><th>Oferta</th><th class="penalty">Penal.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">O1 Moín</td><td>5</td><td>8</td><td>11</td><td>50</td><td class="penalty-val">3</td></tr>
+                  <tr><td class="origin">O2 Cieneguita</td><td>4</td><td>7</td><td>10</td><td>100</td><td class="penalty-val">3</td></tr>
+                  <tr>
+                    <td class="origin">O3 Liverpool</td>
+                    <td class="assigned">80→(3)</td><td>6</td><td>9</td><td>80→0</td><td class="penalty-val">3 ✔</td>
+                  </tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">90→10</td><td class="demand-row">80</td>
+                    <td class="demand-row">60</td><td class="demand-row">—</td><td class="demand-row">—</td>
+                  </tr>
+                  <tr><td class="origin">Penal.</td><td class="penalty-val">1</td><td class="penalty-val">1</td><td class="penalty-val">1</td><td>—</td><td>—</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box">
+              <div class="result-title">Resultado Iteración 2</div>
+              O3 Liverpool → D2 Siquirres = <strong>80 ton</strong>. O3 agotado. D2 queda con <strong>10 ton</strong> pendientes.
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 5 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Método de Vogel — Iteración 3</h4>
+          </div>
+          <div class="step-body">
+            <p>Se elimina O3. Penalizaciones: O1=8−5=3 · O2=7−4=3. Columnas: D2=1 · D3=1 · D4=1.</p>
+            <p style="margin-top:8px">Empate en 3. Menor costo = O2–D2 (costo 4). Se asigna min(100, 10) = <strong>10 ton</strong>.</p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Origen / Destino</th><th>D2</th><th>D3</th><th>D4</th><th>Oferta</th><th class="penalty">Penal.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">O1 Moín</td><td>5</td><td>8</td><td>11</td><td>50</td><td class="penalty-val">3</td></tr>
+                  <tr>
+                    <td class="origin">O2 Cieneguita</td>
+                    <td class="assigned">10→(4)</td><td>7</td><td>10</td><td>100→90</td><td class="penalty-val">3 ✔</td>
+                  </tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">10→0</td><td class="demand-row">80</td>
+                    <td class="demand-row">60</td><td class="demand-row">—</td><td class="demand-row">—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box">
+              <div class="result-title">Resultado Iteración 3</div>
+              O2 Cieneguita → D2 Siquirres = <strong>10 ton</strong>. D2 satisfecho. Oferta restante O2: <strong>90 ton</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 6 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Método de Vogel — Iteraciones 4 y 5</h4>
+          </div>
+          <div class="step-body">
+            <p><strong>Iteración 4</strong> (se elimina D2): O1=11−8=3 · O2=10−7=3. Cols: D3=1 · D4=1. Empate en 3. Menor costo = O2–D3 (costo 7). Se asigna min(90, 80) = <strong>80 ton</strong>.</p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr><th>Origen / Destino</th><th>D3</th><th>D4</th><th>Oferta</th><th class="penalty">Penal.</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">O1 Moín</td><td>8</td><td>11</td><td>50</td><td class="penalty-val">3</td></tr>
+                  <tr>
+                    <td class="origin">O2 Cieneguita</td>
+                    <td class="assigned">80→(7)</td><td>10</td><td>90→10</td><td class="penalty-val">3 ✔</td>
+                  </tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">80→0</td><td class="demand-row">60</td><td class="demand-row">—</td><td class="demand-row">—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:14px"><strong>Iteración 5</strong> (solo queda D4): Se asignan las cantidades restantes directamente a D4:</p>
+            <ul style="margin-top:6px">
+              <li>O2 Cieneguita → D4 Talamanca: <strong>10 ton</strong> (agota O2)</li>
+              <li>O1 Moín → D4 Talamanca: <strong>50 ton</strong> (agota O1 y satisface D4)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- PASO 7 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">7</div>
+            <h4>Solución Inicial de Vogel y Cálculo de Z</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Origen / Destino</th>
+                    <th>D1 Limón C.</th><th>D2 Siquirres</th>
+                    <th>D3 Guápiles</th><th>D4 Talamanca</th><th>Oferta</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">O1 Moín</td>
+                    <td class="assigned">70</td><td>—</td><td>—</td><td class="assigned">50</td><td>120</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">O2 Cieneguita</td>
+                    <td>—</td><td class="assigned">10</td><td class="assigned">80</td><td class="assigned">10</td><td>100</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">O3 Liverpool</td>
+                    <td>—</td><td class="assigned">80</td><td>—</td><td>—</td><td>80</td>
+                  </tr>
+                  <tr>
+                    <td class="origin demand-row">Demanda</td>
+                    <td class="demand-row">70</td><td class="demand-row">90</td>
+                    <td class="demand-row">80</td><td class="demand-row">60</td><td class="demand-row">300</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-box" style="margin-top:14px">
+              <strong>Ganancia total (con la matriz original de ganancias):</strong><br><br>
+              Z = 16(70) + 5(50) + 12(10) + 9(80) + 6(10) + 13(80)<br>
+              Z = 1,120 + 250 + 120 + 720 + 60 + 1,040<br>
+              <strong>Z = 3,310 miles de ₡ → ₡3,310,000 de ganancia total</strong>
+            </div>
+            <p style="margin-top:10px; font-size:.82rem; color:var(--text-muted)">
+              <em>Verificación: m + n − 1 = 3 + 4 − 1 = 6 celdas ocupadas. Se cuentan exactamente 6 asignaciones. ✔</em>
+            </p>
+          </div>
+        </div>
+
+        <!-- PASO 8 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">8</div>
+            <h4>Verificación de Optimalidad — Salto de Piedra en Piedra</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Para cada celda vacía se forma un circuito cerrado saltando solo por celdas ocupadas,
+              alternando + y −. En <strong>maximización</strong>: si Δ &gt; 0 conviene reasignar; si todos los Δ ≤ 0 la solución es <strong>ÓPTIMA</strong>.
+            </p>
+            <div class="tbl-wrap" style="margin-top:14px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Celda vacía</th>
+                    <th>Circuito cerrado (+ / −)</th>
+                    <th>Cálculo Δ</th>
+                    <th>Δ</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>X<sub>12</sub> (O1–D2)</td>
+                    <td>+X<sub>12</sub> −X<sub>14</sub> +X<sub>24</sub> −X<sub>22</sub></td>
+                    <td>+11 −5 +6 −12</td>
+                    <td><strong>0</strong></td>
+                  </tr>
+                  <tr>
+                    <td>X<sub>13</sub> (O1–D3)</td>
+                    <td>+X<sub>13</sub> −X<sub>14</sub> +X<sub>24</sub> −X<sub>23</sub></td>
+                    <td>+8 −5 +6 −9</td>
+                    <td><strong>0</strong></td>
+                  </tr>
+                  <tr>
+                    <td>X<sub>21</sub> (O2–D1)</td>
+                    <td>+X<sub>21</sub> −X<sub>11</sub> +X<sub>14</sub> −X<sub>24</sub></td>
+                    <td>+15 −16 +5 −6</td>
+                    <td class="closed"><strong>−2</strong></td>
+                  </tr>
+                  <tr>
+                    <td>X<sub>31</sub> (O3–D1)</td>
+                    <td>+X<sub>31</sub> −X<sub>11</sub> +X<sub>14</sub> −X<sub>24</sub> +X<sub>22</sub> −X<sub>32</sub></td>
+                    <td>+14 −16 +5 −6 +12 −13</td>
+                    <td class="closed"><strong>−4</strong></td>
+                  </tr>
+                  <tr>
+                    <td>X<sub>33</sub> (O3–D3)</td>
+                    <td>+X<sub>33</sub> −X<sub>23</sub> +X<sub>22</sub> −X<sub>32</sub></td>
+                    <td>+10 −9 +12 −13</td>
+                    <td><strong>0</strong></td>
+                  </tr>
+                  <tr>
+                    <td>X<sub>34</sub> (O3–D4)</td>
+                    <td>+X<sub>34</sub> −X<sub>24</sub> +X<sub>22</sub> −X<sub>32</sub></td>
+                    <td>+7 −6 +12 −13</td>
+                    <td><strong>0</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:16px; border-color:var(--green-dark); background:var(--green-pale)">
+              <div class="result-title" style="color:var(--green-dark)">Conclusión — Solución Óptima</div>
+              Todos los Δ ≤ 0 → la solución de Vogel <strong>YA ES ÓPTIMA</strong>. Ganancia máxima: <strong>Z = ₡3,310,000</strong>.<br><br>
+              <em>Los Δ = 0 en X<sub>12</sub>, X<sub>13</sub>, X<sub>33</sub> y X<sub>34</sub> indican que existen soluciones
+              óptimas alternativas con la misma ganancia, lo que le da flexibilidad operativa a la empresa.</em>
+            </div>
+          </div>
+        </div>
+
+        <p style="font-weight:700; color:var(--green-dark); font-size:.95rem; margin:24px 0 16px;">
+          Parte B: Modelo de Asignación (Método Húngaro — Maximización)
+        </p>
+
+        <div class="card">
+          <h3><span class="icon">🚛</span> Datos del Modelo de Asignación</h3>
+          <p>
+            La empresa tiene <strong>4 camiones</strong> para cubrir <strong>4 rutas</strong>. Cada celda indica el rendimiento
+            del camión en esa ruta. Cada camión cubre una sola ruta. Objetivo: <strong>MAXIMIZAR</strong> el rendimiento total.
+          </p>
+          <div class="tbl-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr><th>Camión / Ruta</th><th>R1 Limón C.</th><th>R2 Siquirres</th><th>R3 Guápiles</th><th>R4 Talamanca</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="origin">Camión 1</td><td>90</td><td>75</td><td>70</td><td>60</td></tr>
+                <tr><td class="origin">Camión 2</td><td>80</td><td>88</td><td>82</td><td>74</td></tr>
+                <tr><td class="origin">Camión 3</td><td>70</td><td>78</td><td>92</td><td>85</td></tr>
+                <tr><td class="origin">Camión 4</td><td>75</td><td>80</td><td>86</td><td class="highlight">95</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- PASO 9 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">9</div>
+            <h4>Método Húngaro — Reducción de la Matriz</h4>
+          </div>
+          <div class="step-body">
+            <p><strong>Paso 1 — Costo de oportunidad.</strong> Se resta cada celda del valor máximo de la matriz (95):</p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead><tr><th>Camión / Ruta</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">Camión 1</td><td>5</td><td>20</td><td>25</td><td>35</td></tr>
+                  <tr><td class="origin">Camión 2</td><td>15</td><td>7</td><td>13</td><td>21</td></tr>
+                  <tr><td class="origin">Camión 3</td><td>25</td><td>17</td><td>3</td><td>10</td></tr>
+                  <tr><td class="origin">Camión 4</td><td>20</td><td>15</td><td>9</td><td>0</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:14px"><strong>Paso 2 — Reducción por filas.</strong> Mínimos: C1=5, C2=7, C3=3, C4=0. Se resta el mínimo de cada fila:</p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead><tr><th>Camión / Ruta</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">Camión 1</td><td class="highlight">0</td><td>15</td><td>20</td><td>30</td></tr>
+                  <tr><td class="origin">Camión 2</td><td>8</td><td class="highlight">0</td><td>6</td><td>14</td></tr>
+                  <tr><td class="origin">Camión 3</td><td>22</td><td>14</td><td class="highlight">0</td><td>7</td></tr>
+                  <tr><td class="origin">Camión 4</td><td>20</td><td>15</td><td>9</td><td class="highlight">0</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:12px"><strong>Paso 3 — Reducción por columnas.</strong> Mínimos de columna: R1=0, R2=0, R3=0, R4=0 → todos son 0, la matriz <strong>no cambia</strong>.</p>
+          </div>
+        </div>
+
+        <!-- PASO 10 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">10</div>
+            <h4>Método Húngaro — Asignación Óptima</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Hay un cero independiente en cada fila y columna: C1–R1, C2–R2, C3–R3, C4–R4.
+              Se necesitan <strong>4 líneas = n = 4</strong> → la solución es <strong>óptima directamente</strong>.
+            </p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Camión / Ruta</th><th>R1</th><th>R2</th><th>R3</th><th>R4</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">Camión 1</td><td class="assigned">[0]</td><td>15</td><td>20</td><td>30</td></tr>
+                  <tr><td class="origin">Camión 2</td><td>8</td><td class="assigned">[0]</td><td>6</td><td>14</td></tr>
+                  <tr><td class="origin">Camión 3</td><td>22</td><td>14</td><td class="assigned">[0]</td><td>7</td></tr>
+                  <tr><td class="origin">Camión 4</td><td>20</td><td>15</td><td>9</td><td class="assigned">[0]</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:14px"><strong>Rendimiento total (valores originales):</strong></p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead><tr><th>Camión</th><th>Ruta asignada</th><th>Rendimiento</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">Camión 1</td><td>R1 Limón Centro</td><td>90</td></tr>
+                  <tr><td class="origin">Camión 2</td><td>R2 Siquirres</td><td>88</td></tr>
+                  <tr><td class="origin">Camión 3</td><td>R3 Guápiles</td><td>92</td></tr>
+                  <tr><td class="origin">Camión 4</td><td>R4 Talamanca</td><td>95</td></tr>
+                  <tr>
+                    <td class="origin demand-row"><strong>TOTAL Z</strong></td>
+                    <td class="demand-row">—</td>
+                    <td class="demand-row"><strong>365</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-box" style="margin-top:14px">
+              Z = 90 + 88 + 92 + 95 = <strong>365 (rendimiento máximo total)</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-box" style="margin-top:8px; border-color:var(--green-dark); background:var(--green-pale)">
+          <div class="result-title" style="color:var(--green-dark)">Resumen de Resultados</div>
+          <strong>Transporte (Vogel + Salto de Piedra):</strong> Ganancia máxima Z = <strong>₡3,310,000</strong> · Óptima, con soluciones alternativas<br>
+          Distribución: Moín→Limón C. 70 ton · Moín→Talamanca 50 ton · Cieneguita→Siquirres 10 ton · Cieneguita→Guápiles 80 ton · Cieneguita→Talamanca 10 ton · Liverpool→Siquirres 80 ton<br><br>
+          <strong>Asignación (Método Húngaro):</strong> Rendimiento máximo Z = <strong>365</strong><br>
+          Camión 1→Limón Centro · Camión 2→Siquirres · Camión 3→Guápiles · Camión 4→Talamanca
+        </div>
+
+      </div><!-- /t1-ejercicio -->
+
+    </div><!-- /tema1 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 3: MODELOS DE REDES
+    ══════════════════════════════════════════ -->
+    <div id="tema3" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 3</div>
+        <h2>Modelos de Redes: Ruta Más Corta y Árbol de Expansión Mínima</h2>
+        <p>Algoritmos de Dijkstra y Kruskal para optimizar la conectividad y el tránsito en redes logísticas</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t3-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t3-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t3-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🌐</span> ¿Qué son los Modelos de Redes?</h3>
+          <p>
+            Un modelo de redes representa un sistema de conexiones como un <strong>grafo G = (N, A)</strong>,
+            donde cada componente tiene un papel matemático preciso:
+          </p>
+          <div class="concept-grid" style="margin-top:12px">
+            <div class="concept-card">
+              <h4>Nodos (N)</h4>
+              <p>Puntos geográficos o lógicos clave: origen, destinos intermedios y destino final. Ejemplos: puertos, ciudades, almacenes, intersecciones viales.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Arcos (A)</h4>
+              <p>Conexiones entre pares de nodos. Cada arco (i, j) tiene un peso asociado cᵢⱼ que puede representar distancia, tiempo, costo o capacidad.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Red dirigida</h4>
+              <p>El flujo solo puede ir en una dirección por cada arco. Modela calles de un solo sentido o tuberías con dirección fija.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Red no dirigida</h4>
+              <p>Los arcos son bidireccionales: se puede viajar en ambos sentidos. Representa carreteras, redes eléctricas o conexiones de fibra óptica.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚖️</span> Las Tres Técnicas Fundamentales</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Técnica</th>
+                  <th>Pregunta que responde</th>
+                  <th>Objetivo</th>
+                  <th>Algoritmo típico</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="origin"><strong>Árbol de Expansión Mínima</strong></td>
+                  <td>"¿Cómo conecto todos los nodos gastando lo mínimo?"</td>
+                  <td>Conectar TODOS los nodos al menor costo total de construcción</td>
+                  <td>Kruskal / Prim</td>
+                </tr>
+                <tr>
+                  <td class="origin"><strong>Flujo Máximo</strong></td>
+                  <td>"¿Cuánto puedo enviar como máximo?"</td>
+                  <td>Maximizar el volumen que fluye entre origen y destino, respetando capacidades</td>
+                  <td>Ford-Fulkerson</td>
+                </tr>
+                <tr>
+                  <td class="origin"><strong>Ruta Más Corta</strong></td>
+                  <td>"¿Cuál es el mejor camino entre dos puntos?"</td>
+                  <td>Minimizar distancia, tiempo o costo entre un origen y un destino específicos</td>
+                  <td>Dijkstra</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🗺️</span> Algoritmo de Dijkstra (Ruta Más Corta)</h3>
+          <p>
+            El algoritmo de Dijkstra resuelve el problema de la ruta más corta desde un nodo origen
+            hacia todos los demás nodos de la red. Se basa en el <strong>método de etiquetado iterativo</strong>:
+          </p>
+          <ol style="margin-top:12px">
+            <li>
+              <strong>Inicialización:</strong> asignar etiqueta permanente <em>[0, —]</em> al nodo origen.
+              Todos los demás nodos reciben etiqueta temporal <em>[∞]</em>.
+            </li>
+            <li>
+              <strong>Propagación:</strong> para cada nodo adyacente al último nodo permanente, calcular
+              la etiqueta temporal: d[j] = d[i] + cᵢⱼ. Si esta distancia es menor que la actual, actualizar.
+            </li>
+            <li>
+              <strong>Selección:</strong> de todos los nodos con etiqueta temporal, elegir el de
+              <em>menor distancia acumulada</em> y convertirlo en permanente.
+            </li>
+            <li>
+              <strong>Repetir</strong> pasos 2 y 3 hasta que el nodo destino reciba etiqueta permanente.
+            </li>
+            <li>
+              <strong>Rastreo:</strong> reconstruir la ruta óptima siguiendo hacia atrás las etiquetas permanentes.
+            </li>
+          </ol>
+          <div class="formula-box" style="margin-top:14px">
+            <strong>Propiedad clave:</strong> una vez que un nodo recibe etiqueta permanente, su
+            distancia es definitiva y no puede ser mejorada por ningún camino alternativo.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🌲</span> Algoritmo de Kruskal (Árbol de Expansión Mínima)</h3>
+          <p>
+            El Árbol de Expansión Mínima (AEM) es el subconjunto de arcos que conecta los <em>n</em>
+            nodos de la red usando exactamente <em>n − 1</em> arcos, sin formar ciclos y minimizando
+            la suma total de pesos. El algoritmo de Kruskal lo construye con una estrategia voraz:
+          </p>
+          <ol style="margin-top:12px">
+            <li><strong>Ordenar</strong> todos los arcos de menor a mayor peso (o distancia).</li>
+            <li>
+              <strong>Seleccionar</strong> el arco de menor peso que <em>no forme un ciclo</em> con
+              los arcos ya elegidos (se usa la estructura de conjuntos disjuntos para detectar ciclos).
+            </li>
+            <li><strong>Agregar</strong> ese arco al árbol en construcción.</li>
+            <li>
+              <strong>Repetir</strong> pasos 2 y 3 hasta agregar exactamente <em>n − 1</em> arcos.
+              En ese momento todos los nodos están conectados.
+            </li>
+          </ol>
+          <div class="formula-box" style="margin-top:14px">
+            <strong>Diferencia clave con la Ruta Más Corta:</strong> el AEM conecta TODOS los nodos
+            (infraestructura total), mientras que Dijkstra busca el camino óptimo entre solo dos nodos
+            específicos (tránsito puntual).
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">∑</span> Formulación Matemática (Ruta Más Corta como PL)</h3>
+          <p>El problema de la ruta más corta puede plantearse como un modelo de programación lineal binaria:</p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Variable de decisión:</strong><br>
+            xᵢⱼ = 1 si el arco (i, j) se incluye en la ruta; 0 en caso contrario<br><br>
+            <strong>Función objetivo:</strong><br>
+            Minimizar Z = Σ cᵢⱼ · xᵢⱼ   para todo (i, j) ∈ A<br><br>
+            <strong>Restricciones de balance de flujo:</strong><br>
+            Σ xᵢⱼ − Σ xₖᵢ = +1  si i es el origen<br>
+            Σ xᵢⱼ − Σ xₖᵢ =  0  si i es un nodo intermedio<br>
+            Σ xᵢⱼ − Σ xₖᵢ = −1  si i es el destino<br><br>
+            <strong>No negatividad e integralidad:</strong> xᵢⱼ ∈ {0, 1}
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> Los modelos de redes transforman problemas de
+          infraestructura y logística en grafos matemáticos. La Ruta Más Corta (Dijkstra) optimiza
+          el tránsito puntual de un origen a un destino; el Árbol de Expansión Mínima (Kruskal)
+          diseña la red de menor costo que mantiene todos los nodos comunicados. Ambos son
+          complementarios: uno responde "cómo viajar eficientemente", el otro "cómo construir
+          eficientemente".
+        </div>
+
+      </div><!-- /t3-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t3-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Ejercicio — Optimización de Rutas Logísticas (Puerto Limón → San José)</h3>
+          <p>
+            Una empresa de transporte debe enviar mercancía desde el
+            <strong>Puerto de Limón (A)</strong> hasta el <strong>Centro de Distribución en San José (F)</strong>.
+            La red cuenta con 6 nodos y 10 conexiones bidireccionales. Los números representan
+            la distancia en kilómetros entre cada punto.
+          </p>
+          <p style="margin-top:10px"><strong>Objetivo:</strong> resolver el problema con dos técnicas distintas:</p>
+          <ul style="margin-top:6px">
+            <li><strong>Parte 1 — Ruta Más Corta:</strong> camino más eficiente de A a F.</li>
+            <li><strong>Parte 2 — Árbol de Expansión Mínima:</strong> red que conecta todos los nodos al menor costo total.</li>
+          </ul>
+
+          <!-- Red base (todas las aristas) -->
+          <div class="network-wrap" style="margin-top:18px">
+            <svg viewBox="0 0 555 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:555px;font-family:'Segoe UI',sans-serif">
+              <!-- A-B 7 --><line x1="70" y1="190" x2="215" y2="80" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="128" y="122" text-anchor="middle" font-size="12" fill="#777" font-weight="600">7</text>
+              <!-- A-C 5 --><line x1="70" y1="190" x2="295" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="182" y="180" text-anchor="middle" font-size="12" fill="#777" font-weight="600">5</text>
+              <!-- A-D 6 --><line x1="70" y1="190" x2="215" y2="300" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="128" y="256" text-anchor="middle" font-size="12" fill="#777" font-weight="600">6</text>
+              <!-- B-C 2 --><line x1="215" y1="80" x2="295" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="262" y="122" text-anchor="middle" font-size="12" fill="#777" font-weight="600">2</text>
+              <!-- B-E 4 --><line x1="215" y1="80" x2="395" y2="80" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="305" y="68" text-anchor="middle" font-size="12" fill="#777" font-weight="600">4</text>
+              <!-- C-E 6 --><line x1="295" y1="190" x2="395" y2="80" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="352" y="122" text-anchor="middle" font-size="12" fill="#777" font-weight="600">6</text>
+              <!-- C-F 4 --><line x1="295" y1="190" x2="470" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="382" y="180" text-anchor="middle" font-size="12" fill="#777" font-weight="600">4</text>
+              <!-- D-C 3 --><line x1="215" y1="300" x2="295" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="248" y="258" text-anchor="middle" font-size="12" fill="#777" font-weight="600">3</text>
+              <!-- D-F 8 --><line x1="215" y1="300" x2="470" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="343" y="265" text-anchor="middle" font-size="12" fill="#777" font-weight="600">8</text>
+              <!-- E-F 3 --><line x1="395" y1="80" x2="470" y2="190" stroke="#c0d0be" stroke-width="2.5"/>
+              <text x="440" y="122" text-anchor="middle" font-size="12" fill="#777" font-weight="600">3</text>
+              <!-- Nodes -->
+              <circle cx="70" cy="190" r="24" fill="#3d5c3b" stroke="#fff" stroke-width="2.5"/>
+              <text x="70" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">A</text>
+              <text x="70" y="226" text-anchor="middle" fill="#3d5c3b" font-size="9.5" font-weight="600">Pto. Limón</text>
+              <circle cx="215" cy="80" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+              <text x="215" y="85" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">B</text>
+              <circle cx="295" cy="190" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+              <text x="295" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">C</text>
+              <circle cx="215" cy="300" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+              <text x="215" y="305" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">D</text>
+              <circle cx="395" cy="80" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+              <text x="395" y="85" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">E</text>
+              <circle cx="470" cy="190" r="24" fill="#c8922a" stroke="#fff" stroke-width="2.5"/>
+              <text x="470" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">F</text>
+              <text x="470" y="226" text-anchor="middle" fill="#c8922a" font-size="9.5" font-weight="600">San José</text>
+            </svg>
+            <p class="network-caption">Red completa — 6 nodos, 10 arcos bidireccionales (distancias en km)</p>
+          </div>
+
+          <div class="tbl-wrap" style="margin-top:4px">
+            <table>
+              <thead><tr><th>Conexión</th><th>km</th><th>Conexión</th><th>km</th><th>Conexión</th><th>km</th></tr></thead>
+              <tbody>
+                <tr><td>A – B</td><td>7</td><td>B – E</td><td>4</td><td>C – F</td><td>4</td></tr>
+                <tr><td>A – C</td><td>5</td><td>C – E</td><td>6</td><td>D – F</td><td>8</td></tr>
+                <tr><td>A – D</td><td>6</td><td>B – C</td><td>2</td><td>E – F</td><td>3</td></tr>
+                <tr><td>D – C</td><td>3</td><td colspan="4"></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- =========================================
+             PARTE 1 — RUTA MÁS CORTA (Dijkstra)
+        ========================================= -->
+        <div class="part-label">Parte 1 — Ruta Más Corta (Algoritmo de Dijkstra)</div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Inicialización — Etiqueta permanente en el Origen</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Se asigna al nodo <strong>A</strong> una etiqueta permanente de distancia
+              <strong>0 km</strong> (punto de partida). Todos los demás nodos comienzan con
+              distancia temporal ∞ (desconocida).
+            </p>
+            <p style="margin-top:10px">Desde A se pueden alcanzar directamente tres nodos:</p>
+            <ul>
+              <li>A → B: 7 km</li>
+              <li>A → C: 5 km</li>
+              <li>A → D: 6 km</li>
+            </ul>
+            <p style="margin-top:10px">
+              El nodo con menor etiqueta temporal es <strong>C (5 km)</strong>. Pasa a ser permanente.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Propagación Iterativa — Tabla de Distancias Acumuladas</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              En cada iteración el nodo con menor distancia temporal se hace permanente (en negritas)
+              y se actualizan los nodos adyacentes. Si la nueva ruta supera o iguala la distancia
+              ya registrada, no se modifica.
+            </p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Iter.</th><th>Nodo permanente</th>
+                    <th>d(A)</th><th>d(B)</th><th>d(C)</th><th>d(D)</th><th>d(E)</th><th>d(F)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Inicio</td><td class="origin">A</td>
+                    <td class="assigned"><strong>0</strong></td><td>7</td><td>5</td><td>6</td><td>∞</td><td>∞</td>
+                  </tr>
+                  <tr>
+                    <td>1</td><td class="origin">C</td>
+                    <td class="assigned"><strong>0</strong></td><td>7</td><td class="assigned"><strong>5</strong></td><td>6</td><td>11</td><td>9</td>
+                  </tr>
+                  <tr>
+                    <td>2</td><td class="origin">D</td>
+                    <td class="assigned"><strong>0</strong></td><td>7</td><td class="assigned"><strong>5</strong></td><td class="assigned"><strong>6</strong></td><td>11</td><td>9</td>
+                  </tr>
+                  <tr>
+                    <td>3</td><td class="origin">B</td>
+                    <td class="assigned"><strong>0</strong></td><td class="assigned"><strong>7</strong></td><td class="assigned"><strong>5</strong></td><td class="assigned"><strong>6</strong></td><td>11</td><td>9</td>
+                  </tr>
+                  <tr>
+                    <td>4</td><td class="origin highlight">F ← Destino</td>
+                    <td class="assigned"><strong>0</strong></td><td class="assigned"><strong>7</strong></td><td class="assigned"><strong>5</strong></td><td class="assigned"><strong>6</strong></td><td>11</td><td class="highlight"><strong>9 ✔</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:10px; font-size:.85rem; color:var(--text-muted)">
+              <em>En la Iteración 1 (C permanente): d(B)=min(7, 5+2)=7 sin cambio; d(D)=min(6, 5+3)=6 sin cambio; d(E)=5+6=11 nuevo; d(F)=5+4=9 nuevo.
+              En Iteración 2 (D permanente): d(F)=min(9, 6+8)=9 sin cambio. En Iteración 3 (B permanente): d(E)=min(11, 7+4)=11 sin cambio.</em>
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Rastreo de la Ruta Óptima y Verificación de Alternativas</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Al recibir F su etiqueta permanente (9 km), se reconstruye la ruta hacia atrás:
+              F llegó desde C (5 + 4 = 9), C llegó desde A (0 + 5 = 5).
+            </p>
+            <p style="margin-top:10px; font-weight:600; color:var(--green-dark)">Comparación de las tres rutas posibles:</p>
+            <ul style="margin-top:8px">
+              <li>A → C → F: 5 + 4 = <strong>9 km</strong> ✔ (mínimo)</li>
+              <li>A → D → F: 6 + 8 = 14 km ✗</li>
+              <li>A → B → E → F: 7 + 4 + 3 = 14 km ✗</li>
+            </ul>
+
+            <!-- Red con ruta más corta resaltada -->
+            <div class="network-wrap" style="margin-top:16px">
+              <svg viewBox="0 0 555 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:555px;font-family:'Segoe UI',sans-serif">
+                <!-- Arcos no usados (grises) -->
+                <line x1="70" y1="190" x2="215" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="128" y="122" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">7</text>
+                <line x1="70" y1="190" x2="215" y2="300" stroke="#ddd" stroke-width="2"/>
+                <text x="128" y="256" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">6</text>
+                <line x1="215" y1="80" x2="295" y2="190" stroke="#ddd" stroke-width="2"/>
+                <text x="262" y="122" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">2</text>
+                <line x1="215" y1="80" x2="395" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="305" y="68" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">4</text>
+                <line x1="295" y1="190" x2="395" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="352" y="122" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">6</text>
+                <line x1="215" y1="300" x2="295" y2="190" stroke="#ddd" stroke-width="2"/>
+                <text x="248" y="258" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">3</text>
+                <line x1="215" y1="300" x2="470" y2="190" stroke="#ddd" stroke-width="2"/>
+                <text x="343" y="265" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">8</text>
+                <line x1="395" y1="80" x2="470" y2="190" stroke="#ddd" stroke-width="2"/>
+                <text x="440" y="122" text-anchor="middle" font-size="12" fill="#bbb" font-weight="600">3</text>
+                <!-- Arcos de la ruta óptima A→C→F (ámbar grueso) -->
+                <line x1="70" y1="190" x2="295" y2="190" stroke="#c8922a" stroke-width="5"/>
+                <text x="182" y="178" text-anchor="middle" font-size="13" fill="#c8922a" font-weight="700">5 km</text>
+                <line x1="295" y1="190" x2="470" y2="190" stroke="#c8922a" stroke-width="5"/>
+                <text x="382" y="178" text-anchor="middle" font-size="13" fill="#c8922a" font-weight="700">4 km</text>
+                <!-- Nodos -->
+                <circle cx="70" cy="190" r="24" fill="#c8922a" stroke="#fff" stroke-width="2.5"/>
+                <text x="70" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">A</text>
+                <text x="70" y="226" text-anchor="middle" fill="#c8922a" font-size="9.5" font-weight="600">Origen</text>
+                <circle cx="215" cy="80" r="22" fill="#ccc" stroke="#fff" stroke-width="2"/>
+                <text x="215" y="85" text-anchor="middle" fill="#888" font-size="15" font-weight="700">B</text>
+                <circle cx="295" cy="190" r="22" fill="#c8922a" stroke="#fff" stroke-width="2"/>
+                <text x="295" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">C</text>
+                <circle cx="215" cy="300" r="22" fill="#ccc" stroke="#fff" stroke-width="2"/>
+                <text x="215" y="305" text-anchor="middle" fill="#888" font-size="15" font-weight="700">D</text>
+                <circle cx="395" cy="80" r="22" fill="#ccc" stroke="#fff" stroke-width="2"/>
+                <text x="395" y="85" text-anchor="middle" fill="#888" font-size="15" font-weight="700">E</text>
+                <circle cx="470" cy="190" r="24" fill="#3d5c3b" stroke="#fff" stroke-width="2.5"/>
+                <text x="470" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">F</text>
+                <text x="470" y="226" text-anchor="middle" fill="#3d5c3b" font-size="9.5" font-weight="600">Destino</text>
+              </svg>
+              <p class="network-caption">Ruta óptima resaltada: A → C → F (9 km)</p>
+            </div>
+
+            <div class="result-box" style="margin-top:4px">
+              <div class="result-title">Conclusión Parte 1 — Ruta Más Corta</div>
+              Ruta óptima: <strong>A → C → F</strong><br>
+              Distancia total mínima: <strong>9 km</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- =========================================
+             PARTE 2 — ÁRBOL DE EXPANSIÓN MÍNIMA (Kruskal)
+        ========================================= -->
+        <div class="part-label">Parte 2 — Árbol de Expansión Mínima (Algoritmo de Kruskal)</div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Ordenamiento de Todos los Arcos de Menor a Mayor</h4>
+          </div>
+          <div class="step-body">
+            <p>El primer paso de Kruskal es listar todos los arcos ordenados por peso ascendente:</p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Orden</th><th>Arco</th><th>Distancia (km)</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td><strong>B – C</strong></td><td>2</td></tr>
+                  <tr><td>2</td><td><strong>C – D</strong></td><td>3</td></tr>
+                  <tr><td>3</td><td><strong>E – F</strong></td><td>3</td></tr>
+                  <tr><td>4</td><td>B – E</td><td>4</td></tr>
+                  <tr><td>5</td><td><strong>C – F</strong></td><td>4</td></tr>
+                  <tr><td>6</td><td><strong>A – C</strong></td><td>5</td></tr>
+                  <tr><td>7</td><td>A – D</td><td>6</td></tr>
+                  <tr><td>8</td><td>C – E</td><td>6</td></tr>
+                  <tr><td>9</td><td>A – B</td><td>7</td></tr>
+                  <tr><td>10</td><td>D – F</td><td>8</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Construcción del Árbol — Iteraciones de Kruskal</h4>
+          </div>
+          <div class="step-body">
+            <p>Se añade cada arco si no genera un ciclo con los ya seleccionados:</p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Iteración</th><th>Arco candidato</th><th>km</th><th>¿Forma ciclo?</th><th>Decisión</th><th>Acumulado</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td><td><strong>B – C</strong></td><td>2</td><td>No (nodos aislados)</td>
+                    <td class="assigned">✔ Se agrega</td><td>2 km</td>
+                  </tr>
+                  <tr>
+                    <td>2</td><td><strong>C – D</strong></td><td>3</td><td>No (D no conectado)</td>
+                    <td class="assigned">✔ Se agrega</td><td>5 km</td>
+                  </tr>
+                  <tr>
+                    <td>3</td><td><strong>E – F</strong></td><td>3</td><td>No (E y F aislados)</td>
+                    <td class="assigned">✔ Se agrega</td><td>8 km</td>
+                  </tr>
+                  <tr>
+                    <td>4</td><td>B – E</td><td>4</td><td>No (une grupos distintos)</td>
+                    <td class="penalty-val">Se pospone</td><td>8 km</td>
+                  </tr>
+                  <tr>
+                    <td>5</td><td><strong>C – F</strong></td><td>4</td><td>No (une {B,C,D} con {E,F})</td>
+                    <td class="assigned">✔ Se agrega</td><td>12 km</td>
+                  </tr>
+                  <tr>
+                    <td>—</td><td>B – E</td><td>4</td><td>Sí (B y E ya en mismo árbol)</td>
+                    <td class="closed">✗ Se descarta</td><td>—</td>
+                  </tr>
+                  <tr>
+                    <td>6</td><td><strong>A – C</strong></td><td>5</td><td>No (A aún aislado)</td>
+                    <td class="assigned">✔ Se agrega</td><td>17 km</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:10px; font-size:.85rem; color:var(--text-muted)">
+              <em>Con 6 nodos se necesitan exactamente n−1 = 5 arcos. Al agregar A–C se completa el árbol: todos los nodos conectados, sin ciclos.</em>
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Árbol de Expansión Mínima — Resultado Final</h4>
+          </div>
+          <div class="step-body">
+
+            <!-- Red AEM resaltada -->
+            <div class="network-wrap">
+              <svg viewBox="0 0 555 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:555px;font-family:'Segoe UI',sans-serif">
+                <!-- Arcos NO incluidos en AEM (grises) -->
+                <line x1="70" y1="190" x2="215" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="128" y="122" text-anchor="middle" font-size="12" fill="#bbb">7</text>
+                <line x1="70" y1="190" x2="215" y2="300" stroke="#ddd" stroke-width="2"/>
+                <text x="128" y="256" text-anchor="middle" font-size="12" fill="#bbb">6</text>
+                <line x1="215" y1="80" x2="395" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="305" y="68" text-anchor="middle" font-size="12" fill="#bbb">4</text>
+                <line x1="295" y1="190" x2="395" y2="80" stroke="#ddd" stroke-width="2"/>
+                <text x="352" y="122" text-anchor="middle" font-size="12" fill="#bbb">6</text>
+                <line x1="215" y1="300" x2="470" y2="190" stroke="#ddd" stroke-width="2"/>
+                <text x="343" y="265" text-anchor="middle" font-size="12" fill="#bbb">8</text>
+                <!-- Arcos del AEM (verde oscuro grueso) -->
+                <!-- B-C 2 -->
+                <line x1="215" y1="80" x2="295" y2="190" stroke="#3d5c3b" stroke-width="5"/>
+                <text x="262" y="120" text-anchor="middle" font-size="12" fill="#3d5c3b" font-weight="700">2</text>
+                <!-- C-D 3 -->
+                <line x1="215" y1="300" x2="295" y2="190" stroke="#3d5c3b" stroke-width="5"/>
+                <text x="248" y="257" text-anchor="middle" font-size="12" fill="#3d5c3b" font-weight="700">3</text>
+                <!-- E-F 3 -->
+                <line x1="395" y1="80" x2="470" y2="190" stroke="#3d5c3b" stroke-width="5"/>
+                <text x="440" y="120" text-anchor="middle" font-size="12" fill="#3d5c3b" font-weight="700">3</text>
+                <!-- C-F 4 -->
+                <line x1="295" y1="190" x2="470" y2="190" stroke="#3d5c3b" stroke-width="5"/>
+                <text x="382" y="178" text-anchor="middle" font-size="12" fill="#3d5c3b" font-weight="700">4</text>
+                <!-- A-C 5 -->
+                <line x1="70" y1="190" x2="295" y2="190" stroke="#3d5c3b" stroke-width="5"/>
+                <text x="182" y="178" text-anchor="middle" font-size="12" fill="#3d5c3b" font-weight="700">5</text>
+                <!-- Nodos -->
+                <circle cx="70" cy="190" r="24" fill="#3d5c3b" stroke="#fff" stroke-width="2.5"/>
+                <text x="70" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">A</text>
+                <text x="70" y="226" text-anchor="middle" fill="#3d5c3b" font-size="9.5" font-weight="600">Pto. Limón</text>
+                <circle cx="215" cy="80" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+                <text x="215" y="85" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">B</text>
+                <circle cx="295" cy="190" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+                <text x="295" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">C</text>
+                <circle cx="215" cy="300" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+                <text x="215" y="305" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">D</text>
+                <circle cx="395" cy="80" r="22" fill="#5a7a57" stroke="#fff" stroke-width="2"/>
+                <text x="395" y="85" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">E</text>
+                <circle cx="470" cy="190" r="24" fill="#c8922a" stroke="#fff" stroke-width="2.5"/>
+                <text x="470" y="195" text-anchor="middle" fill="#fff" font-size="15" font-weight="700">F</text>
+                <text x="470" y="226" text-anchor="middle" fill="#c8922a" font-size="9.5" font-weight="600">San José</text>
+              </svg>
+              <p class="network-caption">Árbol de Expansión Mínima: arcos seleccionados (verde) — 5 conexiones para 6 nodos</p>
+            </div>
+
+            <div class="result-box" style="margin-top:4px">
+              <div class="result-title">Conclusión Parte 2 — Árbol de Expansión Mínima</div>
+              Arcos construidos: <strong>B–C · C–D · E–F · C–F · A–C</strong><br>
+              Distancia total del árbol: <strong>2 + 3 + 3 + 4 + 5 = 17 km</strong><br>
+              Todos los 6 nodos conectados · Sin ciclos · n−1 = 5 arcos ✔
+            </div>
+
+            <div class="callout" style="margin-top:16px">
+              <strong>Comparación de ambas técnicas en este ejercicio:</strong><br><br>
+              La <strong>Ruta Más Corta</strong> (9 km: A→C→F) responde "¿cuál es el camino más
+              rápido para enviar un cargamento hoy?" — solo importan los dos extremos.<br><br>
+              El <strong>Árbol de Expansión Mínima</strong> (17 km total) responde "¿qué
+              infraestructura vial mínima necesito construir para que todos los puntos de la red
+              queden comunicados entre sí?" — importa la conectividad total, no un solo trayecto.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /t3-ejercicio -->
+    </div><!-- /tema3 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 2.1: PROGRAMACIÓN ENTERA
+    ══════════════════════════════════════════ -->
+    <div id="tema21" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 2.1</div>
+        <h2>Programación Entera</h2>
+        <p>Optimización con restricción de integralidad: variables de decisión que solo pueden tomar valores enteros</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t21-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t21-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t21-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🔢</span> ¿Qué es la Programación Entera?</h3>
+          <p>
+            La Programación Entera (PE) es una extensión de la Programación Lineal en la que se exige
+            que algunas o todas las variables de decisión tomen valores enteros (sin decimales). Esta
+            condición adicional responde a la naturaleza discreta de muchos problemas reales: no se
+            pueden producir 2.7 vehículos, contratar 5.3 personas ni abrir 0.8 sucursales.
+          </p>
+          <div class="concept-grid" style="margin-top:14px">
+            <div class="concept-card">
+              <h4>PE Pura</h4>
+              <p>Todas las variables deben ser enteras. Ejemplo: cuántos lotes completos producir de cada producto.</p>
+            </div>
+            <div class="concept-card">
+              <h4>PE Mixta</h4>
+              <p>Algunas variables son enteras y otras continuas. Combina decisiones discretas y continuas en un mismo modelo.</p>
+            </div>
+            <div class="concept-card">
+              <h4>PE Binaria (0-1)</h4>
+              <p>Las variables solo valen 0 o 1. Modela decisiones "sí/no": abrir o no una instalación, asignar o no un recurso.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Restricción de integralidad</h4>
+              <p>Se escribe como x₁, x₂ ∈ ℤ⁺ o "x₁, x₂ ≥ 0 y enteros". Convierte la región continua en un conjunto discreto de puntos.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚠️</span> ¿Por qué no basta con redondear la solución LP?</h3>
+          <p>
+            Una primera intuición es resolver el problema como PL (ignorando la restricción entera)
+            y redondear el resultado. Este enfoque es incorrecto por dos razones fundamentales:
+          </p>
+          <ul style="margin-top:10px">
+            <li><strong>Viola restricciones:</strong> redondear hacia arriba puede exceder la capacidad disponible y volver la solución infactible.</li>
+            <li><strong>Es subóptima:</strong> redondear hacia abajo conserva la factibilidad pero puede quedar lejos del óptimo entero real.</li>
+          </ul>
+          <div class="callout" style="margin-top:14px">
+            La región factible de un problema entero es un subconjunto discreto (puntos aislados en
+            la cuadrícula) dentro de la región convexa continua. El óptimo entero puede estar en el
+            interior de esa región, no en un vértice, y encontrarlo requiere métodos específicos.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🌳</span> Método de Ramificación y Acotamiento (Branch &amp; Bound)</h3>
+          <p>
+            Es el algoritmo más general para resolver problemas de PE. Realiza una exploración
+            inteligente del árbol de subproblemas:
+          </p>
+          <ol style="margin-top:10px">
+            <li><strong>Relajar:</strong> ignorar temporalmente la restricción entera y resolver como PL.</li>
+            <li><strong>Verificar:</strong> si la solución LP ya es entera en todas las variables requeridas → es el óptimo ✔.</li>
+            <li><strong>Ramificar:</strong> si alguna variable xᵢ* resulta fraccionaria (ej. xᵢ* = 4.3), crear dos subproblemas: xᵢ ≤ 4 y xᵢ ≥ 5.</li>
+            <li><strong>Acotar:</strong> la cota superior de cada subproblema es el valor de su relajación LP. Ramas cuya cota no supere la mejor solución entera encontrada se <strong>podan</strong>.</li>
+            <li><strong>Repetir</strong> hasta que todas las ramas estén resueltas o podadas.</li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📐</span> Enfoque Gráfico para Dos Variables</h3>
+          <p>
+            Cuando el problema tiene dos variables enteras se puede visualizar la solución graficando
+            la región factible y examinando los <strong>puntos de la cuadrícula entera</strong>
+            (lattice points) que queden dentro de esa región.
+          </p>
+          <ol style="margin-top:10px">
+            <li>Trazar las rectas frontera de cada restricción.</li>
+            <li>Identificar la región factible continua (polígono).</li>
+            <li>Calcular los vértices del polígono (intersecciones de pares de restricciones).</li>
+            <li>Si los vértices son enteros, evaluar Z en cada uno y elegir el mayor (Máx) o menor (Mín).</li>
+            <li>Si el vértice óptimo no es entero, buscar el punto de la cuadrícula más cercano dentro de la región que mejore Z.</li>
+          </ol>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> La Programación Entera transforma un modelo continuo
+          en un problema discreto. La clave está en no caer en la trampa del redondeo intuitivo y
+          aplicar métodos formales como Branch &amp; Bound o el análisis gráfico de puntos enteros.
+          Cuando el óptimo de la relajación LP ya es entero, automáticamente es también el óptimo
+          de la PE, sin necesidad de pasos adicionales.
+        </div>
+
+      </div><!-- /t21-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t21-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Ejercicio — Taller Textil (Programación Entera Pura)</h3>
+          <p>
+            Un taller textil confecciona dos prendas: <strong>camisas (x₁)</strong> y
+            <strong>pantalones (x₂)</strong>. Debe decidir cuántas unidades de cada prenda producir
+            esta semana para maximizar la ganancia, respetando tres restricciones de recursos.
+            Las cantidades deben ser enteras porque las prendas se confeccionan completas.
+          </p>
+          <div class="tbl-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr>
+                  <th>Recurso</th>
+                  <th>Por camisa (x₁)</th>
+                  <th>Por pantalón (x₂)</th>
+                  <th>Disponible</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="origin">Tela (metros)</td><td>1</td><td>2</td><td>10</td></tr>
+                <tr><td class="origin">Tiempo (horas)</td><td>2</td><td>1</td><td>11</td></tr>
+                <tr><td class="origin">Botones (cajas)</td><td>1</td><td>1</td><td>9</td></tr>
+                <tr><td class="origin">Ganancia por unidad</td><td>$60</td><td>$50</td><td>—</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Definición de Variables de Decisión</h4>
+          </div>
+          <div class="step-body">
+            <p>Se identifican las incógnitas que la empresa debe determinar:</p>
+            <div class="formula-box">
+              <strong>x₁</strong> = número de camisas a producir por semana (entero ≥ 0)<br>
+              <strong>x₂</strong> = número de pantalones a producir por semana (entero ≥ 0)
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Función Objetivo</h4>
+          </div>
+          <div class="step-body">
+            <p>Se busca maximizar la ganancia total. Cada camisa aporta $60 y cada pantalón $50:</p>
+            <div class="formula-box">
+              <strong>Máx Z = 60x₁ + 50x₂</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Planteamiento de Restricciones</h4>
+          </div>
+          <div class="step-body">
+            <p>Cada recurso disponible genera una restricción de desigualdad (lo utilizado ≤ lo disponible):</p>
+            <div class="formula-box">
+              <strong>Tela:</strong>          x₁ + 2x₂ ≤ 10<br>
+              <strong>Tiempo:</strong>        2x₁ + x₂ ≤ 11<br>
+              <strong>Botones:</strong>       x₁ + x₂  ≤ 9<br>
+              <strong>Integralidad:</strong>  x₁, x₂ ≥ 0 y enteros
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Conversión de Restricciones a Rectas (Método Gráfico)</h4>
+          </div>
+          <div class="step-body">
+            <p>Para trazar la región factible se convierte cada desigualdad en igualdad y se hallan dos puntos por recta:</p>
+            <ul>
+              <li><strong>R1 (tela):</strong> x₁ + 2x₂ = 10 → puntos (0, 5) y (10, 0)</li>
+              <li><strong>R2 (tiempo):</strong> 2x₁ + x₂ = 11 → puntos (0, 11) y (5.5, 0)</li>
+              <li><strong>R3 (botones):</strong> x₁ + x₂ = 9 → puntos (0, 9) y (9, 0)</li>
+            </ul>
+            <p style="margin-top:10px">
+              La región factible es el polígono donde las tres desigualdades se satisfacen simultáneamente,
+              incluyendo los ejes de no negatividad.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Cálculo del Vértice Clave: Intersección R1 ∩ R2</h4>
+          </div>
+          <div class="step-body">
+            <p>El vértice más relevante está en la intersección de tela y tiempo. Se resuelve el sistema:</p>
+            <div class="formula-box">
+              Sistema: {x₁ + 2x₂ = 10} y {2x₁ + x₂ = 11}<br><br>
+              De R2: x₂ = 11 − 2x₁<br>
+              Sustituyendo en R1: x₁ + 2(11 − 2x₁) = 10<br>
+              → x₁ + 22 − 4x₁ = 10<br>
+              → −3x₁ = −12<br>
+              → <strong>x₁ = 4</strong><br>
+              → x₂ = 11 − 2(4) = <strong>3</strong>
+            </div>
+            <p style="margin-top:10px">Verificación con R3: x₁ + x₂ = 4 + 3 = 7 ≤ 9 ✔</p>
+            <p style="margin-top:8px">El punto <strong>(4, 3) ya es entero</strong>, por lo que no se requiere ningún ajuste adicional de integralidad.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Evaluación de Z en los Vértices de la Región Factible</h4>
+          </div>
+          <div class="step-body">
+            <p>Se calcula la ganancia en cada vértice del polígono:</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Vértice (x₁, x₂)</th>
+                    <th>Cálculo Z = 60x₁ + 50x₂</th>
+                    <th>Resultado</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>(0, 0)</td><td>60(0) + 50(0)</td><td>$0</td></tr>
+                  <tr><td>(5.5, 0)</td><td>60(5.5) + 50(0)</td><td>$330</td></tr>
+                  <tr><td>(0, 5)</td><td>60(0) + 50(5)</td><td>$250</td></tr>
+                  <tr>
+                    <td class="highlight"><strong>(4, 3)</strong></td>
+                    <td class="highlight">60(4) + 50(3) = 240 + 150</td>
+                    <td class="highlight"><strong>$390 ✔</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:10px">El mayor valor corresponde al vértice <strong>(4, 3)</strong>.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">7</div>
+            <h4>Solución Óptima y Verificación de Recursos</h4>
+          </div>
+          <div class="step-body">
+            <div class="result-box">
+              <div class="result-title">Solución Óptima</div>
+              El taller debe producir <strong>4 camisas</strong> y <strong>3 pantalones</strong> por semana.<br>
+              Ganancia máxima: <strong>Z* = $390</strong>
+            </div>
+            <p style="margin-top:14px; font-weight:600">Verificación de restricciones en el punto (4, 3):</p>
+            <ul style="margin-top:8px">
+              <li><strong>Tela:</strong> 1(4) + 2(3) = 10 ≤ 10 ✔ — recurso agotado (cuello de botella)</li>
+              <li><strong>Tiempo:</strong> 2(4) + 1(3) = 11 ≤ 11 ✔ — recurso agotado (cuello de botella)</li>
+              <li><strong>Botones:</strong> 1(4) + 1(3) = 7 ≤ 9 ✔ — sobran 2 cajas (holgura = 2)</li>
+            </ul>
+            <p style="margin-top:12px">
+              La tela y el tiempo son los recursos limitantes: se utilizan completamente.
+              Los botones tienen holgura, lo que indica que hay capacidad sin usar en ese recurso.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /t21-ejercicio -->
+    </div><!-- /tema21 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 2.2: PROGRAMACIÓN POR METAS
+    ══════════════════════════════════════════ -->
+    <div id="tema22" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 2.2</div>
+        <h2>Programación por Metas</h2>
+        <p>Optimización multicriterio con prioridades jerárquicas y variables de desviación</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t22-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t22-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t22-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🎯</span> La Filosofía de Herbert Simon: Más Allá del Óptimo Único</h3>
+          <p>
+            Herbert Simon (Premio Nobel de Economía, 1978) cuestionó el paradigma de la optimización
+            clásica. En la práctica, las organizaciones no buscan maximizar una sola función objetivo:
+            enfrentan múltiples metas <em>conflictivas</em> con diferentes niveles de importancia.
+          </p>
+          <p style="margin-top:10px">
+            Su concepto de <strong>satisficing</strong> (satisfacer suficientemente) propone encontrar
+            la mejor solución bajo un orden de prioridades: satisfacer primero la meta más crítica,
+            luego la segunda y así sucesivamente, aceptando que metas de menor prioridad pueden no
+            cumplirse perfectamente si entran en conflicto con las superiores.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📐</span> Variables de Desviación: El Corazón del Modelo</h3>
+          <p>Para cada meta <em>i</em> con valor objetivo Rᵢ se definen dos variables de desviación:</p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>dᵢ⁻</strong> = desviación negativa (faltante): cuánto queda por debajo de la meta Rᵢ<br>
+            <strong>dᵢ⁺</strong> = desviación positiva (exceso): cuánto se supera la meta Rᵢ
+          </div>
+          <p style="margin-top:12px">La <strong>ecuación de meta</strong> transforma cada restricción en una igualdad exacta:</p>
+          <div class="formula-box">
+            [contribución de las variables de decisión] + dᵢ⁻ − dᵢ⁺ = Rᵢ
+          </div>
+          <p style="margin-top:10px">
+            En la solución óptima siempre ocurre la <strong>complementariedad</strong>: al menos una
+            de dᵢ⁻ y dᵢ⁺ será cero (no es posible quedar simultáneamente por debajo y por encima de
+            la misma meta).
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📊</span> Tipos de Metas y Desviación Indeseable</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tipo de meta</th>
+                  <th>Condición</th>
+                  <th>Desviación indeseable</th>
+                  <th>Interpretación</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="origin">Meta mínima (≥ R)</td>
+                  <td>Alcanzar al menos R</td>
+                  <td class="highlight">dᵢ⁻</td>
+                  <td>Quedarse corto es malo; superarla es aceptable</td>
+                </tr>
+                <tr>
+                  <td class="origin">Meta exacta (= R)</td>
+                  <td>Lograr exactamente R</td>
+                  <td class="highlight">dᵢ⁻ + dᵢ⁺</td>
+                  <td>Cualquier apartamiento (arriba o abajo) es indeseable</td>
+                </tr>
+                <tr>
+                  <td class="origin">Meta máxima (≤ R)</td>
+                  <td>No exceder R</td>
+                  <td class="highlight">dᵢ⁺</td>
+                  <td>Excederse es malo; quedarse por debajo es aceptable</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚖️</span> Función Objetivo Lexicográfica</h3>
+          <p>
+            La función objetivo de la PM es <strong>lexicográfica</strong>: las prioridades son
+            inconmensurables, no compensables entre sí.
+          </p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Min Z = P1(desviación₁) + P2(desviación₂) + P3(desviación₃)</strong>
+          </div>
+          <p style="margin-top:12px">La jerarquía funciona en cascada:</p>
+          <ol style="margin-top:8px">
+            <li>Primero se minimiza la desviación de <strong>P1</strong> sin importar el resto.</li>
+            <li>Luego, manteniendo P1 satisfecha, se minimiza la desviación de <strong>P2</strong>.</li>
+            <li>Por último, sin violar P1 ni P2, se minimiza la desviación de <strong>P3</strong>.</li>
+          </ol>
+          <p style="margin-top:10px">Una unidad de desviación en P1 siempre supera en gravedad a cualquier cantidad de desviación en P2 o P3.</p>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> La Programación por Metas es el puente entre la
+          optimización matemática y la realidad de las organizaciones. Al introducir variables de
+          desviación y una jerarquía de prioridades, permite modelar situaciones donde no existe un
+          único criterio de éxito. La solución no es el mejor escenario teórico, sino el mejor
+          escenario alcanzable dado el orden de importancia de las metas.
+        </div>
+
+      </div><!-- /t22-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t22-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Ejercicio — Panadería La Espiga Dorada S.A.</h3>
+          <p>
+            Una panadería artesanal en Grecia, Alajuela, produce dos líneas:
+            <strong>pan artesanal (x)</strong> y <strong>repostería fina (y)</strong>.
+            La gerencia tiene tres metas semanales en orden estricto de importancia.
+          </p>
+          <div class="tbl-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr><th>Prioridad</th><th>Meta</th><th>Condición</th><th>Valor objetivo</th><th>Desviación a minimizar</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="highlight"><strong>P1</strong></td><td>Rentabilidad financiera</td><td>Alcanzar</td><td>$2 200</td><td class="highlight">d1⁻</td></tr>
+                <tr><td class="highlight"><strong>P2</strong></td><td>Acuerdo laboral</td><td>Exactamente</td><td>160 horas</td><td class="highlight">d2⁻ + d2⁺</td></tr>
+                <tr><td class="highlight"><strong>P3</strong></td><td>Política ambiental</td><td>No exceder</td><td>300 kWh</td><td class="highlight">d3⁺</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="tbl-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr><th>Producto</th><th>Variable</th><th>Ganancia/lote</th><th>Horas/lote</th><th>Energía/lote</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="origin">Pan artesanal</td><td>x</td><td>$30</td><td>2 h</td><td>5 kWh</td></tr>
+                <tr><td class="origin">Repostería fina</td><td>y</td><td>$50</td><td>4 h</td><td>8 kWh</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Definición de Variables de Decisión</h4>
+          </div>
+          <div class="step-body">
+            <div class="formula-box">
+              <strong>x</strong> = lotes de pan artesanal a producir por semana<br>
+              <strong>y</strong> = lotes de repostería fina a producir por semana
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Restricciones Estructurales (perspectiva PL tradicional)</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Si el problema se abordara con PL clásica, los requerimientos serían restricciones rígidas.
+              En PM estas se convierten en <strong>metas blandas</strong> susceptibles de incumplimiento parcial:
+            </p>
+            <div class="formula-box">
+              Ganancia: 30x + 50y ≥ 2200<br>
+              Horas:     2x + 4y  = 160<br>
+              Energía:   5x + 8y  ≤ 300
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Definición de Variables de Desviación</h4>
+          </div>
+          <div class="step-body">
+            <p>Se crea un par de variables para cada meta:</p>
+            <ul>
+              <li><strong>d1⁻:</strong> dólares que faltan para alcanzar los $2 200</li>
+              <li><strong>d1⁺:</strong> dólares que exceden los $2 200</li>
+              <li><strong>d2⁻:</strong> horas que faltan para completar las 160 acordadas</li>
+              <li><strong>d2⁺:</strong> horas extra que superan las 160 acordadas</li>
+              <li><strong>d3⁻:</strong> kWh ahorrados por debajo del límite de 300 kWh</li>
+              <li><strong>d3⁺:</strong> kWh consumidos en exceso del límite de 300 kWh</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Transformación a Ecuaciones de Meta</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Cada restricción se convierte en una ecuación exacta incorporando las variables de
+              desviación, que absorben el faltante o el exceso:
+            </p>
+            <div class="formula-box">
+              <strong>Meta 1 — Ganancia ($2 200):</strong><br>
+              30x + 50y + d1⁻ − d1⁺ = 2200<br><br>
+              <strong>Meta 2 — Horas (= 160):</strong><br>
+              2x + 4y + d2⁻ − d2⁺ = 160<br><br>
+              <strong>Meta 3 — Energía (≤ 300 kWh):</strong><br>
+              5x + 8y + d3⁻ − d3⁺ = 300
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Función Objetivo Lexicográfica</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Se minimizan las desviaciones indeseables según su prioridad: d1⁻ para P1 (no llegar
+              al dinero), d2⁻ + d2⁺ para P2 (apartarse de las horas exactas), d3⁺ para P3 (exceder
+              el consumo energético):
+            </p>
+            <div class="formula-box">
+              <strong>Min Z = P1(d1⁻) + P2(d2⁻ + d2⁺) + P3(d3⁺)</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Solución Manual por Sustitución (P1 y P2 perfectas)</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Se asume que las dos metas más altas se cumplen perfectamente: d1⁻ = d1⁺ = d2⁻ = d2⁺ = 0.
+              Esto reduce el modelo a un sistema de dos ecuaciones con dos incógnitas:
+            </p>
+            <div class="formula-box">
+              Ecuación 1: 30x + 50y = 2200 → ÷10: <strong>3x + 5y = 220</strong><br>
+              Ecuación 2: 2x + 4y = 160 → ÷2: <strong>x + 2y = 80</strong><br><br>
+              Despejando x de la Ecuación 2: x = 80 − 2y<br>
+              Sustituyendo en Ecuación 1:<br>
+              3(80 − 2y) + 5y = 220 → 240 − 6y + 5y = 220 → −y = −20<br>
+              → <strong>y = 20</strong><br>
+              → x = 80 − 2(20) = <strong>x = 40</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">7</div>
+            <h4>Evaluación de las Tres Metas y Resultado Final</h4>
+          </div>
+          <div class="step-body">
+            <p>Con x = 40 lotes de pan y y = 20 lotes de repostería, se evalúa cada meta:</p>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead>
+                  <tr><th>Prioridad</th><th>Cálculo real</th><th>Objetivo</th><th>Desviación</th><th>Estado</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="highlight"><strong>P1</strong></td>
+                    <td>30(40)+50(20) = 1200+1000 = $2200</td>
+                    <td>$2200</td><td>d1⁻ = 0</td>
+                    <td class="assigned">✔ Cumplida</td>
+                  </tr>
+                  <tr>
+                    <td class="highlight"><strong>P2</strong></td>
+                    <td>2(40)+4(20) = 80+80 = 160 h</td>
+                    <td>160 h</td><td>d2⁻=d2⁺=0</td>
+                    <td class="assigned">✔ Cumplida</td>
+                  </tr>
+                  <tr>
+                    <td class="highlight"><strong>P3</strong></td>
+                    <td>5(40)+8(20) = 200+160 = 360 kWh</td>
+                    <td>≤300 kWh</td><td>d3⁺ = 60</td>
+                    <td class="penalty-val">✗ Exceso: 60 kWh</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:16px">
+              <div class="result-title">Solución Óptima del Modelo PM</div>
+              Producir <strong>40 lotes de pan artesanal</strong> y <strong>20 lotes de repostería fina</strong> por semana.<br><br>
+              La rentabilidad (P1) y el acuerdo laboral (P2) se satisfacen exactamente. La política
+              ambiental (P3) no puede cumplirse simultáneamente: se genera un exceso inevitable de
+              <strong>d3⁺ = 60 kWh</strong>. Este es el trade-off inherente al modelo de compromisos.<br><br>
+              <em>Verificado con QM for Windows: X1 = 40, X2 = 20, Priority 1 = 0, Priority 2 = 0, Priority 3 = 60.</em>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /t22-ejercicio -->
+    </div><!-- /tema22 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 2.3: PROGRAMACIÓN NO LINEAL
+    ══════════════════════════════════════════ -->
+    <div id="tema23" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 2.3</div>
+        <h2>Programación No Lineal</h2>
+        <p>Optimización cuando la función objetivo o las restricciones contienen términos no lineales</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t23-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t23-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t23-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">📈</span> ¿Qué es la Programación No Lineal?</h3>
+          <p>
+            Un modelo de Programación No Lineal (PNL) es aquel donde la función objetivo o al menos
+            una restricción contiene términos no lineales: cuadráticos (x²), productos cruzados (xy),
+            funciones exponenciales, logarítmicas o de otro tipo.
+          </p>
+          <p style="margin-top:10px">
+            Este fenómeno surge naturalmente cuando los mercados presentan <strong>rendimientos
+            decrecientes</strong>: al aumentar la producción, el precio cae y el costo marginal
+            sube. El beneficio ya no crece de forma constante, sino en forma de parábola.
+          </p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Ejemplo:</strong> Si el ingreso de un bien es (precio − cantidad) × cantidad = (40 − x)x<br>
+            Al expandir: Ingreso = 40x − x²<br>
+            Al restar costos (5x): <strong>Beneficio = 35x − x²</strong><br>
+            La presencia de −x² hace que la función sea una parábola, no una recta.
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🗻</span> Óptimos Locales vs. Óptimos Globales</h3>
+          <p>En la PL el óptimo siempre está en un vértice y es único. La PNL rompe esta garantía:</p>
+          <div class="concept-grid" style="margin-top:12px">
+            <div class="concept-card">
+              <h4>Óptimo Local</h4>
+              <p>Punto mejor que todos sus vecinos inmediatos, pero puede existir otro punto aún mejor en otra zona de la región factible.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Óptimo Global</h4>
+              <p>El mejor punto de toda la región factible. En funciones cóncavas (como −x²), cualquier óptimo local también es global.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Interior de la región</h4>
+              <p>A diferencia de la PL, el óptimo puede estar dentro de la región factible (no en un vértice), donde el gradiente se anula.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Función cóncava (Máx)</h4>
+              <p>La segunda derivada negativa garantiza que el punto crítico encontrado es un máximo global, no solo local.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">∂</span> Condición de Primer Orden: Derivadas Parciales</h3>
+          <p>
+            Para encontrar el punto crítico (candidato a óptimo) de una función multivariable
+            cuando ninguna restricción está activa, se igualan a cero todas las derivadas parciales:
+          </p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>∂Z/∂x₁ = 0</strong>  →  despeja x₁*<br>
+            <strong>∂Z/∂x₂ = 0</strong>  →  despeja x₂*<br><br>
+            Si el punto (x₁*, x₂*) satisface todas las restricciones, es el óptimo del problema completo.
+          </div>
+          <p style="margin-top:10px">
+            En funciones cuadráticas separables (sin términos xy cruzados), cada ecuación tiene
+            solo una variable y se resuelve de forma inmediata e independiente.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚙️</span> Condiciones KKT y Herramientas Computacionales</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Condiciones KKT (Karush-Kuhn-Tucker)</h4>
+              <p>
+                Condiciones necesarias de optimalidad para PNL con restricciones activas. Generalizan
+                el método de multiplicadores de Lagrange: el gradiente de Z debe ser combinación
+                lineal (con pesos no negativos) de los gradientes de las restricciones activas.
+              </p>
+            </div>
+            <div class="concept-card">
+              <h4>GRG Nonlinear (Excel Solver)</h4>
+              <p>
+                Algoritmo GRG (Gradiente Reducido Generalizado) incluido en Excel. Encuentra óptimos
+                locales desde un punto inicial. Para buscar el global se recomienda probar múltiples
+                puntos de inicio (opción "Multistart").
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> La PNL captura fenómenos económicos reales como
+          precios variables y costos marginales crecientes. Su resolución requiere derivadas parciales
+          en lugar del método simplex. Cuando las restricciones no están activas en el punto crítico,
+          ese punto es directamente la solución óptima del problema completo con restricciones.
+        </div>
+
+      </div><!-- /t23-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t23-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Ejercicio — Fábrica de Productos A y B</h3>
+          <p>
+            Una fábrica produce dos productos: <strong>A (x)</strong> y <strong>B (y)</strong>.
+            Los ingresos presentan rendimientos decrecientes por la elasticidad de la demanda.
+            Se desea maximizar el beneficio total sujeto a dos restricciones de capacidad.
+          </p>
+          <div class="tbl-wrap" style="margin-top:14px">
+            <table>
+              <thead>
+                <tr><th>Concepto</th><th>Producto A (x)</th><th>Producto B (y)</th></tr>
+              </thead>
+              <tbody>
+                <tr><td class="origin">Función de ingreso</td><td>40x − x²</td><td>50y − 2y²</td></tr>
+                <tr><td class="origin">Costo de producción</td><td>5x</td><td>8y</td></tr>
+                <tr><td class="origin">Beneficio neto</td><td>35x − x²</td><td>42y − 2y²</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Restricciones:</strong><br>
+            Horas de máquina: 2x + 3y ≤ 120<br>
+            Materia prima:    x + 2y  ≤ 80<br>
+            No negatividad:   x ≥ 0, y ≥ 0
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Formulación de la Función Objetivo</h4>
+          </div>
+          <div class="step-body">
+            <p>El beneficio total es la suma de los beneficios netos de ambos productos:</p>
+            <div class="formula-box">
+              Z(x, y) = (40x − x² − 5x) + (50y − 2y² − 8y)<br><br>
+              Simplificando:<br>
+              <strong>Z(x, y) = 35x − x² + 42y − 2y²</strong>
+            </div>
+            <p style="margin-top:10px">
+              La presencia de −x² y −2y² confirma la no linealidad. La función es cóncava
+              (segunda derivada negativa en ambas variables), lo que garantiza que el máximo
+              local encontrado es también el máximo global.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Separación y Cálculo de Derivadas Parciales</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Como la función no contiene términos cruzados (xy), se separa en dos funciones
+              independientes y se aplica la condición de primer orden:
+            </p>
+            <div class="formula-box">
+              f(x) = 35x − x²   →   <strong>∂Z/∂x = 35 − 2x</strong><br><br>
+              f(y) = 42y − 2y²  →   <strong>∂Z/∂y = 42 − 4y</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Igualación a Cero y Resolución</h4>
+          </div>
+          <div class="step-body">
+            <p>Se igualan las derivadas parciales a cero y se despeja cada variable de forma independiente:</p>
+            <div class="formula-box">
+              <strong>Para x:</strong><br>
+              35 − 2x = 0<br>
+              2x = 35<br>
+              <strong>x* = 35/2 = 17.5</strong><br><br>
+              <strong>Para y:</strong><br>
+              42 − 4y = 0<br>
+              4y = 42<br>
+              <strong>y* = 42/4 = 10.5</strong>
+            </div>
+            <p style="margin-top:10px">
+              Estos valores son los puntos críticos del problema sin restricciones.
+              A continuación se verifica si pertenecen a la región factible.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Verificación de Factibilidad</h4>
+          </div>
+          <div class="step-body">
+            <p>Se sustituyen x* = 17.5 y y* = 10.5 en cada restricción:</p>
+            <div class="formula-box">
+              <strong>Restricción 1 (horas de máquina):</strong><br>
+              2(17.5) + 3(10.5) = 35 + 31.5 = 66.5 ≤ 120 ✔ (holgura = 53.5)<br><br>
+              <strong>Restricción 2 (materia prima):</strong><br>
+              17.5 + 2(10.5) = 17.5 + 21 = 38.5 ≤ 80 ✔ (holgura = 41.5)
+            </div>
+            <p style="margin-top:10px">
+              Ambas restricciones se satisfacen con amplia holgura: el punto crítico es un punto
+              interior de la región factible. Las condiciones KKT confirman que es el
+              <strong>óptimo global</strong> del problema completo.
+            </p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Cálculo del Beneficio Máximo</h4>
+          </div>
+          <div class="step-body">
+            <p>Se sustituye la solución óptima en la función objetivo:</p>
+            <div class="formula-box">
+              Z* = 35(17.5) − (17.5)² + 42(10.5) − 2(10.5)²<br>
+              Z* = 612.5 − 306.25 + 441 − 220.5<br>
+              <strong>Z* = 526.75</strong>
+            </div>
+            <div class="result-box" style="margin-top:14px">
+              <div class="result-title">Solución Óptima</div>
+              <strong>x* = 17.5</strong> unidades de Producto A<br>
+              <strong>y* = 10.5</strong> unidades de Producto B<br>
+              Beneficio máximo: <strong>Z* = $526.75</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Tabla Resumen de la Solución</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Variable / Concepto</th><th>Valor Óptimo</th><th>Interpretación</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">x* (Producto A)</td><td>17.5 unidades</td><td>Cantidad óptima de A</td></tr>
+                  <tr><td class="origin">y* (Producto B)</td><td>10.5 unidades</td><td>Cantidad óptima de B</td></tr>
+                  <tr><td class="origin">Ingreso neto A</td><td>35 × 17.5 = $612.50</td><td>Aporte del Producto A</td></tr>
+                  <tr><td class="origin">Ingreso neto B</td><td>42 × 10.5 = $441.00</td><td>Aporte del Producto B</td></tr>
+                  <tr><td class="origin"><strong>Beneficio total Z*</strong></td><td><strong>$526.75</strong></td><td>Máximo alcanzable</td></tr>
+                  <tr><td class="origin">Horas máquina usadas</td><td>66.5 de 120</td><td>Holgura = 53.5 h</td></tr>
+                  <tr><td class="origin">Materia prima usada</td><td>38.5 de 80</td><td>Holgura = 41.5 unid.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:12px">
+              Ninguna restricción se activa en el óptimo: la fábrica no está limitada por la
+              capacidad de maquinaria ni por la materia prima. El límite real de producción es
+              la propia curva decreciente del mercado — producir más allá de x* = 17.5 o y* = 10.5
+              reduciría el beneficio marginal hasta volverlo negativo.
+            </p>
+          </div>
+        </div>
+
+      </div><!-- /t23-ejercicio -->
+    </div><!-- /tema23 -->
+
+  </main>
+    <!-- ══════════════════════════════════════════
+         TEMA 4: SIMULACIÓN MONTE CARLO
+    ══════════════════════════════════════════ -->
+    <div id="tema4" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 4</div>
+        <h2>Modelado de Simulación Monte Carlo</h2>
+        <p>Generación de escenarios probabilísticos mediante números aleatorios para analizar sistemas con variabilidad e incertidumbre</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t4-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t4-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t4-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🎲</span> ¿Qué es la Simulación Monte Carlo?</h3>
+          <p>
+            La Simulación Monte Carlo (SMC) es una técnica estadística que usa <strong>números
+            aleatorios</strong> para imitar el comportamiento probabilístico de un sistema real.
+            Su nombre proviene del famoso casino de Mónaco, evocando la aleatoriedad inherente
+            al juego de azar.
+          </p>
+          <p style="margin-top:10px">
+            A diferencia de los modelos determinísticos (PL, PE, PNL) que buscan una solución
+            óptima exacta, la SMC acepta que el sistema tiene <strong>variabilidad intrínseca</strong>
+            que no puede eliminarse: los tiempos de servicio fluctúan, la demanda varía día a día,
+            los equipos fallan en momentos impredecibles. El objetivo es entender estadísticamente
+            ese comportamiento para tomar mejores decisiones.
+          </p>
+          <div class="concept-grid" style="margin-top:14px">
+            <div class="concept-card">
+              <h4>Modelos Determinísticos</h4>
+              <p>Producen siempre el mismo resultado ante los mismos datos. Ejemplo: calcular el costo de envío con rutas y tarifas fijas.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Modelos Estocásticos (SMC)</h4>
+              <p>Incorporan variables aleatorias. Cada corrida produce un resultado diferente. El análisis es sobre la distribución de resultados posibles.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📋</span> Metodología en 5 Pasos</h3>
+          <ol style="margin-top:10px">
+            <li style="margin-bottom:12px">
+              <strong>Distribución de probabilidad empírica:</strong> a partir del historial de datos
+              observados, calcular la probabilidad individual de cada valor:<br>
+              <span style="font-family:monospace; background:var(--green-pale); padding:2px 8px; border-radius:4px; display:inline-block; margin-top:4px">P(x) = frecuencia observada / total de observaciones</span>
+            </li>
+            <li style="margin-bottom:12px">
+              <strong>Probabilidad acumulada y rangos de asignación:</strong> calcular la probabilidad
+              acumulada sumando progresivamente. Asignar a cada valor un rango de números del 1 al 100
+              proporcional a su probabilidad (rango de longitud = P(x) × 100).
+            </li>
+            <li style="margin-bottom:12px">
+              <strong>Valor Esperado Teórico:</strong> calcular el promedio teórico bajo la distribución
+              de probabilidad empírica:<br>
+              <span style="font-family:monospace; background:var(--green-pale); padding:2px 8px; border-radius:4px; display:inline-block; margin-top:4px">E(X) = Σ [ x · P(x) ]</span>
+            </li>
+            <li style="margin-bottom:12px">
+              <strong>Corrida de simulación:</strong> para cada número aleatorio (RN) generado, buscar
+              en qué rango cae y asignar el valor de x correspondiente. Repetir para los n eventos
+              que se desea simular.
+            </li>
+            <li>
+              <strong>Consolidación estadística:</strong> calcular la frecuencia ponderada total
+              (Σ valor × ocurrencias) y el promedio simulado (Total / n). Comparar con E(X) y
+              extraer conclusiones gerenciales.
+            </li>
+          </ol>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🔑</span> Conceptos Clave</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Concepto</th><th>Definición</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td class="origin">Número aleatorio (RN)</td>
+                  <td>Entero del 1 al 100 generado de forma equiprobable. Cada valor tiene exactamente 1% de probabilidad de ocurrir.</td>
+                </tr>
+                <tr>
+                  <td class="origin">Rango de asignación</td>
+                  <td>Intervalo [a, b] que corresponde a un valor de x. Su longitud es P(x)×100. Si RN cae dentro del rango, se simula ese valor.</td>
+                </tr>
+                <tr>
+                  <td class="origin">Distribución empírica</td>
+                  <td>Distribución de probabilidad construida a partir de datos históricos reales, no de una fórmula teórica (normal, Poisson, etc.).</td>
+                </tr>
+                <tr>
+                  <td class="origin">E(X) — Valor Esperado</td>
+                  <td>Promedio teórico de la variable aleatoria. Con suficientes corridas, el promedio simulado converge a E(X) (Ley de Grandes Números).</td>
+                </tr>
+                <tr>
+                  <td class="origin">Frecuencia ponderada</td>
+                  <td>Suma total acumulada: Σ (valor × veces que ocurrió en la simulación). Dividida entre n da el promedio simulado.</td>
+                </tr>
+                <tr>
+                  <td class="origin">Convergencia (n → ∞)</td>
+                  <td>Con solo 10 corridas el promedio simulado puede diferir de E(X). Al aumentar n, la diferencia tiende a cero.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🏭</span> Aplicaciones en Gestión Operativa</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Problemas de Colas</h4>
+              <p>Simular tiempos de servicio variables para dimensionar el número de servidores, estimar tiempos de espera y detectar cuellos de botella.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Control de Inventarios</h4>
+              <p>Modelar demanda estocástica para determinar el stock de seguridad óptimo y evitar tanto el desabastecimiento como el exceso de inventario.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Mantenimiento Preventivo</h4>
+              <p>Simular vida útil de equipos para planificar intervenciones preventivas antes de que ocurran fallas que paren la producción.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Finanzas y Proyectos</h4>
+              <p>Estimar distribuciones de VPN, TIR o costos de proyectos bajo incertidumbre, complementando el análisis de sensibilidad tradicional.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> La Simulación Monte Carlo no reemplaza los métodos
+          de optimización: los complementa. Donde la PL garantiza el mejor escenario posible bajo
+          supuestos determinísticos, la SMC revela cómo se comporta el sistema en la realidad,
+          con toda su variabilidad. Una decisión verdaderamente robusta combina ambas perspectivas:
+          ¿qué es óptimo en teoría? y ¿qué ocurre en la práctica cuando los datos fluctúan?
+        </div>
+
+      </div><!-- /t4-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t4-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Caso Práctico — Terminal de Aduanas de Limón (Simulación Monte Carlo)</h3>
+          <p>
+            La terminal portuaria enfrenta variabilidad operativa en el área de aforo físico
+            (inspección aduanera). Se aplica SMC en <strong>tres frentes críticos</strong> usando
+            la misma metodología de 5 pasos en cada caso.
+          </p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Metodología común:</strong> P(x) = freq/100 → P acumulada → Rangos 1–100 →
+            E(X) = Σ[x·P(x)] → Simular con RN → Promedio = Total / 10
+          </div>
+        </div>
+
+        <!-- ===== PARTE A ===== -->
+        <div class="part-label">Parte A — Simulación de Colas: Tiempos de Inspección</div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Distribución Empírica, Rangos y Valor Esperado</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Historial de los últimos <strong>100 contenedores</strong> inspeccionados.
+              Se construye la distribución de probabilidad y se asignan los rangos de simulación:
+            </p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Tiempo (x)</th><th>Frecuencia</th><th>P(x)</th>
+                    <th>P acumulada</th><th>Rango asignado</th><th>x · P(x)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>15 min</td><td>20</td><td>0.20</td><td>0.20</td><td>1 – 20</td><td>3.0</td></tr>
+                  <tr><td>30 min</td><td>40</td><td>0.40</td><td>0.60</td><td>21 – 60</td><td>12.0</td></tr>
+                  <tr><td>45 min</td><td>30</td><td>0.30</td><td>0.90</td><td>61 – 90</td><td>13.5</td></tr>
+                  <tr><td>60 min</td><td>10</td><td>0.10</td><td>1.00</td><td>91 – 100</td><td>6.0</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total</strong></td>
+                    <td class="origin">100</td><td class="origin">1.00</td>
+                    <td class="origin">—</td><td class="origin">—</td>
+                    <td class="highlight"><strong>E(X) = 34.5 min</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-box" style="margin-top:10px">
+              E(X) = (15 × 0.20) + (30 × 0.40) + (45 × 0.30) + (60 × 0.10) = 3.0 + 12.0 + 13.5 + 6.0 = <strong>34.5 minutos</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Corrida de Simulación — 10 Contenedores</h4>
+          </div>
+          <div class="step-body">
+            <p>Números aleatorios: <strong>25 · 88 · 12 · 65 · 92 · 8 · 45 · 73 · 19 · 54</strong></p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr><th>Contenedor N°</th><th>RN</th><th>Rango donde cae</th><th>Tiempo simulado</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>25</td><td>21 – 60</td><td>30 min</td></tr>
+                  <tr><td>2</td><td>88</td><td>61 – 90</td><td>45 min</td></tr>
+                  <tr><td>3</td><td>12</td><td>1 – 20</td><td>15 min</td></tr>
+                  <tr><td>4</td><td>65</td><td>61 – 90</td><td>45 min</td></tr>
+                  <tr><td>5</td><td>92</td><td>91 – 100</td><td class="highlight">60 min</td></tr>
+                  <tr><td>6</td><td>8</td><td>1 – 20</td><td>15 min</td></tr>
+                  <tr><td>7</td><td>45</td><td>21 – 60</td><td>30 min</td></tr>
+                  <tr><td>8</td><td>73</td><td>61 – 90</td><td>45 min</td></tr>
+                  <tr><td>9</td><td>19</td><td>1 – 20</td><td>15 min</td></tr>
+                  <tr><td>10</td><td>54</td><td>21 – 60</td><td>30 min</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Consolidación Estadística y Conclusión Gerencial</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Valor</th><th>Ocurrencias</th><th>Total parcial</th></tr></thead>
+                <tbody>
+                  <tr><td>15 min</td><td>3</td><td>3 × 15 = 45</td></tr>
+                  <tr><td>30 min</td><td>3</td><td>3 × 30 = 90</td></tr>
+                  <tr><td>45 min</td><td>3</td><td>3 × 45 = 135</td></tr>
+                  <tr><td>60 min</td><td>1</td><td>1 × 60 = 60</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total (N=10)</strong></td>
+                    <td class="origin">10</td>
+                    <td class="highlight"><strong>330 min</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Resultado Parte A</div>
+              Frecuencia ponderada total: <strong>330 minutos</strong><br>
+              Promedio simulado (N=10): <strong>330 / 10 = 33 min</strong><br>
+              Valor Esperado Teórico: 34.5 min<br>
+              Diferencia: −1.5 min (−4.3%)
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión gerencial:</strong> El promedio simulado (33 min) queda ligeramente
+              por debajo del valor teórico (34.5 min). Aunque ocurrió un escenario crítico de 60
+              minutos que saturó momentáneamente la caseta, la alta frecuencia de inspecciones
+              rápidas (15 min, 3 veces) compensó el retraso. La operación del turno se mantuvo
+              por debajo del umbral teórico, pero la variabilidad observada justifica
+              <strong>mantener al menos un inspector de reserva</strong> para absorber picos imprevistos.
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== PARTE B ===== -->
+        <div class="part-label">Parte B — Control de Recursos: Demanda de Marchamos</div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Distribución Empírica, Rangos y Valor Esperado</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Historial de <strong>100 días</strong> de operación para la demanda de marchamos
+              de seguridad (sellos de contenedores):
+            </p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Demanda (x)</th><th>Días observados</th><th>P(x)</th>
+                    <th>P acumulada</th><th>Rango asignado</th><th>x · P(x)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>50 unidades</td><td>15</td><td>0.15</td><td>0.15</td><td>1 – 15</td><td>7.5</td></tr>
+                  <tr><td>100 unidades</td><td>45</td><td>0.45</td><td>0.60</td><td>16 – 60</td><td>45.0</td></tr>
+                  <tr><td>150 unidades</td><td>30</td><td>0.30</td><td>0.90</td><td>61 – 90</td><td>45.0</td></tr>
+                  <tr><td>200 unidades</td><td>10</td><td>0.10</td><td>1.00</td><td>91 – 100</td><td>20.0</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total</strong></td>
+                    <td class="origin">100</td><td class="origin">1.00</td>
+                    <td class="origin">—</td><td class="origin">—</td>
+                    <td class="highlight"><strong>E(X) = 117.5 u/día</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-box" style="margin-top:10px">
+              E(X) = (50 × 0.15) + (100 × 0.45) + (150 × 0.30) + (200 × 0.10) = 7.5 + 45 + 45 + 20 = <strong>117.5 unidades/día</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Corrida de Simulación — 10 Días</h4>
+          </div>
+          <div class="step-body">
+            <p>Números aleatorios: <strong>50 · 10 · 85 · 42 · 95 · 22 · 67 · 5 · 33 · 78</strong></p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr><th>Día N°</th><th>RN</th><th>Rango donde cae</th><th>Demanda simulada</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>50</td><td>16 – 60</td><td>100 u</td></tr>
+                  <tr><td>2</td><td>10</td><td>1 – 15</td><td>50 u</td></tr>
+                  <tr><td>3</td><td>85</td><td>61 – 90</td><td>150 u</td></tr>
+                  <tr><td>4</td><td>42</td><td>16 – 60</td><td>100 u</td></tr>
+                  <tr><td>5</td><td>95</td><td>91 – 100</td><td class="highlight">200 u</td></tr>
+                  <tr><td>6</td><td>22</td><td>16 – 60</td><td>100 u</td></tr>
+                  <tr><td>7</td><td>67</td><td>61 – 90</td><td>150 u</td></tr>
+                  <tr><td>8</td><td>5</td><td>1 – 15</td><td>50 u</td></tr>
+                  <tr><td>9</td><td>33</td><td>16 – 60</td><td>100 u</td></tr>
+                  <tr><td>10</td><td>78</td><td>61 – 90</td><td>150 u</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Consolidación Estadística y Conclusión Gerencial</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Valor</th><th>Ocurrencias</th><th>Total parcial</th></tr></thead>
+                <tbody>
+                  <tr><td>50 unidades</td><td>2</td><td>2 × 50 = 100</td></tr>
+                  <tr><td>100 unidades</td><td>4</td><td>4 × 100 = 400</td></tr>
+                  <tr><td>150 unidades</td><td>3</td><td>3 × 150 = 450</td></tr>
+                  <tr><td>200 unidades</td><td>1</td><td>1 × 200 = 200</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total (N=10)</strong></td>
+                    <td class="origin">10</td>
+                    <td class="highlight"><strong>1 150 unidades</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Resultado Parte B</div>
+              Frecuencia ponderada total: <strong>1 150 unidades</strong><br>
+              Promedio simulado (N=10): <strong>1 150 / 10 = 115 u/día</strong><br>
+              Valor Esperado Teórico: 117.5 u/día<br>
+              Diferencia: −2.5 u (−2.1%)
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión gerencial:</strong> El promedio simulado (115 u/día) se aproxima
+              bien al teórico (117.5 u/día). Sin embargo, planificar el stock basándose solo en
+              la media teórica habría provocado <strong>escasez en 4 de los 10 días simulados</strong>
+              (los 3 días con 150 u y el día con 200 u superan el stock si se aprovisionan exactamente
+              117 u). Esto justifica establecer un <strong>inventario de seguridad de al menos
+              80–85 unidades adicionales</strong> para garantizar continuidad operativa ante picos de demanda.
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== PARTE C ===== -->
+        <div class="part-label">Parte C — Política de Mantenimiento: Escáner de Rayos X</div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">7</div>
+            <h4>Distribución Empírica, Rangos y Valor Esperado</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              Historial de <strong>100 fallas previas</strong> del escáner de rayos X:
+              días útiles de funcionamiento antes de colapsar:
+            </p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Días útiles (x)</th><th>Fallas observadas</th><th>P(x)</th>
+                    <th>P acumulada</th><th>Rango asignado</th><th>x · P(x)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>10 días</td><td>30</td><td>0.30</td><td>0.30</td><td>1 – 30</td><td>3.0</td></tr>
+                  <tr><td>20 días</td><td>40</td><td>0.40</td><td>0.70</td><td>31 – 70</td><td>8.0</td></tr>
+                  <tr><td>30 días</td><td>20</td><td>0.20</td><td>0.90</td><td>71 – 90</td><td>6.0</td></tr>
+                  <tr><td>40 días</td><td>10</td><td>0.10</td><td>1.00</td><td>91 – 100</td><td>4.0</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total</strong></td>
+                    <td class="origin">100</td><td class="origin">1.00</td>
+                    <td class="origin">—</td><td class="origin">—</td>
+                    <td class="highlight"><strong>E(X) = 21 días</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="formula-box" style="margin-top:10px">
+              E(X) = (10 × 0.30) + (20 × 0.40) + (30 × 0.20) + (40 × 0.10) = 3 + 8 + 6 + 4 = <strong>21 días útiles</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">8</div>
+            <h4>Corrida de Simulación — 10 Ciclos Mecánicos</h4>
+          </div>
+          <div class="step-body">
+            <p>Números aleatorios: <strong>75 · 18 · 55 · 32 · 91 · 4 · 61 · 89 · 27 · 49</strong></p>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead>
+                  <tr><th>Ciclo N°</th><th>RN</th><th>Rango donde cae</th><th>Días útiles simulados</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>75</td><td>71 – 90</td><td>30 días</td></tr>
+                  <tr><td>2</td><td>18</td><td>1 – 30</td><td>10 días</td></tr>
+                  <tr><td>3</td><td>55</td><td>31 – 70</td><td>20 días</td></tr>
+                  <tr><td>4</td><td>32</td><td>31 – 70</td><td>20 días</td></tr>
+                  <tr><td>5</td><td>91</td><td>91 – 100</td><td class="highlight">40 días</td></tr>
+                  <tr><td>6</td><td>4</td><td>1 – 30</td><td>10 días</td></tr>
+                  <tr><td>7</td><td>61</td><td>31 – 70</td><td>20 días</td></tr>
+                  <tr><td>8</td><td>89</td><td>71 – 90</td><td>30 días</td></tr>
+                  <tr><td>9</td><td>27</td><td>1 – 30</td><td>10 días</td></tr>
+                  <tr><td>10</td><td>49</td><td>31 – 70</td><td>20 días</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">9</div>
+            <h4>Consolidación Estadística y Conclusión Gerencial</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Valor</th><th>Ocurrencias</th><th>Total parcial</th></tr></thead>
+                <tbody>
+                  <tr><td>10 días</td><td>3</td><td>3 × 10 = 30</td></tr>
+                  <tr><td>20 días</td><td>4</td><td>4 × 20 = 80</td></tr>
+                  <tr><td>30 días</td><td>2</td><td>2 × 30 = 60</td></tr>
+                  <tr><td>40 días</td><td>1</td><td>1 × 40 = 40</td></tr>
+                  <tr>
+                    <td class="origin"><strong>Total (N=10)</strong></td>
+                    <td class="origin">10</td>
+                    <td class="highlight"><strong>210 días</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Resultado Parte C</div>
+              Frecuencia ponderada total: <strong>210 días</strong><br>
+              Promedio simulado (N=10): <strong>210 / 10 = 21 días útiles</strong><br>
+              Valor Esperado Teórico: 21 días<br>
+              Diferencia: <strong>0 días (convergencia exacta ✔)</strong>
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión gerencial:</strong> El promedio simulado (21 días) coincidió
+              matemáticamente con el valor esperado teórico, una convergencia notable con solo
+              10 corridas. Sin embargo, esta coincidencia numérica puede ser engañosa: la
+              simulación revela que el <strong>70% de las fallas ocurren a los 20 días o antes</strong>
+              (ciclos de 10 y 20 días suman 7 de 10 eventos). Programar el mantenimiento preventivo
+              al "promedio" de 21 días garantizaría averías constantes. La política óptima es
+              <strong>intervenir el equipo cada 18–20 días</strong> para reducir las paradas no planificadas.
+            </div>
+          </div>
+        </div>
+
+        <!-- Resumen comparativo -->
+        <div class="card" style="margin-top:24px">
+          <h3><span class="icon">📊</span> Resumen Comparativo de los Tres Escenarios</h3>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Escenario</th><th>E(X) Teórico</th><th>Promedio Simulado</th><th>Diferencia</th><th>Implicación gerencial</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="origin">A — Colas (tiempos)</td>
+                  <td>34.5 min</td><td>33 min</td>
+                  <td class="assigned">−1.5 min</td>
+                  <td>Mantener inspector de reserva</td>
+                </tr>
+                <tr>
+                  <td class="origin">B — Marchamos (demanda)</td>
+                  <td>117.5 u/día</td><td>115 u/día</td>
+                  <td class="assigned">−2.5 u</td>
+                  <td>Stock de seguridad de 80+ unidades</td>
+                </tr>
+                <tr>
+                  <td class="origin">C — Mantenimiento (vida útil)</td>
+                  <td>21 días</td><td>21 días</td>
+                  <td class="highlight">0 días ✔</td>
+                  <td>Mantenimiento preventivo cada 18–20 días</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+      </div><!-- /t4-ejercicio -->
+    </div><!-- /tema4 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 5: CADENAS DE MARKOV
+    ══════════════════════════════════════════ -->
+    <div id="tema5" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 5</div>
+        <h2>Cadenas de Markov</h2>
+        <p>Modelado de sistemas que evolucionan entre estados a lo largo del tiempo usando probabilidades de transición para pronosticar comportamiento futuro y estados de equilibrio</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t5-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t5-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t5-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">🔗</span> ¿Qué es una Cadena de Markov?</h3>
+          <p>
+            Una cadena de Markov es un modelo probabilístico que describe la evolución de un sistema
+            entre un conjunto finito de <strong>estados</strong> a lo largo del tiempo. Su característica
+            fundamental es la <strong>propiedad de Markov</strong> (o propiedad sin memoria): el estado
+            futuro del sistema depende <em>únicamente</em> del estado presente, no del historial de
+            estados anteriores.
+          </p>
+          <div class="formula-box" style="margin-top:12px">
+            <strong>Propiedad de Markov:</strong><br>
+            P(estado futuro | todos los estados pasados) = P(estado futuro | estado actual)
+          </div>
+          <p style="margin-top:12px">
+            Esto permite modelar fenómenos como la lealtad de clientes, el cambio de proveedor,
+            la falla de equipos o el comportamiento de inventarios, siempre que las transiciones
+            entre estados sean estables en el tiempo.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🧩</span> Elementos del Modelo</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Estados del sistema</h4>
+              <p>Conjunto finito de situaciones mutuamente excluyentes en que puede encontrarse el sistema. Ejemplo: clientes de Maxi Palí, Megasuper o Locales.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Vector de estado π(n)</h4>
+              <p>Fila de probabilidades (o participaciones) que indica la distribución del sistema en el período n. La suma de sus componentes siempre es 1.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Matriz de transición P</h4>
+              <p>Matriz cuadrada donde p<sub>ij</sub> es la probabilidad de pasar del estado i al estado j en un período. Cada fila suma exactamente 1 (matriz estocástica).</p>
+            </div>
+            <div class="concept-card">
+              <h4>Período (n)</h4>
+              <p>Unidad de tiempo entre una observación y la siguiente. Puede ser un mes, trimestre, año, etc. El modelo es discreto: avanza de período en período.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📐</span> Fórmulas Fundamentales</h3>
+
+          <p style="margin-bottom:10px"><strong>1. Pronóstico de estado futuro:</strong></p>
+          <div class="formula-box">
+            π(n+1) = π(n) · P<br><br>
+            Donde π es un <em>vector fila</em> y P es la matriz de transición.<br>
+            Para n períodos adelante: π(n) = π(0) · Pⁿ
+          </div>
+
+          <p style="margin-top:16px; margin-bottom:10px"><strong>2. Propiedades de la matriz estocástica:</strong></p>
+          <ul style="font-size:.88rem; line-height:1.7; padding-left:20px;">
+            <li>Todos los elementos p<sub>ij</sub> ≥ 0 (probabilidades no negativas)</li>
+            <li>Cada fila suma 1: Σ<sub>j</sub> p<sub>ij</sub> = 1</li>
+            <li>La diagonal p<sub>ii</sub> representa la <em>probabilidad de permanencia</em> (lealtad)</li>
+          </ul>
+
+          <p style="margin-top:16px; margin-bottom:10px"><strong>3. Estado estable (distribución estacionaria π*):</strong></p>
+          <div class="formula-box">
+            π* = π* · P  y  Σ πᵢ* = 1<br><br>
+            El sistema converge a π* independientemente del estado inicial π(0),<br>
+            siempre que la cadena sea ergódica (todos los estados son alcanzables).
+          </div>
+          <p style="margin-top:10px; font-size:.88rem">
+            Para resolver π*: se reorganizan las ecuaciones π* = π* · P en la forma
+            <strong>Ax = 0</strong>, se reemplaza una de las ecuaciones por la condición
+            Σπᵢ* = 1, y se resuelve el sistema 3×3 resultante.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📊</span> Lectura de la Matriz de Transición</h3>
+          <p style="margin-bottom:10px">
+            Cada <strong>fila</strong> de P corresponde al estado de origen; cada <strong>columna</strong> corresponde
+            al estado destino. La posición (i, j) indica la fracción de quienes estaban en i que estarán en j al
+            siguiente período.
+          </p>
+          <div class="tbl-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Desde \ Hacia</th><th>Estado A</th><th>Estado B</th><th>Estado C</th><th>Suma fila</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="origin">Estado A</td>
+                  <td class="highlight">p<sub>AA</sub> (permanencia)</td>
+                  <td>p<sub>AB</sub></td><td>p<sub>AC</sub></td><td class="origin">1.00</td>
+                </tr>
+                <tr>
+                  <td class="origin">Estado B</td>
+                  <td>p<sub>BA</sub></td>
+                  <td class="highlight">p<sub>BB</sub> (permanencia)</td>
+                  <td>p<sub>BC</sub></td><td class="origin">1.00</td>
+                </tr>
+                <tr>
+                  <td class="origin">Estado C</td>
+                  <td>p<sub>CA</sub></td><td>p<sub>CB</sub></td>
+                  <td class="highlight">p<sub>CC</sub> (permanencia)</td>
+                  <td class="origin">1.00</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🏭</span> Aplicaciones Empresariales</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Participación de mercado</h4>
+              <p>Modelar la lealtad y el cambio de marca entre competidores para pronosticar cuota de mercado futura y estado de equilibrio.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Análisis de crédito</h4>
+              <p>Clasificar cuentas en estados (al día, mora 30, mora 60, incobrable) y estimar la evolución de la cartera de crédito.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Mantenimiento y confiabilidad</h4>
+              <p>Modelar ciclos de vida de equipos (operativo, degradado, en falla) para planificar mantenimiento preventivo óptimo.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Comportamiento del consumidor</h4>
+              <p>Clasificar clientes en estados de ciclo de vida (nuevo, activo, inactivo, perdido) para dirigir campañas de retención.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> Las Cadenas de Markov permiten responder dos preguntas
+          gerenciales clave: (1) ¿Cómo estará distribuido mi mercado en n períodos?  →  se resuelve
+          con π(n) = π(0) · Pⁿ, y (2) ¿Hacia dónde converge el sistema en el largo plazo si nada cambia?
+          →  se resuelve con el estado estable π*. Este segundo resultado es estratégico: revela si la
+          tendencia actual favorece o perjudica a la organización, antes de que el impacto sea visible.
+        </div>
+
+      </div><!-- /t5-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t5-ejercicio" class="tab-panel">
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Caso Práctico — Supermercados en Limón: Pronóstico de Participación de Mercado</h3>
+          <p>
+            El comercio minorista en la provincia de Limón se reparte entre tres cadenas:
+            <strong>Maxi Palí (M)</strong>, <strong>Megasuper (G)</strong> y
+            <strong>Comercios Locales (L)</strong>. Con datos históricos sobre la lealtad y los
+            cambios de compra de las familias limonenses, se aplica el modelo de Markov para:
+          </p>
+          <ul style="font-size:.9rem; line-height:1.8; padding-left:20px; margin-top:8px">
+            <li>Pronosticar la participación de mercado en los próximos <strong>2 períodos</strong> (años)</li>
+            <li>Determinar el <strong>estado estable</strong> de largo plazo</li>
+            <li>Generar recomendaciones estratégicas para cada competidor</li>
+          </ul>
+        </div>
+
+        <!-- PASO 1 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">1</div>
+            <h4>Datos del Problema — Vector Inicial y Matriz de Transición</h4>
+          </div>
+          <div class="step-body">
+            <p><strong>Vector de estado inicial π(0):</strong></p>
+            <div class="tbl-wrap" style="margin:10px 0">
+              <table>
+                <thead><tr><th>Cadena</th><th>Maxi Palí (M)</th><th>Megasuper (G)</th><th>Locales (L)</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">π(0)</td>
+                    <td>0.45 (45%)</td>
+                    <td>0.35 (35%)</td>
+                    <td>0.20 (20%)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <p style="margin-top:14px"><strong>Matriz de transición P (probabilidades de permanencia y cambio):</strong></p>
+            <div class="tbl-wrap" style="margin:10px 0">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Desde \ Hacia</th>
+                    <th>Maxi Palí (M)</th>
+                    <th>Megasuper (G)</th>
+                    <th>Locales (L)</th>
+                    <th>Suma</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">Maxi Palí (M)</td>
+                    <td class="highlight">0.88</td>
+                    <td>0.07</td><td>0.05</td>
+                    <td class="origin">1.00</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">Megasuper (G)</td>
+                    <td>0.10</td>
+                    <td class="highlight">0.85</td>
+                    <td>0.05</td>
+                    <td class="origin">1.00</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">Locales (L)</td>
+                    <td>0.15</td><td>0.10</td>
+                    <td class="highlight">0.75</td>
+                    <td class="origin">1.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:.84rem; color:var(--text-muted); margin-top:6px">
+              Los valores en diagonal (resaltados) son las tasas de lealtad: 88% de los clientes de Maxi Palí
+              vuelven a comprar ahí el siguiente año; 85% los de Megasuper; 75% los de locales.
+              Los locales tienen la menor retención, lo que indica mayor volatilidad.
+            </p>
+          </div>
+        </div>
+
+        <!-- PASO 2 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">2</div>
+            <h4>Pronóstico Período 1 — π(1) = π(0) · P</h4>
+          </div>
+          <div class="step-body">
+            <p>Se aplica la fórmula π(1) = π(0) · P multiplicando el vector fila por cada columna de P:</p>
+            <div class="formula-box" style="margin-top:10px">
+              <strong>M₁</strong> = 0.45(0.88) + 0.35(0.10) + 0.20(0.15)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.3960 + 0.0350 + 0.0300 = <strong>0.4610</strong><br><br>
+              <strong>G₁</strong> = 0.45(0.07) + 0.35(0.85) + 0.20(0.10)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.0315 + 0.2975 + 0.0200 = <strong>0.3490</strong><br><br>
+              <strong>L₁</strong> = 0.45(0.05) + 0.35(0.05) + 0.20(0.75)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.0225 + 0.0175 + 0.1500 = <strong>0.1900</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Cadena</th><th>Maxi Palí (M)</th><th>Megasuper (G)</th><th>Locales (L)</th><th>Suma</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">π(1)</td>
+                    <td class="assigned">0.4610 → 46.10%</td>
+                    <td>0.3490 → 34.90%</td>
+                    <td>0.1900 → 19.00%</td>
+                    <td class="origin">1.0000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:.84rem; margin-top:8px">
+              Maxi Palí gana 1.10 pp, Megasuper pierde 0.10 pp, Locales pierde 1.00 pp respecto al período 0.
+            </p>
+          </div>
+        </div>
+
+        <!-- PASO 3 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">3</div>
+            <h4>Pronóstico Período 2 — π(2) = π(1) · P</h4>
+          </div>
+          <div class="step-body">
+            <p>Ahora se usa π(1) como nuevo vector actual:</p>
+            <div class="formula-box" style="margin-top:10px">
+              <strong>M₂</strong> = 0.4610(0.88) + 0.3490(0.10) + 0.1900(0.15)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.40568 + 0.03490 + 0.02850 = <strong>0.46908</strong><br><br>
+              <strong>G₂</strong> = 0.4610(0.07) + 0.3490(0.85) + 0.1900(0.10)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.03227 + 0.29665 + 0.01900 = <strong>0.34792</strong><br><br>
+              <strong>L₂</strong> = 0.4610(0.05) + 0.3490(0.05) + 0.1900(0.75)<br>
+              &nbsp;&nbsp;&nbsp;&nbsp; = 0.02305 + 0.01745 + 0.14250 = <strong>0.18300</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Cadena</th><th>Maxi Palí (M)</th><th>Megasuper (G)</th><th>Locales (L)</th><th>Suma</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">π(2)</td>
+                    <td class="assigned">0.46908 → 46.91%</td>
+                    <td>0.34792 → 34.79%</td>
+                    <td>0.18300 → 18.30%</td>
+                    <td class="origin">1.00000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- PASO 4 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">4</div>
+            <h4>Tabla de Pronóstico Consolidada</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Período</th>
+                    <th>Maxi Palí (M)</th>
+                    <th>Megasuper (G)</th>
+                    <th>Locales (L)</th>
+                    <th>Suma</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">π(0) — Actual</td>
+                    <td>0.45000 (45.00%)</td>
+                    <td>0.35000 (35.00%)</td>
+                    <td>0.20000 (20.00%)</td>
+                    <td class="origin">1.00000</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">π(1) — Año 1</td>
+                    <td class="assigned">0.46100 (46.10%)</td>
+                    <td>0.34900 (34.90%)</td>
+                    <td>0.19000 (19.00%)</td>
+                    <td class="origin">1.00000</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">π(2) — Año 2</td>
+                    <td class="assigned">0.46908 (46.91%)</td>
+                    <td>0.34792 (34.79%)</td>
+                    <td>0.18300 (18.30%)</td>
+                    <td class="origin">1.00000</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:.84rem; margin-top:8px; color:var(--text-muted)">
+              La suma de cada fila debe ser 1.00. Pequeñas discrepancias (0.9999 / 1.0001) son producto
+              del redondeo en los decimales intermedios, lo cual es aceptable.
+            </p>
+          </div>
+        </div>
+
+        <!-- PASO 5 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">5</div>
+            <h4>Estado Estable — Sistema de Ecuaciones</h4>
+          </div>
+          <div class="step-body">
+            <p>
+              El estado estable π* cumple π* = π* · P. Planteando ecuación por ecuación
+              y reorganizando a la forma Ax = 0:
+            </p>
+            <div class="formula-box" style="margin-top:10px">
+              M = 0.88M + 0.10G + 0.15L &nbsp;→&nbsp; <strong>−0.12M + 0.10G + 0.15L = 0</strong><br>
+              G = 0.07M + 0.85G + 0.10L &nbsp;→&nbsp; <strong>0.07M − 0.15G + 0.10L = 0</strong><br>
+              (la tercera ec. es dependiente → se reemplaza por la condición de cierre)<br>
+              <strong>M + G + L = 1</strong>
+            </div>
+
+            <p style="margin-top:14px; margin-bottom:8px">Sistema 3×3 listo para ingresar en calculadora:</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Ecuación</th><th>Coef. M</th><th>Coef. G</th><th>Coef. L</th><th>= Resultado</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td class="origin">Ec. 1 (Markov M)</td><td>−0.12</td><td>0.10</td><td>0.15</td><td class="highlight">0</td></tr>
+                  <tr><td class="origin">Ec. 2 (Markov G)</td><td>0.07</td><td>−0.15</td><td>0.10</td><td class="highlight">0</td></tr>
+                  <tr><td class="origin">Ec. 3 (cierre)</td><td>1</td><td>1</td><td>1</td><td class="highlight">1</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="result-box" style="margin-top:14px">
+              <div class="result-title">Solución del sistema — Estado Estable π*</div>
+              M* = <strong>0.4924</strong> (49.24%) &nbsp;|&nbsp;
+              G* = <strong>0.3409</strong> (34.09%) &nbsp;|&nbsp;
+              L* = <strong>0.1667</strong> (16.67%)<br>
+              Verificación: 0.4924 + 0.3409 + 0.1667 = <strong>1.0000 ✔</strong>
+            </div>
+
+            <p style="font-size:.84rem; margin-top:10px">
+              Este es el punto de equilibrio al que converge el sistema si las probabilidades de
+              transición permanecen constantes en el tiempo, sin importar el estado inicial.
+            </p>
+          </div>
+        </div>
+
+        <!-- PASO 6 -->
+        <div class="step">
+          <div class="step-header">
+            <div class="step-num">6</div>
+            <h4>Interpretación Gerencial y Recomendaciones Estratégicas</h4>
+          </div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Cadena</th>
+                    <th>π(0)</th><th>π(1)</th><th>π(2)</th>
+                    <th>Estado estable π*</th>
+                    <th>Tendencia</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="origin">Maxi Palí</td>
+                    <td>45.00%</td><td>46.10%</td><td>46.91%</td>
+                    <td class="assigned"><strong>49.24%</strong></td>
+                    <td class="assigned">↑ Crecimiento sostenido</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">Megasuper</td>
+                    <td>35.00%</td><td>34.90%</td><td>34.79%</td>
+                    <td class="highlight">34.09%</td>
+                    <td>→ Leve descenso</td>
+                  </tr>
+                  <tr>
+                    <td class="origin">Locales</td>
+                    <td>20.00%</td><td>19.00%</td><td>18.30%</td>
+                    <td class="closed">16.67%</td>
+                    <td class="closed">↓ Pérdida continua</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="callout" style="margin-top:16px">
+              <strong>Conclusión gerencial:</strong>
+              Maxi Palí es el claro ganador en el largo plazo: su alta tasa de retención (88%)
+              y su capacidad de atraer clientes de los locales (15%) y Megasuper (10%) le permitirán
+              alcanzar casi el 50% del mercado. Los comercios locales son los más vulnerables:
+              su retención del 75% —la más baja— genera una fuga neta constante.<br><br>
+              <strong>Megasuper</strong> debe priorizar: mejorar retención por encima del 85%,
+              reducir la fuga hacia Maxi Palí (actualmente 10%) con promociones, precios
+              competitivos y programas de fidelización. Sin acción, su participación continuará
+              cayendo hacia el 34.09% estable.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /t5-ejercicio -->
+    </div><!-- /tema5 -->
+
+    <!-- ══════════════════════════════════════════
+         TEMA 6: CONTROL ESTADÍSTICO DE PROCESOS
+    ══════════════════════════════════════════ -->
+    <div id="tema6" class="topic-panel">
+      <div class="topic-header">
+        <div class="tag">Tema 6</div>
+        <h2>Control Estadístico de Procesos</h2>
+        <p>Gráficos de control para monitorear la estabilidad de procesos productivos e identificar causas especiales de variación antes de que generen defectos</p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="t6-resumen">📋 Resumen Ejecutivo</button>
+        <button class="tab-btn" data-tab="t6-ejercicio">🔢 Ejercicio Paso a Paso</button>
+      </div>
+
+      <!-- ── TAB: RESUMEN ── -->
+      <div id="t6-resumen" class="tab-panel active">
+
+        <div class="card">
+          <h3><span class="icon">📊</span> ¿Qué es el Control Estadístico de Procesos (CEP)?</h3>
+          <p>
+            El CEP es una metodología que aplica técnicas estadísticas para <strong>monitorear y controlar
+            procesos</strong> en tiempo real. Su premisa fundamental: toda variación en la salida de un
+            proceso tiene una causa, y las causas se clasifican en dos tipos.
+          </p>
+          <div class="concept-grid" style="margin-top:14px">
+            <div class="concept-card">
+              <h4>Causas comunes (aleatorias)</h4>
+              <p>Variación natural e inherente al proceso: pequeñas fluctuaciones de materiales, equipo, operadores. No se pueden eliminar individualmente; definen los límites del proceso.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Causas especiales (asignables)</h4>
+              <p>Variación anormal originada por un evento identificable: falla de equipo, lote de material defectuoso, operador sin entrenamiento. Deben detectarse y eliminarse.</p>
+            </div>
+          </div>
+          <p style="margin-top:12px">
+            Un proceso <strong>bajo control estadístico</strong> solo presenta causas comunes: todos sus
+            puntos caen dentro de los límites de control. Un punto fuera de los límites indica una causa
+            especial que debe investigarse.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">📐</span> Estructura General de un Gráfico de Control</h3>
+          <p style="margin-bottom:10px">
+            Todo gráfico de control tiene tres líneas horizontales calculadas a partir de los datos históricos
+            del proceso, fijadas con un ancho de ±3 desviaciones estándar respecto a la línea central:
+          </p>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Línea</th><th>Sigla</th><th>Significado</th></tr></thead>
+              <tbody>
+                <tr><td class="origin">Límite de Control Superior</td><td class="assigned">LCS</td><td>Frontera superior: si un punto lo supera, causa especial probable</td></tr>
+                <tr><td class="origin">Línea Central</td><td class="highlight">LC</td><td>Promedio del proceso (X̄̄, p̄, etc.) — estado "esperado"</td></tr>
+                <tr><td class="origin">Límite de Control Inferior</td><td class="assigned">LCI</td><td>Frontera inferior: caer por debajo también puede indicar problema</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="formula-box" style="margin-top:10px">
+            LCS = Estadístico + 3σ<sub>estadístico</sub><br>
+            LCI = Estadístico − 3σ<sub>estadístico</sub>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">🔧</span> Tipos de Gráficos de Control</h3>
+          <div class="concept-grid">
+            <div class="concept-card">
+              <h4>Gráfico X̄ (medias)</h4>
+              <p>Monitorea si el <em>promedio</em> del proceso se mantiene estable. Detecta desplazamientos de la media. Se calcula: LCS/LCI = X̄̄ ± A₂ × R̄</p>
+            </div>
+            <div class="concept-card">
+              <h4>Gráfico R (rangos)</h4>
+              <p>Monitorea si la <em>variabilidad</em> del proceso se mantiene estable. LCS<sub>R</sub> = D₄ × R̄, LCI<sub>R</sub> = D₃ × R̄. Se usa junto con X̄.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Gráfico p (fracción defectuosa)</h4>
+              <p>Para variables de atributo (defectuoso/no defectuoso). LCS/LCI = p̄ ± 3√(p̄(1−p̄)/n). Requiere n constante.</p>
+            </div>
+            <div class="concept-card">
+              <h4>Constantes según n</h4>
+              <p>A₂, D₃, D₄ dependen del tamaño de muestra n. Ejemplo: n=4 → A₂=0.729; n=5 → A₂=0.577; n=25 → A₂=0.153.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3><span class="icon">⚙️</span> Índices de Capacidad del Proceso: Cp y Cpk</h3>
+          <p style="margin-bottom:10px">
+            Los índices de capacidad miden si un proceso <em>en control estadístico</em> puede cumplir
+            las especificaciones del cliente. Requieren estimar σ̂ = R̄/d₂.
+          </p>
+          <div class="formula-box">
+            <strong>Cp</strong> (capacidad potencial) = (LES − LIE) / (6σ̂)<br><br>
+            <strong>Cpk</strong> (capacidad real) = mín [ (LES − X̄̄)/(3σ̂) , (X̄̄ − LIE)/(3σ̂) ]
+          </div>
+          <div class="tbl-wrap" style="margin-top:12px">
+            <table>
+              <thead><tr><th>Valor</th><th>Cp / Cpk</th><th>Interpretación</th></tr></thead>
+              <tbody>
+                <tr><td class="assigned">&lt; 1.00</td><td>Incapaz</td><td>El proceso produce defectos inevitablemente</td></tr>
+                <tr><td class="highlight">1.00 – 1.33</td><td>Marginalmente capaz</td><td>Proceso capaz pero sensible a variaciones</td></tr>
+                <tr><td class="origin">≥ 1.33</td><td>Capaz</td><td>Proceso robusto con margen de seguridad</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:.84rem; margin-top:8px">
+            Cuando <strong>Cpk &lt; Cp</strong>, el proceso no está centrado en el valor objetivo:
+            hay más riesgo de defectos en uno de los dos extremos de especificación.
+          </p>
+        </div>
+
+        <div class="callout">
+          <strong>Síntesis conceptual:</strong> El CEP no inspecciona la calidad — la construye en el
+          proceso. Un gráfico de control que muestra puntos fuera de los límites no es una mala noticia:
+          es una señal de que el proceso está "hablando". Ignorar esa señal es lo que genera costos de
+          calidad. Responder a ella con corrección y análisis de causa raíz es exactamente lo que el
+          CEP busca facilitar.
+        </div>
+
+      </div><!-- /t6-resumen -->
+
+      <!-- ── TAB: EJERCICIO ── -->
+      <div id="t6-ejercicio" class="tab-panel">
+
+        <!-- ===== EJERCICIO 1 ===== -->
+        <div class="part-label">Ejercicio 1 — Corte de Precisión de Alambre (Gráfico X̄ y R)</div>
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Planteamiento</h3>
+          <p>
+            Se muestrean <strong>4 piezas de alambre de precisión</strong> cada hora durante
+            <strong>24 horas</strong> consecutivas (n=4, k=24). Para cada hora se calcula X̄
+            (promedio de las 4 piezas) y R (rango). Se pide construir los gráficos X̄ y R,
+            calcular los límites y determinar si el proceso está bajo control.
+          </p>
+          <div class="formula-box" style="margin-top:10px">
+            Constantes para n=4: &nbsp; A₂ = 0.729 &nbsp;|&nbsp; D₃ = 0 &nbsp;|&nbsp; D₄ = 2.282
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">1</div><h4>Datos — X̄ y R por hora</h4></div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Hora</th><th>X̄</th><th>R</th><th>Hora</th><th>X̄</th><th>R</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>3.25</td><td>0.71</td><td>13</td><td>3.11</td><td>0.85</td></tr>
+                  <tr><td>2</td><td>3.11</td><td>1.18</td><td>14</td><td>2.83</td><td>1.31</td></tr>
+                  <tr><td>3</td><td>3.22</td><td>1.43</td><td>15</td><td>3.12</td><td>1.06</td></tr>
+                  <tr><td>4</td><td>3.39</td><td>1.26</td><td>16</td><td>2.86</td><td>0.50</td></tr>
+                  <tr><td>5</td><td>3.07</td><td>1.17</td><td>17</td><td>2.86</td><td>1.43</td></tr>
+                  <tr><td>6</td><td>2.86</td><td>0.32</td><td>18</td><td>2.74</td><td>1.29</td></tr>
+                  <tr><td>7</td><td>3.05</td><td>0.53</td><td>19</td><td>3.13</td><td>1.41</td></tr>
+                  <tr><td>8</td><td>2.65</td><td>1.13</td><td>20</td><td>2.89</td><td>1.09</td></tr>
+                  <tr><td>9</td><td>3.02</td><td>0.71</td><td>21</td><td>2.65</td><td>1.08</td></tr>
+                  <tr><td>10</td><td>2.85</td><td>1.33</td><td>22</td><td>3.28</td><td>0.46</td></tr>
+                  <tr><td>11</td><td>2.83</td><td>1.17</td><td>23</td><td>2.94</td><td>1.58</td></tr>
+                  <tr><td>12</td><td>2.97</td><td>0.40</td><td>24</td><td>2.64</td><td>0.97</td></tr>
+                  <tr>
+                    <td class="origin" colspan="2"><strong>ΣX̄ = 71.32</strong></td>
+                    <td class="origin"><strong>ΣR = 24.37</strong></td>
+                    <td colspan="3"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">2</div><h4>Gran Media X̄̄ y Rango Promedio R̄</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              X̄̄ = ΣX̄ / k = 71.32 / 24 = <strong>2.972</strong><br><br>
+              R̄ = ΣR / k = 24.37 / 24 = <strong>1.015</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">3</div><h4>Límites de Control</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              <strong>Gráfico X̄:</strong><br>
+              LCS<sub>X̄</sub> = X̄̄ + A₂ × R̄ = 2.972 + 0.729(1.015) = <strong>3.712</strong><br>
+              LC<sub>X̄</sub> = X̄̄ = <strong>2.972</strong><br>
+              LCI<sub>X̄</sub> = X̄̄ − A₂ × R̄ = 2.972 − 0.729(1.015) = <strong>2.231</strong><br><br>
+              <strong>Gráfico R:</strong><br>
+              LCS<sub>R</sub> = D₄ × R̄ = 2.282 × 1.015 = <strong>2.317</strong><br>
+              LC<sub>R</sub> = R̄ = <strong>1.015</strong><br>
+              LCI<sub>R</sub> = D₃ × R̄ = 0 × 1.015 = <strong>0</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Gráfico</th><th>LCI</th><th>LC</th><th>LCS</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">X̄</td><td>2.231</td><td class="highlight">2.972</td><td>3.712</td></tr>
+                  <tr><td class="origin">R</td><td>0</td><td class="highlight">1.015</td><td>2.317</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Verificación de control</div>
+              Gráfico X̄: todos los valores están entre [2.231, 3.712]. Mínimo: 2.64 ✓ — Máximo: 3.39 ✓<br>
+              Gráfico R: todos los rangos están entre [0, 2.317]. Mínimo: 0.32 ✓ — Máximo: 1.58 ✓<br>
+              <strong>→ Ningún punto fuera de los límites en ninguno de los dos gráficos.</strong>
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión:</strong> El proceso de corte de precisión de alambre <strong>está bajo control
+              estadístico</strong>. Las variaciones observadas son normales del proceso (causas comunes).
+              No se identifican causas especiales que requieran intervención.
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== EJERCICIO 2 ===== -->
+        <div class="part-label">Ejercicio 2 — Uniones de Soldaduras (Gráfico p)</div>
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Planteamiento</h3>
+          <p>
+            Se inspeccionan <strong>500 uniones soldadas</strong> por día durante
+            <strong>21 días</strong> consecutivos (n=500, k=21). Se registra el número de defectos
+            por día. Se pide construir un gráfico de fracción defectuosa (p chart).
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">1</div><h4>Datos y Fracción Defectuosa por Día</h4></div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Día</th><th>Defectos</th><th>p = d/500</th><th>Día</th><th>Defectos</th><th>p = d/500</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td class="highlight">106</td><td class="highlight">0.2120</td><td>12</td><td class="highlight">37</td><td class="highlight">0.0740</td></tr>
+                  <tr><td>2</td><td class="highlight">116</td><td class="highlight">0.2320</td><td>13</td><td class="highlight">25</td><td class="highlight">0.0500</td></tr>
+                  <tr><td>3</td><td class="highlight">164</td><td class="highlight">0.3280</td><td>14</td><td>88</td><td>0.1760</td></tr>
+                  <tr><td>4</td><td>89</td><td>0.1780</td><td>15</td><td class="highlight">101</td><td class="highlight">0.2020</td></tr>
+                  <tr><td>5</td><td>99</td><td>0.1980</td><td>16</td><td>64</td><td>0.1280</td></tr>
+                  <tr><td>6</td><td class="highlight">40</td><td class="highlight">0.0800</td><td>17</td><td class="highlight">51</td><td class="highlight">0.1020</td></tr>
+                  <tr><td>7</td><td class="highlight">112</td><td class="highlight">0.2240</td><td>18</td><td>74</td><td>0.1480</td></tr>
+                  <tr><td>8</td><td class="highlight">36</td><td class="highlight">0.0720</td><td>19</td><td>71</td><td>0.1420</td></tr>
+                  <tr><td>9</td><td>69</td><td>0.1380</td><td>20</td><td class="highlight">43</td><td class="highlight">0.0860</td></tr>
+                  <tr><td>10</td><td>74</td><td>0.1480</td><td>21</td><td>80</td><td>0.1600</td></tr>
+                  <tr><td>11</td><td class="highlight">42</td><td class="highlight">0.0840</td><td colspan="3"></td></tr>
+                  <tr>
+                    <td class="origin" colspan="2"><strong>Σd = 1581</strong></td>
+                    <td class="origin" colspan="4">Total inspeccionado: 21 × 500 = 10 500</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:.82rem; margin-top:6px; color:var(--text-muted)">Valores resaltados = fuera de los límites de control (a calcular).</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">2</div><h4>Fracción Defectuosa Promedio p̄ y Límites de Control</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              p̄ = Σd / (n × k) = 1581 / 10 500 = <strong>0.1506</strong> (15.06%)<br><br>
+              LCS<sub>p</sub> = p̄ + 3√(p̄(1−p̄)/n) = 0.1506 + 3√(0.1506 × 0.8494 / 500) = 0.1506 + 3(0.01599) = <strong>0.1986</strong><br>
+              LC<sub>p</sub> = p̄ = <strong>0.1506</strong><br>
+              LCI<sub>p</sub> = p̄ − 3√(p̄(1−p̄)/n) = 0.1506 − 0.0480 = <strong>0.1026</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Límite</th><th>Fracción</th><th>En cantidad de defectos (×500)</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">LCS</td><td class="assigned">0.1986 (19.86%)</td><td class="assigned">≈ 99 defectos</td></tr>
+                  <tr><td class="origin">LC</td><td class="highlight">0.1506 (15.06%)</td><td class="highlight">≈ 75 defectos</td></tr>
+                  <tr><td class="origin">LCI</td><td class="assigned">0.1026 (10.26%)</td><td class="assigned">≈ 51 defectos</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Días fuera de control — 12 de 21 días</div>
+              Por encima del LCS (> 99): Días 1 (106), 2 (116), 3 (164), 7 (112), 15 (101)<br>
+              Por debajo del LCI (&lt; 51): Días 6 (40), 8 (36), 11 (42), 12 (37), 13 (25), 17 (51), 20 (43)
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión:</strong> El proceso de soldadura <strong>NO está bajo control estadístico</strong>.
+              12 de 21 días presentan una fracción defectuosa fuera del rango [10.26%, 19.86%]. Las causas
+              pueden ser fallas del equipo, cambios de material o errores del operario. Se recomienda
+              investigar los días extremos (Día 3 con 32.8% y Día 13 con 5.0%) para identificar qué
+              factores generaron esa variación tan pronunciada.
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== EJERCICIO 3 ===== -->
+        <div class="part-label">Ejercicio 3 — Barras de Aluminio (X̄-R + Cp / Cpk)</div>
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Planteamiento</h3>
+          <p>
+            Se producen barras de aluminio con especificación <strong>0.5035 ± 0.0010 pulgadas</strong>
+            (LSL=0.5025, USL=0.5045). Se toman <strong>20 muestras de 5 barras</strong> cada una
+            (n=5, k=20). Los valores X̄ y R están en unidades codificadas (×10 000 sobre 0.5000).
+          </p>
+          <div class="formula-box" style="margin-top:10px">
+            En unidades codificadas: LSL=25 | Objetivo=35 | USL=45<br>
+            Constantes para n=5: A₂=0.577 | D₃=0 | D₄=2.114 | d₂=2.326
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">1</div><h4>Datos — X̄ y R por muestra</h4></div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Muestra</th><th>X̄</th><th>R</th><th>Muestra</th><th>X̄</th><th>R</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>34.2</td><td>3</td><td>11</td><td>35.4</td><td>8</td></tr>
+                  <tr><td>2</td><td>31.6</td><td>4</td><td>12</td><td>34.0</td><td>6</td></tr>
+                  <tr><td>3</td><td>31.8</td><td>4</td><td>13</td><td>36.0</td><td>4</td></tr>
+                  <tr><td>4</td><td>33.4</td><td>5</td><td>14</td><td>37.2</td><td>7</td></tr>
+                  <tr><td>5</td><td>35.0</td><td>4</td><td>15</td><td>35.2</td><td>3</td></tr>
+                  <tr><td>6</td><td>32.1</td><td>2</td><td>16</td><td>33.4</td><td>10</td></tr>
+                  <tr><td>7</td><td>32.6</td><td>7</td><td>17</td><td>35.0</td><td>4</td></tr>
+                  <tr><td>8</td><td>33.8</td><td>9</td><td>18</td><td>34.4</td><td>7</td></tr>
+                  <tr><td>9</td><td>34.8</td><td>10</td><td>19</td><td>33.9</td><td>8</td></tr>
+                  <tr><td class="highlight">10</td><td class="highlight">38.6 ⚠</td><td>4</td><td>20</td><td>34.0</td><td>4</td></tr>
+                  <tr>
+                    <td class="origin" colspan="2"><strong>ΣX̄ = 686.4</strong></td>
+                    <td class="origin"><strong>ΣR = 113</strong></td>
+                    <td colspan="3"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">2</div><h4>Límites de Control Iniciales (k=20)</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              X̄̄ = 686.4 / 20 = <strong>34.32</strong> &nbsp;|&nbsp; R̄ = 113 / 20 = <strong>5.65</strong><br><br>
+              LCS<sub>X̄</sub> = 34.32 + 0.577(5.65) = <strong>37.58</strong><br>
+              LC<sub>X̄</sub> = <strong>34.32</strong><br>
+              LCI<sub>X̄</sub> = 34.32 − 0.577(5.65) = <strong>31.06</strong><br><br>
+              LCS<sub>R</sub> = 2.114 × 5.65 = <strong>11.94</strong> &nbsp;|&nbsp; LC<sub>R</sub> = <strong>5.65</strong> &nbsp;|&nbsp; LCI<sub>R</sub> = <strong>0</strong>
+            </div>
+            <div class="result-box" style="margin-top:10px">
+              <div class="result-title">Punto fuera de control detectado</div>
+              Muestra 10: X̄ = 38.6 &gt; LCS<sub>X̄</sub> = 37.58 → <strong>FUERA DE CONTROL</strong><br>
+              Gráfico R: todos los rangos ≤ 10 &lt; LCS<sub>R</sub>=11.94 → todos bajo control ✓
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">3</div><h4>Eliminar Muestra 10 y Recalcular (k=19)</h4></div>
+          <div class="step-body">
+            <p>El enunciado indica que pueden encontrarse causas asignables → se elimina la muestra 10 (X̄=38.6, R=4):</p>
+            <div class="formula-box" style="margin-top:10px">
+              ΣX̄<sub>rev</sub> = 686.4 − 38.6 = 647.8 &nbsp;|&nbsp; ΣR<sub>rev</sub> = 113 − 4 = 109<br><br>
+              X̄̄<sub>rev</sub> = 647.8 / 19 = <strong>34.095</strong> &nbsp;|&nbsp; R̄<sub>rev</sub> = 109 / 19 = <strong>5.737</strong><br><br>
+              LCS<sub>X̄</sub> = 34.095 + 0.577(5.737) = <strong>37.405</strong><br>
+              LC<sub>X̄</sub> = <strong>34.095</strong><br>
+              LCI<sub>X̄</sub> = 34.095 − 0.577(5.737) = <strong>30.785</strong><br><br>
+              LCS<sub>R</sub> = 2.114 × 5.737 = <strong>12.128</strong> &nbsp;|&nbsp; LC<sub>R</sub> = <strong>5.737</strong> &nbsp;|&nbsp; LCI<sub>R</sub> = <strong>0</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:10px">
+              <table>
+                <thead><tr><th>Gráfico</th><th>LCI</th><th>LC</th><th>LCS</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">X̄ revisado</td><td>30.785</td><td class="highlight">34.095</td><td>37.405</td></tr>
+                  <tr><td class="origin">R revisado</td><td>0</td><td class="highlight">5.737</td><td>12.128</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:8px; font-size:.84rem">Todas las 19 muestras restantes caen dentro de los límites revisados → <strong>proceso bajo control estadístico</strong>.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">4</div><h4>Índices de Capacidad Cp y Cpk</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              σ̂ = R̄<sub>rev</sub> / d₂ = 5.737 / 2.326 = <strong>2.466</strong><br><br>
+              <strong>Cp</strong> = (USL − LSL) / (6σ̂) = (45 − 25) / (6 × 2.466) = 20 / 14.796 = <strong>1.35</strong><br><br>
+              <strong>Cpk</strong> = mín [(45 − 34.095)/(3 × 2.466), (34.095 − 25)/(3 × 2.466)]<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = mín [10.905/7.398, 9.095/7.398]<br>
+              &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; = mín [1.47, 1.23] = <strong>1.23</strong>
+            </div>
+            <div class="tbl-wrap" style="margin-top:12px">
+              <table>
+                <thead><tr><th>Índice</th><th>Resultado</th><th>Interpretación</th></tr></thead>
+                <tbody>
+                  <tr><td class="origin">Cp</td><td class="assigned">1.35</td><td>Buena capacidad potencial — proceso con margen de seguridad</td></tr>
+                  <tr><td class="origin">Cpk</td><td class="highlight">1.23</td><td>Proceso capaz, pero no perfectamente centrado en el objetivo</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="font-size:.84rem; margin-top:8px">Cpk &lt; Cp indica que la media (34.095) está más cerca del LSL=25 que del USL=45 en proporción relativa → el proceso está descentrado hacia arriba.</p>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">5</div><h4>Porcentaje de Defectos</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              z<sub>LSL</sub> = (LSL − μ) / σ̂ = (25 − 34.095) / 2.466 = <strong>−3.69</strong><br>
+              z<sub>USL</sub> = (USL − μ) / σ̂ = (45 − 34.095) / 2.466 = <strong>+4.42</strong><br><br>
+              P(defecto) = P(Z &lt; −3.69) + P(Z &gt; 4.42) ≈ 0.000112 + ≈ 0 = <strong>0.000118 = 0.0118%</strong>
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión final E3:</strong> Tras eliminar la muestra 10 (causa asignable identificada),
+              el proceso queda bajo control estadístico. Los índices Cp=1.35 y Cpk=1.23 confirman que el
+              proceso <strong>tiene capacidad suficiente para cumplir las especificaciones</strong>.
+              Sin embargo, Cpk &lt; Cp indica que el proceso no está perfectamente centrado — se recomienda
+              ajustar el dado de extrusión para acercar la media al objetivo de 35 (0.5035 pulg.) y así
+              reducir el riesgo de defectos hacia el límite inferior. El porcentaje de defectos estimado
+              es apenas <strong>0.0118%</strong>.
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== EJERCICIO 4 ===== -->
+        <div class="part-label">Ejercicio 4 — Llenado de Vasos de Helado (Gráfico X̄)</div>
+
+        <div class="card">
+          <h3><span class="icon">📝</span> Planteamiento</h3>
+          <p>
+            Se toman muestras de <strong>25 vasos de helado por día</strong> durante
+            <strong>20 días</strong> (n=25, k=20). Se registran el peso promedio X̄ y el rango R.
+            El enunciado pide únicamente el gráfico X̄, con media y desviación estándar desconocidas
+            (se estiman de los datos). Los totales ya están dados en la tabla.
+          </p>
+          <div class="formula-box" style="margin-top:10px">
+            Constante para n=25: A₂ = 0.153<br>
+            Totales dados: ΣX̄ = 5081.7 | ΣR = 79.9 | X̄̄ = 254.085 | R̄ = 3.996
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">1</div><h4>Datos — X̄ y R por día</h4></div>
+          <div class="step-body">
+            <div class="tbl-wrap">
+              <table>
+                <thead>
+                  <tr><th>Día</th><th>X̄ (g)</th><th>R</th><th>Día</th><th>X̄ (g)</th><th>R</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td class="highlight">253.4</td><td>5.4</td><td>11</td><td class="highlight">258.0</td><td>5.2</td></tr>
+                  <tr><td>2</td><td class="highlight">256.4</td><td>3.2</td><td>12</td><td>254.2</td><td>3.4</td></tr>
+                  <tr><td>3</td><td class="highlight">249.1</td><td>4.8</td><td>13</td><td class="highlight">243.8</td><td>4.0</td></tr>
+                  <tr><td>4</td><td class="highlight">259.0</td><td>3.7</td><td>14</td><td class="highlight">248.0</td><td>2.9</td></tr>
+                  <tr><td>5</td><td class="highlight">261.2</td><td>4.2</td><td>15</td><td>254.3</td><td>3.8</td></tr>
+                  <tr><td>6</td><td class="highlight">251.5</td><td>3.0</td><td>16</td><td class="highlight">260.4</td><td>5.1</td></tr>
+                  <tr><td>7</td><td class="highlight">255.0</td><td>3.2</td><td>17</td><td class="highlight">247.1</td><td>4.5</td></tr>
+                  <tr><td>8</td><td>254.5</td><td>2.9</td><td>18</td><td>253.7</td><td>2.5</td></tr>
+                  <tr><td>9</td><td class="highlight">260.7</td><td>2.5</td><td>19</td><td class="highlight">247.2</td><td>4.3</td></tr>
+                  <tr><td>10</td><td class="highlight">265.2</td><td>6.1</td><td>20</td><td class="highlight">249.0</td><td>5.2</td></tr>
+                  <tr>
+                    <td class="origin" colspan="2"><strong>ΣX̄ = 5081.7</strong></td>
+                    <td class="origin"><strong>ΣR = 79.9</strong></td>
+                    <td colspan="3"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="step-header"><div class="step-num">2</div><h4>Cálculo de X̄̄, R̄ y Límites del Gráfico X̄</h4></div>
+          <div class="step-body">
+            <div class="formula-box">
+              X̄̄ = ΣX̄ / k = 5081.7 / 20 = <strong>254.085 g</strong><br>
+              R̄ = ΣR / k = 79.9 / 20 = <strong>3.996</strong> (redondeado = 3.996)<br><br>
+              LCS<sub>X̄</sub> = X̄̄ + A₂ × R̄ = 254.085 + 0.153(3.996) = 254.085 + 0.611 = <strong>254.696 g</strong><br>
+              LC<sub>X̄</sub> = <strong>254.085 g</strong><br>
+              LCI<sub>X̄</sub> = 254.085 − 0.611 = <strong>253.474 g</strong>
+            </div>
+            <div class="result-box" style="margin-top:12px">
+              <div class="result-title">Días dentro de los límites [253.474 , 254.696]</div>
+              <strong>Solo 4 días bajo control:</strong> Día 8 (254.5 ✓), Día 12 (254.2 ✓), Día 15 (254.3 ✓), Día 18 (253.7 ✓)<br><br>
+              <strong>16 días FUERA de control:</strong> 1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 16, 17, 19, 20
+            </div>
+            <div class="callout" style="margin-top:12px">
+              <strong>Conclusión:</strong> El proceso de llenado de vasos de helado <strong>NO está bajo control
+              estadístico</strong>. Solo 4 de los 20 días caen dentro de los límites. La variación entre
+              días es enorme (de 243.8 g a 265.2 g) mientras que la variación dentro de cada día es pequeña
+              (R̄=3.996 g con n=25). Esto indica la existencia de causas especiales sistemáticas que varían
+              el proceso día a día: diferente operario por turno, temperatura ambiente, calibración diaria
+              del dosificador, o variación en el producto base. Se recomienda investigar estas fuentes y
+              establecer un procedimiento de calibración diaria antes de la producción.
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /t6-ejercicio -->
+    </div><!-- /tema6 -->
+
+  </main>
+</div><!-- /layout -->
+
+<script src="script.js"></script>
+</body>
+</html>
