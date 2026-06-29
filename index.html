@@ -157,14 +157,14 @@
         <div class="card">
           <h3><span class="icon">🚚</span> ¿Qué es un Modelo de Transporte?</h3>
           <p>
-            Un modelo de transporte es una herramienta de investigación de operaciones que permite
-            determinar <strong>cuántas unidades enviar desde cada punto de origen hacia cada punto de destino</strong>,
-            respetando las capacidades de oferta y los requerimientos de demanda, con el objetivo de
-            optimizar (minimizar costos o maximizar ganancias) la función objetivo total.
+            Es un método para decidir <strong>cuántas unidades mandar de cada bodega (origen) a cada destino</strong>,
+            tomando en cuenta cuánto puede dar cada origen y cuánto necesita cada destino.
+            El objetivo puede ser gastar lo menos posible o ganar lo más posible.
           </p>
           <p style="margin-top:10px">
-            A diferencia de la programación lineal general, este modelo aprovecha la estructura
-            especial de la red origen-destino para resolverse de forma algorítmica y eficiente.
+            Lo que lo hace diferente a la programación lineal normal es que tiene una estructura de tabla
+            que hace mucho más fácil la resolución. No hay que plantear un sistema de ecuaciones enorme,
+            sino trabajar con la tabla iterativamente.
           </p>
         </div>
 
@@ -173,84 +173,79 @@
           <div class="concept-grid">
             <div class="concept-card">
               <h4>Minimización</h4>
-              <p>Busca reducir el costo, tiempo o distancia total del traslado de bienes entre orígenes y destinos.</p>
+              <p>Se usa cuando queremos reducir costos, tiempo o distancia. La pregunta es: ¿cómo distribuyo la mercancía gastando lo menos posible?</p>
             </div>
             <div class="concept-card">
               <h4>Maximización</h4>
-              <p>Busca obtener la mayor ganancia, utilidad o beneficio posible al distribuir los recursos disponibles.</p>
+              <p>Se usa cuando queremos ganar lo más posible. En vez de minimizar costos, maximizamos la ganancia de cada ruta de distribución.</p>
             </div>
             <div class="concept-card">
               <h4>Modelo Balanceado</h4>
-              <p>La oferta total es igual a la demanda total. No se requieren filas ni columnas ficticias. Se puede aplicar el algoritmo directamente.</p>
+              <p>Cuando la oferta total es igual a la demanda total. Es el caso ideal porque no hay que agregar filas ni columnas ficticias, se trabaja directo con los datos.</p>
             </div>
             <div class="concept-card">
               <h4>Modelo Desbalanceado</h4>
-              <p>La oferta y la demanda difieren. Se agrega una <em>fila ficticia</em> (si demanda &gt; oferta) o una <em>columna ficticia</em> (si oferta &gt; demanda) con costos cero para equilibrar el sistema.</p>
+              <p>Cuando oferta y demanda no coinciden. Se agrega una <em>fila o columna ficticia</em> con ceros para equilibrar el sistema antes de resolver.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚖️</span> Transporte vs. Asignación: Dos Enfoques del Mismo Desafío Logístico</h3>
+          <h3><span class="icon">⚖️</span> Transporte vs. Asignación</h3>
           <div class="concept-grid">
             <div class="concept-card">
               <h4>Modelo de Transporte</h4>
-              <p>Distribuye bienes desde múltiples orígenes hacia múltiples destinos. Las capacidades de oferta y demanda son variables. El objetivo clásico es minimizar el costo total de envío.</p>
+              <p>Se manda mercancía de varios orígenes a varios destinos en cantidades variables. La oferta y la demanda pueden ser distintas en cada nodo.</p>
             </div>
             <div class="concept-card">
               <h4>Modelo de Asignación</h4>
-              <p>Es un caso especial del transporte donde la oferta y la demanda son exactamente 1 en cada nodo. Se aplica para asignaciones 1:1 (por ejemplo, un trabajador a una tarea), buscando minimizar el costo o tiempo total.</p>
+              <p>Es un caso especial donde cada origen le envía exactamente a un destino (relación 1 a 1). Típico cuando hay que asignar personas a tareas o camiones a rutas.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚙️</span> El Motor de Optimización: De la Aproximación a la Perfección</h3>
-          <p>Para resolver estos modelos se sigue un proceso de dos fases:</p>
+          <h3><span class="icon">⚙️</span> Cómo se resuelve: Vogel + Salto de Piedra</h3>
+          <p>La resolución se hace en dos etapas:</p>
           <div class="concept-grid" style="margin-top:14px">
             <div class="concept-card">
-              <h4>Fase 1 — Aproximación de Vogel</h4>
+              <h4>Aproximación de Vogel</h4>
               <p>
-                Método heurístico basado en penalizaciones. Para cada fila y columna se calcula
-                la diferencia entre los dos costos más bajos (o ganancias más altas). Se asigna
-                el máximo posible a la celda óptima de la fila/columna con mayor penalización.
-                Produce una solución básica de alta calidad como punto de partida.
+                Calcula penalizaciones por fila y columna (diferencia entre los dos costos más bajos).
+                Se empieza asignando en la fila o columna de mayor penalización.
+                Nos da una buena solución inicial para arrancar.
               </p>
             </div>
             <div class="concept-card">
-              <h4>Fase 2 — Salto de Piedra en Piedra</h4>
+              <h4>Salto de Piedra en Piedra</h4>
               <p>
-                Prueba matemática de optimalidad. Para cada celda vacía de la solución de Vogel
-                se traza un circuito cerrado alternando signos (+, −, +, −). Si ningún circuito
-                mejora el objetivo, la solución es óptima. Si alguno lo mejora (Δ &gt; 0 en
-                maximización), se realinea la distribución.
+                Con esto verificamos si la solución de Vogel ya es la óptima.
+                Para cada celda vacía trazamos un circuito cerrado y calculamos su delta (Δ).
+                Si ningún delta mejora el resultado, la solución es óptima.
               </p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">🔄</span> Resolución del Modelo de Asignación (Método Húngaro Adaptado)</h3>
-          <p>Cuando el problema es de maximización en una matriz de asignación, se sigue este procedimiento:</p>
+          <h3><span class="icon">🔄</span> Método Húngaro (para Asignación)</h3>
+          <p>Cuando la asignación es de maximización, se usa este procedimiento:</p>
           <ol style="margin-top:10px">
-            <li>Tomar el <strong>valor máximo</strong> de toda la matriz y restarlo con cada celda para obtener una matriz de costos de oportunidad.</li>
-            <li>Para cada fila, restar el <strong>mínimo de la fila</strong> a todas sus celdas.</li>
-            <li>Para cada columna, restar el <strong>mínimo de la columna</strong> a todas sus celdas.</li>
-            <li>Seleccionar las celdas en <strong>cero</strong> como las asignaciones óptimas y calcular la función objetivo usando los valores originales.</li>
+            <li>Restar cada celda del <strong>valor máximo</strong> de la matriz para convertirla a minimización.</li>
+            <li>Restar el <strong>mínimo de cada fila</strong> a todas las celdas de esa fila.</li>
+            <li>Restar el <strong>mínimo de cada columna</strong> a todas las celdas de esa columna.</li>
+            <li>Los ceros que quedan son las <strong>asignaciones óptimas</strong>. Se calculan los resultados con los valores originales.</li>
           </ol>
           <div class="formula-box" style="margin-top:14px">
-            <strong>Función objetivo (ejemplo):</strong><br>
-            Z = Σ(valor original de cada celda asignada) = máximo impacto total
+            <strong>Función objetivo:</strong><br>
+            Z = suma de los valores originales de cada celda asignada
           </div>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> Los modelos de transporte y asignación son herramientas
-          poderosas para la toma de decisiones logísticas. Su valor radica en que transforman un
-          problema de distribución complejo en un algoritmo estructurado que garantiza la solución
-          óptima. La clave está en identificar correctamente el tipo de modelo (minimización o
-          maximización, balanceado o no), aplicar Vogel para obtener una buena solución inicial
-          y verificar su optimalidad con el método de Salto de Piedra.
+          <strong>En resumen:</strong> Estos modelos sirven para resolver problemas de distribución de forma ordenada.
+          Lo más importante es identificar si es minimización o maximización y si el modelo está balanceado.
+          Después se aplica Vogel para obtener una solución inicial y Salto de Piedra para confirmar que es la óptima.
         </div>
 
       </div><!-- /t1-resumen -->
@@ -783,25 +778,26 @@
         <div class="card">
           <h3><span class="icon">🌐</span> ¿Qué son los Modelos de Redes?</h3>
           <p>
-            Un modelo de redes representa un sistema de conexiones como un <strong>grafo G = (N, A)</strong>,
-            donde cada componente tiene un papel matemático preciso:
+            Un modelo de redes es básicamente un mapa matemático donde los <strong>nodos</strong> son lugares o paradas,
+            y los <strong>arcos</strong> son las conexiones entre ellos con algún valor como distancia o costo.
+            Lo usamos para analizar problemas de rutas, distribución o conexiones.
           </p>
           <div class="concept-grid" style="margin-top:12px">
             <div class="concept-card">
               <h4>Nodos (N)</h4>
-              <p>Puntos geográficos o lógicos clave: origen, destinos intermedios y destino final. Ejemplos: puertos, ciudades, almacenes, intersecciones viales.</p>
+              <p>Los puntos de la red: pueden ser ciudades, puertos, almacenes o cualquier lugar importante dentro del sistema.</p>
             </div>
             <div class="concept-card">
               <h4>Arcos (A)</h4>
-              <p>Conexiones entre pares de nodos. Cada arco (i, j) tiene un peso asociado cᵢⱼ que puede representar distancia, tiempo, costo o capacidad.</p>
+              <p>Las conexiones entre los nodos. Cada arco tiene un peso que puede ser distancia, tiempo o costo según el problema.</p>
             </div>
             <div class="concept-card">
               <h4>Red dirigida</h4>
-              <p>El flujo solo puede ir en una dirección por cada arco. Modela calles de un solo sentido o tuberías con dirección fija.</p>
+              <p>Solo se puede ir en una dirección por cada arco. Como una calle de un solo sentido.</p>
             </div>
             <div class="concept-card">
               <h4>Red no dirigida</h4>
-              <p>Los arcos son bidireccionales: se puede viajar en ambos sentidos. Representa carreteras, redes eléctricas o conexiones de fibra óptica.</p>
+              <p>Se puede ir en ambas direcciones. Como una carretera normal donde podés ir y volver por el mismo camino.</p>
             </div>
           </div>
         </div>
@@ -845,84 +841,73 @@
         <div class="card">
           <h3><span class="icon">🗺️</span> Algoritmo de Dijkstra (Ruta Más Corta)</h3>
           <p>
-            El algoritmo de Dijkstra resuelve el problema de la ruta más corta desde un nodo origen
-            hacia todos los demás nodos de la red. Se basa en el <strong>método de etiquetado iterativo</strong>:
+            Dijkstra es el algoritmo que usamos para encontrar el camino más corto entre dos puntos de una red.
+            La lógica es ir asignando distancias de forma progresiva: empezamos desde el origen con distancia 0
+            y vamos actualizando la distancia a los nodos vecinos en cada paso.
           </p>
           <ol style="margin-top:12px">
             <li>
-              <strong>Inicialización:</strong> asignar etiqueta permanente <em>[0, —]</em> al nodo origen.
-              Todos los demás nodos reciben etiqueta temporal <em>[∞]</em>.
+              <strong>Inicio:</strong> el nodo origen recibe distancia <em>0</em> (permanente).
+              Todos los demás empiezan con distancia ∞ (desconocida).
             </li>
             <li>
-              <strong>Propagación:</strong> para cada nodo adyacente al último nodo permanente, calcular
-              la etiqueta temporal: d[j] = d[i] + cᵢⱼ. Si esta distancia es menor que la actual, actualizar.
+              <strong>Actualización:</strong> desde el último nodo permanente, calculamos la distancia acumulada a sus vecinos y la actualizamos si encontramos una ruta más corta.
             </li>
             <li>
-              <strong>Selección:</strong> de todos los nodos con etiqueta temporal, elegir el de
-              <em>menor distancia acumulada</em> y convertirlo en permanente.
+              <strong>Selección:</strong> el nodo con menor distancia acumulada pasa a ser permanente.
             </li>
             <li>
-              <strong>Repetir</strong> pasos 2 y 3 hasta que el nodo destino reciba etiqueta permanente.
+              <strong>Repetir</strong> hasta llegar al nodo destino.
             </li>
             <li>
-              <strong>Rastreo:</strong> reconstruir la ruta óptima siguiendo hacia atrás las etiquetas permanentes.
+              <strong>Rastreo:</strong> seguimos hacia atrás las etiquetas permanentes para reconstruir la ruta.
             </li>
           </ol>
           <div class="formula-box" style="margin-top:14px">
-            <strong>Propiedad clave:</strong> una vez que un nodo recibe etiqueta permanente, su
-            distancia es definitiva y no puede ser mejorada por ningún camino alternativo.
+            <strong>Punto importante:</strong> una vez que un nodo queda permanente, su distancia ya no cambia.
+            No puede haber un camino más corto para llegar a él.
           </div>
         </div>
 
         <div class="card">
           <h3><span class="icon">🌲</span> Algoritmo de Kruskal (Árbol de Expansión Mínima)</h3>
           <p>
-            El Árbol de Expansión Mínima (AEM) es el subconjunto de arcos que conecta los <em>n</em>
-            nodos de la red usando exactamente <em>n − 1</em> arcos, sin formar ciclos y minimizando
-            la suma total de pesos. El algoritmo de Kruskal lo construye con una estrategia voraz:
+            Kruskal nos ayuda a conectar todos los nodos de una red con el menor costo total posible.
+            La idea es sencilla: ordenar todos los arcos de menor a mayor y agregarlos uno por uno,
+            siempre que no formen un ciclo. Al final todos los nodos quedan conectados con el mínimo posible.
           </p>
           <ol style="margin-top:12px">
-            <li><strong>Ordenar</strong> todos los arcos de menor a mayor peso (o distancia).</li>
+            <li><strong>Ordenar</strong> todos los arcos de menor a mayor peso.</li>
             <li>
-              <strong>Seleccionar</strong> el arco de menor peso que <em>no forme un ciclo</em> con
-              los arcos ya elegidos (se usa la estructura de conjuntos disjuntos para detectar ciclos).
+              <strong>Agregar</strong> el arco más barato disponible, siempre que no forme un ciclo con los ya agregados.
             </li>
-            <li><strong>Agregar</strong> ese arco al árbol en construcción.</li>
-            <li>
-              <strong>Repetir</strong> pasos 2 y 3 hasta agregar exactamente <em>n − 1</em> arcos.
-              En ese momento todos los nodos están conectados.
-            </li>
+            <li><strong>Repetir</strong> hasta tener exactamente <em>n − 1</em> arcos (con n nodos).</li>
           </ol>
           <div class="formula-box" style="margin-top:14px">
-            <strong>Diferencia clave con la Ruta Más Corta:</strong> el AEM conecta TODOS los nodos
-            (infraestructura total), mientras que Dijkstra busca el camino óptimo entre solo dos nodos
-            específicos (tránsito puntual).
+            <strong>Diferencia con Dijkstra:</strong> Kruskal conecta TODOS los nodos al menor costo total,
+            mientras que Dijkstra busca la ruta más corta entre dos nodos específicos.
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">∑</span> Formulación Matemática (Ruta Más Corta como PL)</h3>
-          <p>El problema de la ruta más corta puede plantearse como un modelo de programación lineal binaria:</p>
+          <h3><span class="icon">∑</span> La Ruta Más Corta como modelo de PL</h3>
+          <p>El problema de la ruta más corta también se puede formular como programación lineal binaria:</p>
           <div class="formula-box" style="margin-top:12px">
-            <strong>Variable de decisión:</strong><br>
-            xᵢⱼ = 1 si el arco (i, j) se incluye en la ruta; 0 en caso contrario<br><br>
-            <strong>Función objetivo:</strong><br>
-            Minimizar Z = Σ cᵢⱼ · xᵢⱼ   para todo (i, j) ∈ A<br><br>
-            <strong>Restricciones de balance de flujo:</strong><br>
-            Σ xᵢⱼ − Σ xₖᵢ = +1  si i es el origen<br>
-            Σ xᵢⱼ − Σ xₖᵢ =  0  si i es un nodo intermedio<br>
-            Σ xᵢⱼ − Σ xₖᵢ = −1  si i es el destino<br><br>
-            <strong>No negatividad e integralidad:</strong> xᵢⱼ ∈ {0, 1}
+            <strong>Variable:</strong><br>
+            xᵢⱼ = 1 si se usa el arco (i, j); 0 si no se usa<br><br>
+            <strong>Objetivo:</strong><br>
+            Minimizar Z = Σ cᵢⱼ · xᵢⱼ   (suma de costos de los arcos usados)<br><br>
+            <strong>Balance de flujo en cada nodo:</strong><br>
+            Entradas − Salidas = +1 en el origen, 0 en los intermedios, −1 en el destino<br><br>
+            <strong>Variables binarias:</strong> xᵢⱼ ∈ {0, 1}
           </div>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> Los modelos de redes transforman problemas de
-          infraestructura y logística en grafos matemáticos. La Ruta Más Corta (Dijkstra) optimiza
-          el tránsito puntual de un origen a un destino; el Árbol de Expansión Mínima (Kruskal)
-          diseña la red de menor costo que mantiene todos los nodos comunicados. Ambos son
-          complementarios: uno responde "cómo viajar eficientemente", el otro "cómo construir
-          eficientemente".
+          <strong>En resumen:</strong> Los modelos de redes convierten problemas de rutas e infraestructura
+          en grafos con nodos y arcos. Dijkstra resuelve "¿cuál es el camino más corto entre dos puntos?",
+          y Kruskal resuelve "¿cómo conecto todos los nodos gastando lo menos posible?".
+          Son dos herramientas distintas pero complementarias.
         </div>
 
       </div><!-- /t3-resumen -->
@@ -1328,10 +1313,9 @@
         <div class="card">
           <h3><span class="icon">🔢</span> ¿Qué es la Programación Entera?</h3>
           <p>
-            La Programación Entera (PE) es una extensión de la Programación Lineal en la que se exige
-            que algunas o todas las variables de decisión tomen valores enteros (sin decimales). Esta
-            condición adicional responde a la naturaleza discreta de muchos problemas reales: no se
-            pueden producir 2.7 vehículos, contratar 5.3 personas ni abrir 0.8 sucursales.
+            Es básicamente lo mismo que la Programación Lineal, pero con la restricción de que
+            <strong>las variables tienen que ser números enteros</strong>. Tiene sentido en la vida real
+            porque no podés producir 2.7 camiones ni contratar 5.3 personas; las cosas son completas o no son.
           </p>
           <div class="concept-grid" style="margin-top:14px">
             <div class="concept-card">
@@ -1354,59 +1338,53 @@
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚠️</span> ¿Por qué no basta con redondear la solución LP?</h3>
+          <h3><span class="icon">⚠️</span> ¿Por qué no basta con redondear?</h3>
           <p>
-            Una primera intuición es resolver el problema como PL (ignorando la restricción entera)
-            y redondear el resultado. Este enfoque es incorrecto por dos razones fundamentales:
+            Puede parecer lógico resolver como PL normal y después redondear el resultado,
+            pero esto no siempre funciona:
           </p>
           <ul style="margin-top:10px">
-            <li><strong>Viola restricciones:</strong> redondear hacia arriba puede exceder la capacidad disponible y volver la solución infactible.</li>
-            <li><strong>Es subóptima:</strong> redondear hacia abajo conserva la factibilidad pero puede quedar lejos del óptimo entero real.</li>
+            <li><strong>Redondear hacia arriba</strong> puede violar las restricciones y hacer la solución imposible.</li>
+            <li><strong>Redondear hacia abajo</strong> da una solución válida pero puede estar lejos del óptimo real.</li>
           </ul>
           <div class="callout" style="margin-top:14px">
-            La región factible de un problema entero es un subconjunto discreto (puntos aislados en
-            la cuadrícula) dentro de la región convexa continua. El óptimo entero puede estar en el
-            interior de esa región, no en un vértice, y encontrarlo requiere métodos específicos.
+            En la Programación Entera los puntos válidos son solo los enteros dentro de la región factible,
+            no todos los puntos del polígono. Por eso se necesitan métodos específicos para encontrar el óptimo.
           </div>
         </div>
 
         <div class="card">
           <h3><span class="icon">🌳</span> Método de Ramificación y Acotamiento (Branch &amp; Bound)</h3>
           <p>
-            Es el algoritmo más general para resolver problemas de PE. Realiza una exploración
-            inteligente del árbol de subproblemas:
+            Es el método que se usa para resolver problemas de Programación Entera de forma sistemática:
           </p>
           <ol style="margin-top:10px">
-            <li><strong>Relajar:</strong> ignorar temporalmente la restricción entera y resolver como PL.</li>
-            <li><strong>Verificar:</strong> si la solución LP ya es entera en todas las variables requeridas → es el óptimo ✔.</li>
-            <li><strong>Ramificar:</strong> si alguna variable xᵢ* resulta fraccionaria (ej. xᵢ* = 4.3), crear dos subproblemas: xᵢ ≤ 4 y xᵢ ≥ 5.</li>
-            <li><strong>Acotar:</strong> la cota superior de cada subproblema es el valor de su relajación LP. Ramas cuya cota no supere la mejor solución entera encontrada se <strong>podan</strong>.</li>
-            <li><strong>Repetir</strong> hasta que todas las ramas estén resueltas o podadas.</li>
+            <li><strong>Relajar:</strong> resolver primero como PL normal, ignorando la restricción entera.</li>
+            <li><strong>Verificar:</strong> si la solución ya tiene todos los valores enteros, es el óptimo ✔.</li>
+            <li><strong>Ramificar:</strong> si alguna variable salió con decimal (ej. 4.3), se crean dos subproblemas: x ≤ 4 y x ≥ 5.</li>
+            <li><strong>Acotar:</strong> las ramas que no puedan mejorar la mejor solución entera encontrada se descartan.</li>
+            <li><strong>Repetir</strong> hasta que todas las ramas estén resueltas.</li>
           </ol>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📐</span> Enfoque Gráfico para Dos Variables</h3>
+          <h3><span class="icon">📐</span> Método Gráfico para Dos Variables</h3>
           <p>
-            Cuando el problema tiene dos variables enteras se puede visualizar la solución graficando
-            la región factible y examinando los <strong>puntos de la cuadrícula entera</strong>
-            (lattice points) que queden dentro de esa región.
+            Cuando el problema tiene dos variables, se puede resolver gráficamente buscando los
+            <strong>puntos enteros</strong> dentro de la región factible.
           </p>
           <ol style="margin-top:10px">
-            <li>Trazar las rectas frontera de cada restricción.</li>
-            <li>Identificar la región factible continua (polígono).</li>
-            <li>Calcular los vértices del polígono (intersecciones de pares de restricciones).</li>
-            <li>Si los vértices son enteros, evaluar Z en cada uno y elegir el mayor (Máx) o menor (Mín).</li>
-            <li>Si el vértice óptimo no es entero, buscar el punto de la cuadrícula más cercano dentro de la región que mejore Z.</li>
+            <li>Dibujar las rectas de cada restricción y marcar la región factible.</li>
+            <li>Calcular los vértices del polígono (intersecciones de restricciones).</li>
+            <li>Si los vértices son enteros, evaluar Z en cada uno y elegir el mejor.</li>
+            <li>Si el vértice óptimo no es entero, buscar el punto entero más cercano dentro de la región que dé el mejor Z.</li>
           </ol>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> La Programación Entera transforma un modelo continuo
-          en un problema discreto. La clave está en no caer en la trampa del redondeo intuitivo y
-          aplicar métodos formales como Branch &amp; Bound o el análisis gráfico de puntos enteros.
-          Cuando el óptimo de la relajación LP ya es entero, automáticamente es también el óptimo
-          de la PE, sin necesidad de pasos adicionales.
+          <strong>En resumen:</strong> La Programación Entera agrega la condición de que las variables sean números enteros.
+          El error más común es pensar que basta con redondear la solución de la PL normal; no es así.
+          Hay que aplicar Branch &amp; Bound o el método gráfico para encontrar el verdadero óptimo entero.
         </div>
 
       </div><!-- /t21-resumen -->
@@ -1603,35 +1581,33 @@
       <div id="t22-resumen" class="tab-panel active">
 
         <div class="card">
-          <h3><span class="icon">🎯</span> La Filosofía de Herbert Simon: Más Allá del Óptimo Único</h3>
+          <h3><span class="icon">🎯</span> ¿Qué es la Programación por Metas?</h3>
           <p>
-            Herbert Simon (Premio Nobel de Economía, 1978) cuestionó el paradigma de la optimización
-            clásica. En la práctica, las organizaciones no buscan maximizar una sola función objetivo:
-            enfrentan múltiples metas <em>conflictivas</em> con diferentes niveles de importancia.
+            En la vida real las empresas no tienen un solo objetivo: quieren vender más, gastar menos,
+            cumplir cierta producción mínima, etc. El problema es que no siempre se pueden cumplir
+            todas esas metas al mismo tiempo.
           </p>
           <p style="margin-top:10px">
-            Su concepto de <strong>satisficing</strong> (satisfacer suficientemente) propone encontrar
-            la mejor solución bajo un orden de prioridades: satisfacer primero la meta más crítica,
-            luego la segunda y así sucesivamente, aceptando que metas de menor prioridad pueden no
-            cumplirse perfectamente si entran en conflicto con las superiores.
+            La Programación por Metas resuelve esto estableciendo <strong>prioridades</strong>:
+            primero se trata de cumplir la meta más importante, luego la segunda, y así.
+            Si hay conflicto entre metas, siempre gana la de mayor prioridad.
           </p>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📐</span> Variables de Desviación: El Corazón del Modelo</h3>
-          <p>Para cada meta <em>i</em> con valor objetivo Rᵢ se definen dos variables de desviación:</p>
+          <h3><span class="icon">📐</span> Variables de Desviación</h3>
+          <p>Para cada meta definimos dos variables que miden qué tan lejos estamos de cumplirla:</p>
           <div class="formula-box" style="margin-top:12px">
             <strong>dᵢ⁻</strong> = desviación negativa (faltante): cuánto queda por debajo de la meta Rᵢ<br>
             <strong>dᵢ⁺</strong> = desviación positiva (exceso): cuánto se supera la meta Rᵢ
           </div>
-          <p style="margin-top:12px">La <strong>ecuación de meta</strong> transforma cada restricción en una igualdad exacta:</p>
+          <p style="margin-top:12px">Cada meta se escribe como una ecuación:</p>
           <div class="formula-box">
-            [contribución de las variables de decisión] + dᵢ⁻ − dᵢ⁺ = Rᵢ
+            [lo que producen las variables] + dᵢ⁻ − dᵢ⁺ = meta Rᵢ
           </div>
           <p style="margin-top:10px">
-            En la solución óptima siempre ocurre la <strong>complementariedad</strong>: al menos una
-            de dᵢ⁻ y dᵢ⁺ será cero (no es posible quedar simultáneamente por debajo y por encima de
-            la misma meta).
+            En la solución siempre una de las dos será cero: no podés estar por debajo y por encima
+            de la meta al mismo tiempo.
           </p>
         </div>
 
@@ -1672,29 +1648,27 @@
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚖️</span> Función Objetivo Lexicográfica</h3>
+          <h3><span class="icon">⚖️</span> Cómo se ordenan las prioridades</h3>
           <p>
-            La función objetivo de la PM es <strong>lexicográfica</strong>: las prioridades son
-            inconmensurables, no compensables entre sí.
+            La función objetivo minimiza las desviaciones en orden de prioridad. Lo importante es que
+            <strong>las prioridades no se pueden compensar entre sí</strong>: no importa cuánto mejores
+            la meta P2, eso nunca justifica empeorar la meta P1.
           </p>
           <div class="formula-box" style="margin-top:12px">
             <strong>Min Z = P1(desviación₁) + P2(desviación₂) + P3(desviación₃)</strong>
           </div>
-          <p style="margin-top:12px">La jerarquía funciona en cascada:</p>
+          <p style="margin-top:12px">Se resuelve en cascada:</p>
           <ol style="margin-top:8px">
-            <li>Primero se minimiza la desviación de <strong>P1</strong> sin importar el resto.</li>
-            <li>Luego, manteniendo P1 satisfecha, se minimiza la desviación de <strong>P2</strong>.</li>
-            <li>Por último, sin violar P1 ni P2, se minimiza la desviación de <strong>P3</strong>.</li>
+            <li>Primero se minimiza la desviación de <strong>P1</strong> sin importar las demás.</li>
+            <li>Con P1 ya satisfecha, se minimiza <strong>P2</strong>.</li>
+            <li>Con P1 y P2 satisfechas, se minimiza <strong>P3</strong>.</li>
           </ol>
-          <p style="margin-top:10px">Una unidad de desviación en P1 siempre supera en gravedad a cualquier cantidad de desviación en P2 o P3.</p>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> La Programación por Metas es el puente entre la
-          optimización matemática y la realidad de las organizaciones. Al introducir variables de
-          desviación y una jerarquía de prioridades, permite modelar situaciones donde no existe un
-          único criterio de éxito. La solución no es el mejor escenario teórico, sino el mejor
-          escenario alcanzable dado el orden de importancia de las metas.
+          <strong>En resumen:</strong> La Programación por Metas es más realista que otros métodos porque
+          reconoce que en las empresas hay varias metas a la vez y algunas son más importantes que otras.
+          No siempre se llega al resultado perfecto, pero sí al mejor posible dado el orden de prioridades.
         </div>
 
       </div><!-- /t22-resumen -->
@@ -1912,14 +1886,13 @@
         <div class="card">
           <h3><span class="icon">📈</span> ¿Qué es la Programación No Lineal?</h3>
           <p>
-            Un modelo de Programación No Lineal (PNL) es aquel donde la función objetivo o al menos
-            una restricción contiene términos no lineales: cuadráticos (x²), productos cruzados (xy),
-            funciones exponenciales, logarítmicas o de otro tipo.
+            A diferencia de la PL donde todo es lineal (rectas), en la PNL la función objetivo o
+            alguna restricción tiene términos como x², lo que hace que la función sea una curva.
           </p>
           <p style="margin-top:10px">
-            Este fenómeno surge naturalmente cuando los mercados presentan <strong>rendimientos
-            decrecientes</strong>: al aumentar la producción, el precio cae y el costo marginal
-            sube. El beneficio ya no crece de forma constante, sino en forma de parábola.
+            Esto pasa en la realidad cuando al producir más, el precio baja y las ganancias no crecen
+            de forma constante, sino que forman una <strong>parábola</strong>. En algún punto producir más
+            deja de ser rentable.
           </p>
           <div class="formula-box" style="margin-top:12px">
             <strong>Ejemplo:</strong> Si el ingreso de un bien es (precio − cantidad) × cantidad = (40 − x)x<br>
@@ -1931,71 +1904,68 @@
 
         <div class="card">
           <h3><span class="icon">🗻</span> Óptimos Locales vs. Óptimos Globales</h3>
-          <p>En la PL el óptimo siempre está en un vértice y es único. La PNL rompe esta garantía:</p>
+          <p>En la PL el óptimo siempre está en un vértice. En la PNL eso ya no se cumple:</p>
           <div class="concept-grid" style="margin-top:12px">
             <div class="concept-card">
               <h4>Óptimo Local</h4>
-              <p>Punto mejor que todos sus vecinos inmediatos, pero puede existir otro punto aún mejor en otra zona de la región factible.</p>
+              <p>Es un punto mejor que sus vecinos inmediatos, pero podría haber otro punto mejor en otra parte de la región.</p>
             </div>
             <div class="concept-card">
               <h4>Óptimo Global</h4>
-              <p>El mejor punto de toda la región factible. En funciones cóncavas (como −x²), cualquier óptimo local también es global.</p>
+              <p>El mejor punto de toda la región. Si la función es cóncava (como −x²), el óptimo local también es el global.</p>
             </div>
             <div class="concept-card">
-              <h4>Interior de la región</h4>
-              <p>A diferencia de la PL, el óptimo puede estar dentro de la región factible (no en un vértice), donde el gradiente se anula.</p>
+              <h4>Dentro de la región</h4>
+              <p>A diferencia de la PL, el óptimo puede estar en el interior de la región factible, no necesariamente en un vértice.</p>
             </div>
             <div class="concept-card">
-              <h4>Función cóncava (Máx)</h4>
-              <p>La segunda derivada negativa garantiza que el punto crítico encontrado es un máximo global, no solo local.</p>
+              <h4>Segunda derivada negativa</h4>
+              <p>Si la segunda derivada es negativa, el punto crítico es un máximo. Si es positiva, es un mínimo.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">∂</span> Condición de Primer Orden: Derivadas Parciales</h3>
+          <h3><span class="icon">∂</span> Cómo se resuelve: Derivadas Parciales</h3>
           <p>
-            Para encontrar el punto crítico (candidato a óptimo) de una función multivariable
-            cuando ninguna restricción está activa, se igualan a cero todas las derivadas parciales:
+            Para encontrar el punto óptimo derivamos la función respecto a cada variable e igualamos a cero.
+            Esas ecuaciones nos dan los valores de x₁ y x₂ que optimizan la función.
           </p>
           <div class="formula-box" style="margin-top:12px">
-            <strong>∂Z/∂x₁ = 0</strong>  →  despeja x₁*<br>
-            <strong>∂Z/∂x₂ = 0</strong>  →  despeja x₂*<br><br>
-            Si el punto (x₁*, x₂*) satisface todas las restricciones, es el óptimo del problema completo.
+            <strong>∂Z/∂x₁ = 0</strong>  →  se despeja x₁<br>
+            <strong>∂Z/∂x₂ = 0</strong>  →  se despeja x₂<br><br>
+            Si ese punto cumple todas las restricciones, es la solución óptima.
           </div>
           <p style="margin-top:10px">
-            En funciones cuadráticas separables (sin términos xy cruzados), cada ecuación tiene
-            solo una variable y se resuelve de forma inmediata e independiente.
+            Cuando la función no tiene términos cruzados (xy), cada ecuación tiene solo una variable
+            y se resuelve directo.
           </p>
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚙️</span> Condiciones KKT y Herramientas Computacionales</h3>
+          <h3><span class="icon">⚙️</span> Herramientas para resolverla</h3>
           <div class="concept-grid">
             <div class="concept-card">
-              <h4>Condiciones KKT (Karush-Kuhn-Tucker)</h4>
+              <h4>Condiciones KKT</h4>
               <p>
-                Condiciones necesarias de optimalidad para PNL con restricciones activas. Generalizan
-                el método de multiplicadores de Lagrange: el gradiente de Z debe ser combinación
-                lineal (con pesos no negativos) de los gradientes de las restricciones activas.
+                Son las condiciones necesarias para que un punto sea óptimo cuando hay restricciones activas.
+                Se usan cuando el punto crítico está en el borde de la región factible.
               </p>
             </div>
             <div class="concept-card">
-              <h4>GRG Nonlinear (Excel Solver)</h4>
+              <h4>Excel Solver (GRG Nonlinear)</h4>
               <p>
-                Algoritmo GRG (Gradiente Reducido Generalizado) incluido en Excel. Encuentra óptimos
-                locales desde un punto inicial. Para buscar el global se recomienda probar múltiples
-                puntos de inicio (opción "Multistart").
+                En la práctica se usa el Solver de Excel con el método GRG. Encuentra el óptimo local
+                desde el punto inicial que le demos. Para buscar el global conviene usar la opción "Multistart".
               </p>
             </div>
           </div>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> La PNL captura fenómenos económicos reales como
-          precios variables y costos marginales crecientes. Su resolución requiere derivadas parciales
-          en lugar del método simplex. Cuando las restricciones no están activas en el punto crítico,
-          ese punto es directamente la solución óptima del problema completo con restricciones.
+          <strong>En resumen:</strong> La PNL es útil cuando la función objetivo o las restricciones
+          no son rectas. Se resuelve con derivadas parciales en lugar del método simplex. Si el punto
+          crítico que encontramos cumple todas las restricciones, ese es directamente el óptimo del problema.
         </div>
 
       </div><!-- /t23-resumen -->
@@ -2189,57 +2159,45 @@
         <div class="card">
           <h3><span class="icon">🎲</span> ¿Qué es la Simulación Monte Carlo?</h3>
           <p>
-            La Simulación Monte Carlo (SMC) es una técnica estadística que usa <strong>números
-            aleatorios</strong> para imitar el comportamiento probabilístico de un sistema real.
-            Su nombre proviene del famoso casino de Mónaco, evocando la aleatoriedad inherente
-            al juego de azar.
+            Es un método que usa <strong>números aleatorios</strong> para simular situaciones que tienen azar,
+            como la demanda diaria de un producto o el tiempo de inspección de un contenedor.
+            La idea es correr la simulación varias veces y ver qué pasa en promedio.
           </p>
           <p style="margin-top:10px">
-            A diferencia de los modelos determinísticos (PL, PE, PNL) que buscan una solución
-            óptima exacta, la SMC acepta que el sistema tiene <strong>variabilidad intrínseca</strong>
-            que no puede eliminarse: los tiempos de servicio fluctúan, la demanda varía día a día,
-            los equipos fallan en momentos impredecibles. El objetivo es entender estadísticamente
-            ese comportamiento para tomar mejores decisiones.
+            A diferencia de los métodos anteriores (PL, PE, PNL), aquí no buscamos el óptimo exacto.
+            Lo que queremos es entender cómo se comporta un sistema con variabilidad para tomar mejores decisiones.
           </p>
           <div class="concept-grid" style="margin-top:14px">
             <div class="concept-card">
               <h4>Modelos Determinísticos</h4>
-              <p>Producen siempre el mismo resultado ante los mismos datos. Ejemplo: calcular el costo de envío con rutas y tarifas fijas.</p>
+              <p>Con los mismos datos siempre dan el mismo resultado. Por ejemplo, calcular el costo de envío con tarifas fijas.</p>
             </div>
             <div class="concept-card">
               <h4>Modelos Estocásticos (SMC)</h4>
-              <p>Incorporan variables aleatorias. Cada corrida produce un resultado diferente. El análisis es sobre la distribución de resultados posibles.</p>
+              <p>Incluyen aleatoriedad. Cada corrida puede dar un resultado distinto. Se analiza la distribución de esos resultados.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📋</span> Metodología en 5 Pasos</h3>
+          <h3><span class="icon">📋</span> Pasos para aplicar Monte Carlo</h3>
           <ol style="margin-top:10px">
             <li style="margin-bottom:12px">
-              <strong>Distribución de probabilidad empírica:</strong> a partir del historial de datos
-              observados, calcular la probabilidad individual de cada valor:<br>
+              <strong>Distribución de probabilidad empírica:</strong> con datos históricos, calcular la probabilidad de cada valor:<br>
               <span style="font-family:monospace; background:var(--green-pale); padding:2px 8px; border-radius:4px; display:inline-block; margin-top:4px">P(x) = frecuencia observada / total de observaciones</span>
             </li>
             <li style="margin-bottom:12px">
-              <strong>Probabilidad acumulada y rangos de asignación:</strong> calcular la probabilidad
-              acumulada sumando progresivamente. Asignar a cada valor un rango de números del 1 al 100
-              proporcional a su probabilidad (rango de longitud = P(x) × 100).
+              <strong>Probabilidad acumulada y rangos:</strong> sumar las probabilidades progresivamente y asignar a cada valor un rango de números del 1 al 100 (la longitud del rango = P(x) × 100).
             </li>
             <li style="margin-bottom:12px">
-              <strong>Valor Esperado Teórico:</strong> calcular el promedio teórico bajo la distribución
-              de probabilidad empírica:<br>
+              <strong>Valor Esperado teórico:</strong> calcular cuánto esperamos en promedio:<br>
               <span style="font-family:monospace; background:var(--green-pale); padding:2px 8px; border-radius:4px; display:inline-block; margin-top:4px">E(X) = Σ [ x · P(x) ]</span>
             </li>
             <li style="margin-bottom:12px">
-              <strong>Corrida de simulación:</strong> para cada número aleatorio (RN) generado, buscar
-              en qué rango cae y asignar el valor de x correspondiente. Repetir para los n eventos
-              que se desea simular.
+              <strong>Corrida de simulación:</strong> para cada número aleatorio generado, ver en qué rango cae y asignar el valor de x que le corresponde.
             </li>
             <li>
-              <strong>Consolidación estadística:</strong> calcular la frecuencia ponderada total
-              (Σ valor × ocurrencias) y el promedio simulado (Total / n). Comparar con E(X) y
-              extraer conclusiones gerenciales.
+              <strong>Análisis del resultado:</strong> calcular el promedio simulado (total / n) y compararlo con el E(X) teórico.
             </li>
           </ol>
         </div>
@@ -2248,31 +2206,31 @@
           <h3><span class="icon">🔑</span> Conceptos Clave</h3>
           <div class="tbl-wrap">
             <table>
-              <thead><tr><th>Concepto</th><th>Definición</th></tr></thead>
+              <thead><tr><th>Concepto</th><th>Qué es</th></tr></thead>
               <tbody>
                 <tr>
                   <td class="origin">Número aleatorio (RN)</td>
-                  <td>Entero del 1 al 100 generado de forma equiprobable. Cada valor tiene exactamente 1% de probabilidad de ocurrir.</td>
+                  <td>Número del 1 al 100 con la misma probabilidad de salir. Se usa para decidir qué valor simular en cada corrida.</td>
                 </tr>
                 <tr>
                   <td class="origin">Rango de asignación</td>
-                  <td>Intervalo [a, b] que corresponde a un valor de x. Su longitud es P(x)×100. Si RN cae dentro del rango, se simula ese valor.</td>
+                  <td>Intervalo [a, b] que corresponde a un valor de x. Si el RN cae en ese rango, se simula ese valor.</td>
                 </tr>
                 <tr>
                   <td class="origin">Distribución empírica</td>
-                  <td>Distribución de probabilidad construida a partir de datos históricos reales, no de una fórmula teórica (normal, Poisson, etc.).</td>
+                  <td>Probabilidades calculadas desde datos reales, no desde fórmulas como la distribución normal.</td>
                 </tr>
                 <tr>
                   <td class="origin">E(X) — Valor Esperado</td>
-                  <td>Promedio teórico de la variable aleatoria. Con suficientes corridas, el promedio simulado converge a E(X) (Ley de Grandes Números).</td>
+                  <td>El promedio teórico. Con muchas corridas, el promedio simulado se acerca a este valor (Ley de Grandes Números).</td>
                 </tr>
                 <tr>
                   <td class="origin">Frecuencia ponderada</td>
-                  <td>Suma total acumulada: Σ (valor × veces que ocurrió en la simulación). Dividida entre n da el promedio simulado.</td>
+                  <td>Suma de (valor × veces que ocurrió). Dividida entre n da el promedio de la simulación.</td>
                 </tr>
                 <tr>
-                  <td class="origin">Convergencia (n → ∞)</td>
-                  <td>Con solo 10 corridas el promedio simulado puede diferir de E(X). Al aumentar n, la diferencia tiende a cero.</td>
+                  <td class="origin">Convergencia</td>
+                  <td>Con pocas corridas (ej. 10) el promedio puede variar bastante. Con más corridas se acerca más al valor esperado real.</td>
                 </tr>
               </tbody>
             </table>
@@ -2280,33 +2238,32 @@
         </div>
 
         <div class="card">
-          <h3><span class="icon">🏭</span> Aplicaciones en Gestión Operativa</h3>
+          <h3><span class="icon">🏭</span> ¿Para qué sirve?</h3>
           <div class="concept-grid">
             <div class="concept-card">
               <h4>Problemas de Colas</h4>
-              <p>Simular tiempos de servicio variables para dimensionar el número de servidores, estimar tiempos de espera y detectar cuellos de botella.</p>
+              <p>Simular tiempos de atención para saber cuántos servidores hacen falta o cuánto tiempo esperan los clientes.</p>
             </div>
             <div class="concept-card">
               <h4>Control de Inventarios</h4>
-              <p>Modelar demanda estocástica para determinar el stock de seguridad óptimo y evitar tanto el desabastecimiento como el exceso de inventario.</p>
+              <p>Modelar la demanda cuando varía para saber qué stock mantener sin quedarse sin producto ni acumular de más.</p>
             </div>
             <div class="concept-card">
-              <h4>Mantenimiento Preventivo</h4>
-              <p>Simular vida útil de equipos para planificar intervenciones preventivas antes de que ocurran fallas que paren la producción.</p>
+              <h4>Mantenimiento</h4>
+              <p>Simular cuándo fallan los equipos para planificar mantenimiento preventivo antes de que paren la producción.</p>
             </div>
             <div class="concept-card">
-              <h4>Finanzas y Proyectos</h4>
-              <p>Estimar distribuciones de VPN, TIR o costos de proyectos bajo incertidumbre, complementando el análisis de sensibilidad tradicional.</p>
+              <h4>Finanzas</h4>
+              <p>Estimar rangos de VPN o costos cuando hay incertidumbre, para complementar el análisis de sensibilidad.</p>
             </div>
           </div>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> La Simulación Monte Carlo no reemplaza los métodos
-          de optimización: los complementa. Donde la PL garantiza el mejor escenario posible bajo
-          supuestos determinísticos, la SMC revela cómo se comporta el sistema en la realidad,
-          con toda su variabilidad. Una decisión verdaderamente robusta combina ambas perspectivas:
-          ¿qué es óptimo en teoría? y ¿qué ocurre en la práctica cuando los datos fluctúan?
+          <strong>En resumen:</strong> Monte Carlo no busca el resultado óptimo como la PL, sino entender
+          cómo se comporta un sistema con variabilidad. Se construye una tabla de probabilidades con datos
+          históricos, se asignan rangos y se simula con números aleatorios. El promedio simulado debería
+          acercarse al valor esperado teórico.
         </div>
 
       </div><!-- /t4-resumen -->
@@ -2716,81 +2673,74 @@
         <div class="card">
           <h3><span class="icon">🔗</span> ¿Qué es una Cadena de Markov?</h3>
           <p>
-            Una cadena de Markov es un modelo probabilístico que describe la evolución de un sistema
-            entre un conjunto finito de <strong>estados</strong> a lo largo del tiempo. Su característica
-            fundamental es la <strong>propiedad de Markov</strong> (o propiedad sin memoria): el estado
-            futuro del sistema depende <em>únicamente</em> del estado presente, no del historial de
-            estados anteriores.
+            Es un modelo que nos permite predecir cómo va a cambiar algo con el tiempo, basándose
+            <em>solo en el estado actual</em>. Por ejemplo: si hoy un cliente compra en Maxi Palí,
+            ¿qué probabilidad hay de que el año siguiente siga ahí o se cambie a Megasuper?
           </p>
           <div class="formula-box" style="margin-top:12px">
-            <strong>Propiedad de Markov:</strong><br>
-            P(estado futuro | todos los estados pasados) = P(estado futuro | estado actual)
+            <strong>Lo clave:</strong> el estado futuro solo depende del presente, no de lo que pasó antes.
           </div>
           <p style="margin-top:12px">
-            Esto permite modelar fenómenos como la lealtad de clientes, el cambio de proveedor,
-            la falla de equipos o el comportamiento de inventarios, siempre que las transiciones
-            entre estados sean estables en el tiempo.
+            Esto lo hace útil para modelar lealtad de clientes, cambios de proveedor,
+            fallas de equipos o cualquier sistema donde las probabilidades de transición se mantienen
+            estables en el tiempo.
           </p>
         </div>
 
         <div class="card">
-          <h3><span class="icon">🧩</span> Elementos del Modelo</h3>
+          <h3><span class="icon">🧩</span> Piezas del modelo</h3>
           <div class="concept-grid">
             <div class="concept-card">
-              <h4>Estados del sistema</h4>
-              <p>Conjunto finito de situaciones mutuamente excluyentes en que puede encontrarse el sistema. Ejemplo: clientes de Maxi Palí, Megasuper o Locales.</p>
+              <h4>Estados</h4>
+              <p>Las posibles situaciones en que puede estar el sistema. Ejemplo: cliente en Maxi Palí, en Megasuper o en Locales. Son mutuamente excluyentes.</p>
             </div>
             <div class="concept-card">
               <h4>Vector de estado π(n)</h4>
-              <p>Fila de probabilidades (o participaciones) que indica la distribución del sistema en el período n. La suma de sus componentes siempre es 1.</p>
+              <p>Indica cómo está distribuido el sistema en el período n. La suma siempre da 1 (100%).</p>
             </div>
             <div class="concept-card">
               <h4>Matriz de transición P</h4>
-              <p>Matriz cuadrada donde p<sub>ij</sub> es la probabilidad de pasar del estado i al estado j en un período. Cada fila suma exactamente 1 (matriz estocástica).</p>
+              <p>Cada celda p<sub>ij</sub> dice qué fracción de quienes están en el estado i van a pasar al estado j. Cada fila suma 1.</p>
             </div>
             <div class="concept-card">
-              <h4>Período (n)</h4>
-              <p>Unidad de tiempo entre una observación y la siguiente. Puede ser un mes, trimestre, año, etc. El modelo es discreto: avanza de período en período.</p>
+              <h4>Período</h4>
+              <p>La unidad de tiempo del modelo: puede ser un mes, un año, etc. Se avanza de período en período.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📐</span> Fórmulas Fundamentales</h3>
+          <h3><span class="icon">📐</span> Fórmulas que se usan</h3>
 
-          <p style="margin-bottom:10px"><strong>1. Pronóstico de estado futuro:</strong></p>
+          <p style="margin-bottom:10px"><strong>1. Pronóstico al siguiente período:</strong></p>
           <div class="formula-box">
             π(n+1) = π(n) · P<br><br>
-            Donde π es un <em>vector fila</em> y P es la matriz de transición.<br>
-            Para n períodos adelante: π(n) = π(0) · Pⁿ
+            Para pronosticar n períodos adelante: π(n) = π(0) · Pⁿ
           </div>
 
-          <p style="margin-top:16px; margin-bottom:10px"><strong>2. Propiedades de la matriz estocástica:</strong></p>
+          <p style="margin-top:16px; margin-bottom:10px"><strong>2. La matriz de transición P cumple:</strong></p>
           <ul style="font-size:.88rem; line-height:1.7; padding-left:20px;">
-            <li>Todos los elementos p<sub>ij</sub> ≥ 0 (probabilidades no negativas)</li>
-            <li>Cada fila suma 1: Σ<sub>j</sub> p<sub>ij</sub> = 1</li>
-            <li>La diagonal p<sub>ii</sub> representa la <em>probabilidad de permanencia</em> (lealtad)</li>
+            <li>Todos los valores son ≥ 0 (son probabilidades)</li>
+            <li>Cada fila suma exactamente 1</li>
+            <li>La diagonal p<sub>ii</sub> indica qué porcentaje se queda en el mismo estado (lealtad)</li>
           </ul>
 
-          <p style="margin-top:16px; margin-bottom:10px"><strong>3. Estado estable (distribución estacionaria π*):</strong></p>
+          <p style="margin-top:16px; margin-bottom:10px"><strong>3. Estado estable (largo plazo):</strong></p>
           <div class="formula-box">
             π* = π* · P  y  Σ πᵢ* = 1<br><br>
-            El sistema converge a π* independientemente del estado inicial π(0),<br>
-            siempre que la cadena sea ergódica (todos los estados son alcanzables).
+            Con suficientes períodos, el sistema converge a π* sin importar el estado inicial.
           </div>
           <p style="margin-top:10px; font-size:.88rem">
-            Para resolver π*: se reorganizan las ecuaciones π* = π* · P en la forma
-            <strong>Ax = 0</strong>, se reemplaza una de las ecuaciones por la condición
-            Σπᵢ* = 1, y se resuelve el sistema 3×3 resultante.
+            Para encontrar π* se reorganizan las ecuaciones en forma de sistema y se resuelve
+            con la condición de que todo sume 1.
           </p>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📊</span> Lectura de la Matriz de Transición</h3>
+          <h3><span class="icon">📊</span> Cómo leer la Matriz de Transición</h3>
           <p style="margin-bottom:10px">
-            Cada <strong>fila</strong> de P corresponde al estado de origen; cada <strong>columna</strong> corresponde
-            al estado destino. La posición (i, j) indica la fracción de quienes estaban en i que estarán en j al
-            siguiente período.
+            Cada <strong>fila</strong> es el estado de origen, cada <strong>columna</strong> es el estado destino.
+            La posición (i, j) dice qué fracción de quienes estaban en i van a estar en j el próximo período.
           </p>
           <div class="tbl-wrap">
             <table>
@@ -2802,19 +2752,19 @@
               <tbody>
                 <tr>
                   <td class="origin">Estado A</td>
-                  <td class="highlight">p<sub>AA</sub> (permanencia)</td>
+                  <td class="highlight">p<sub>AA</sub> (se quedan)</td>
                   <td>p<sub>AB</sub></td><td>p<sub>AC</sub></td><td class="origin">1.00</td>
                 </tr>
                 <tr>
                   <td class="origin">Estado B</td>
                   <td>p<sub>BA</sub></td>
-                  <td class="highlight">p<sub>BB</sub> (permanencia)</td>
+                  <td class="highlight">p<sub>BB</sub> (se quedan)</td>
                   <td>p<sub>BC</sub></td><td class="origin">1.00</td>
                 </tr>
                 <tr>
                   <td class="origin">Estado C</td>
                   <td>p<sub>CA</sub></td><td>p<sub>CB</sub></td>
-                  <td class="highlight">p<sub>CC</sub> (permanencia)</td>
+                  <td class="highlight">p<sub>CC</sub> (se quedan)</td>
                   <td class="origin">1.00</td>
                 </tr>
               </tbody>
@@ -2823,33 +2773,32 @@
         </div>
 
         <div class="card">
-          <h3><span class="icon">🏭</span> Aplicaciones Empresariales</h3>
+          <h3><span class="icon">🏭</span> ¿Para qué se usa?</h3>
           <div class="concept-grid">
             <div class="concept-card">
               <h4>Participación de mercado</h4>
-              <p>Modelar la lealtad y el cambio de marca entre competidores para pronosticar cuota de mercado futura y estado de equilibrio.</p>
+              <p>Pronosticar cómo se va a repartir el mercado entre competidores en los próximos períodos y hacia dónde converge en el largo plazo.</p>
             </div>
             <div class="concept-card">
-              <h4>Análisis de crédito</h4>
-              <p>Clasificar cuentas en estados (al día, mora 30, mora 60, incobrable) y estimar la evolución de la cartera de crédito.</p>
+              <h4>Cartera de crédito</h4>
+              <p>Ver cómo evolucionan las cuentas entre estados como "al día", "mora 30 días", "incobrable", etc.</p>
             </div>
             <div class="concept-card">
-              <h4>Mantenimiento y confiabilidad</h4>
-              <p>Modelar ciclos de vida de equipos (operativo, degradado, en falla) para planificar mantenimiento preventivo óptimo.</p>
+              <h4>Mantenimiento</h4>
+              <p>Modelar el ciclo de vida de un equipo (operativo, degradado, en falla) para anticipar cuándo necesita mantenimiento.</p>
             </div>
             <div class="concept-card">
-              <h4>Comportamiento del consumidor</h4>
-              <p>Clasificar clientes en estados de ciclo de vida (nuevo, activo, inactivo, perdido) para dirigir campañas de retención.</p>
+              <h4>Clientes</h4>
+              <p>Clasificar clientes como activos, inactivos o perdidos y saber cuántos van a pasar de un estado a otro.</p>
             </div>
           </div>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> Las Cadenas de Markov permiten responder dos preguntas
-          gerenciales clave: (1) ¿Cómo estará distribuido mi mercado en n períodos?  →  se resuelve
-          con π(n) = π(0) · Pⁿ, y (2) ¿Hacia dónde converge el sistema en el largo plazo si nada cambia?
-          →  se resuelve con el estado estable π*. Este segundo resultado es estratégico: revela si la
-          tendencia actual favorece o perjudica a la organización, antes de que el impacto sea visible.
+          <strong>En resumen:</strong> Las Cadenas de Markov responden dos preguntas:
+          (1) ¿Cómo va a estar distribuido el sistema en n períodos? → con π(n) = π(0) · Pⁿ,
+          y (2) ¿A dónde converge en el largo plazo si nada cambia? → con el estado estable π*.
+          Este segundo resultado es el más útil porque adelanta tendencias antes de que sean visibles.
         </div>
 
       </div><!-- /t5-resumen -->
@@ -3180,103 +3129,100 @@
         <div class="card">
           <h3><span class="icon">📊</span> ¿Qué es el Control Estadístico de Procesos (CEP)?</h3>
           <p>
-            El CEP es una metodología que aplica técnicas estadísticas para <strong>monitorear y controlar
-            procesos</strong> en tiempo real. Su premisa fundamental: toda variación en la salida de un
-            proceso tiene una causa, y las causas se clasifican en dos tipos.
+            Es una forma de monitorear la calidad de un proceso usando estadística. La idea central es que
+            todo proceso tiene variación normal (llamada <strong>causas comunes</strong>) y a veces
+            ocurren cosas fuera de lo normal (<strong>causas especiales</strong>).
+            Los gráficos de control nos ayudan a detectar cuándo hay una causa especial para actuar a tiempo.
           </p>
           <div class="concept-grid" style="margin-top:14px">
             <div class="concept-card">
-              <h4>Causas comunes (aleatorias)</h4>
-              <p>Variación natural e inherente al proceso: pequeñas fluctuaciones de materiales, equipo, operadores. No se pueden eliminar individualmente; definen los límites del proceso.</p>
+              <h4>Causas comunes</h4>
+              <p>Variación normal del proceso: pequeñas diferencias en materiales, equipo u operadores. No se pueden eliminar; son parte natural del proceso.</p>
             </div>
             <div class="concept-card">
-              <h4>Causas especiales (asignables)</h4>
-              <p>Variación anormal originada por un evento identificable: falla de equipo, lote de material defectuoso, operador sin entrenamiento. Deben detectarse y eliminarse.</p>
+              <h4>Causas especiales</h4>
+              <p>Variación anormal por algo identificable: una falla, un lote defectuoso, un operario sin entrenamiento. Hay que detectarlas y eliminarlas.</p>
             </div>
           </div>
           <p style="margin-top:12px">
-            Un proceso <strong>bajo control estadístico</strong> solo presenta causas comunes: todos sus
-            puntos caen dentro de los límites de control. Un punto fuera de los límites indica una causa
-            especial que debe investigarse.
+            Un proceso <strong>bajo control</strong> solo tiene causas comunes: todos los puntos caen dentro
+            de los límites. Si algún punto sale, hay una causa especial que investigar.
           </p>
         </div>
 
         <div class="card">
-          <h3><span class="icon">📐</span> Estructura General de un Gráfico de Control</h3>
+          <h3><span class="icon">📐</span> Partes de un Gráfico de Control</h3>
           <p style="margin-bottom:10px">
-            Todo gráfico de control tiene tres líneas horizontales calculadas a partir de los datos históricos
-            del proceso, fijadas con un ancho de ±3 desviaciones estándar respecto a la línea central:
+            Todo gráfico tiene tres líneas calculadas con los datos históricos del proceso (±3 desviaciones estándar):
           </p>
           <div class="tbl-wrap">
             <table>
-              <thead><tr><th>Línea</th><th>Sigla</th><th>Significado</th></tr></thead>
+              <thead><tr><th>Línea</th><th>Sigla</th><th>Qué dice</th></tr></thead>
               <tbody>
-                <tr><td class="origin">Límite de Control Superior</td><td class="assigned">LCS</td><td>Frontera superior: si un punto lo supera, causa especial probable</td></tr>
-                <tr><td class="origin">Línea Central</td><td class="highlight">LC</td><td>Promedio del proceso (X̄̄, p̄, etc.) — estado "esperado"</td></tr>
-                <tr><td class="origin">Límite de Control Inferior</td><td class="assigned">LCI</td><td>Frontera inferior: caer por debajo también puede indicar problema</td></tr>
+                <tr><td class="origin">Límite de Control Superior</td><td class="assigned">LCS</td><td>Si un punto lo supera, probablemente hay una causa especial</td></tr>
+                <tr><td class="origin">Línea Central</td><td class="highlight">LC</td><td>El promedio del proceso en condiciones normales</td></tr>
+                <tr><td class="origin">Límite de Control Inferior</td><td class="assigned">LCI</td><td>Caer por debajo también puede ser señal de algo inusual</td></tr>
               </tbody>
             </table>
           </div>
           <div class="formula-box" style="margin-top:10px">
-            LCS = Estadístico + 3σ<sub>estadístico</sub><br>
-            LCI = Estadístico − 3σ<sub>estadístico</sub>
+            LCS = Promedio + 3σ<br>
+            LCI = Promedio − 3σ
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">🔧</span> Tipos de Gráficos de Control</h3>
+          <h3><span class="icon">🔧</span> Tipos de Gráficos</h3>
           <div class="concept-grid">
             <div class="concept-card">
               <h4>Gráfico X̄ (medias)</h4>
-              <p>Monitorea si el <em>promedio</em> del proceso se mantiene estable. Detecta desplazamientos de la media. Se calcula: LCS/LCI = X̄̄ ± A₂ × R̄</p>
+              <p>Monitorea si el promedio del proceso se mantiene estable. Si la media sube o baja fuera de los límites, algo cambió. Se calcula: LCS/LCI = X̄̄ ± A₂ × R̄</p>
             </div>
             <div class="concept-card">
               <h4>Gráfico R (rangos)</h4>
-              <p>Monitorea si la <em>variabilidad</em> del proceso se mantiene estable. LCS<sub>R</sub> = D₄ × R̄, LCI<sub>R</sub> = D₃ × R̄. Se usa junto con X̄.</p>
+              <p>Monitorea la variabilidad dentro de cada muestra. Siempre se usa junto con el gráfico X̄. LCS<sub>R</sub> = D₄ × R̄, LCI<sub>R</sub> = D₃ × R̄.</p>
             </div>
             <div class="concept-card">
               <h4>Gráfico p (fracción defectuosa)</h4>
-              <p>Para variables de atributo (defectuoso/no defectuoso). LCS/LCI = p̄ ± 3√(p̄(1−p̄)/n). Requiere n constante.</p>
+              <p>Se usa cuando las unidades son "defectuosas o no". Por ejemplo: ¿cuántas soldaduras fallaron hoy? LCS/LCI = p̄ ± 3√(p̄(1−p̄)/n).</p>
             </div>
             <div class="concept-card">
-              <h4>Constantes según n</h4>
-              <p>A₂, D₃, D₄ dependen del tamaño de muestra n. Ejemplo: n=4 → A₂=0.729; n=5 → A₂=0.577; n=25 → A₂=0.153.</p>
+              <h4>Constantes A₂, D₃, D₄</h4>
+              <p>Dependen del tamaño de muestra n y están en tablas. Por ejemplo: n=4 → A₂=0.729; n=5 → A₂=0.577.</p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3><span class="icon">⚙️</span> Índices de Capacidad del Proceso: Cp y Cpk</h3>
+          <h3><span class="icon">⚙️</span> Índices Cp y Cpk</h3>
           <p style="margin-bottom:10px">
-            Los índices de capacidad miden si un proceso <em>en control estadístico</em> puede cumplir
-            las especificaciones del cliente. Requieren estimar σ̂ = R̄/d₂.
+            Una vez que el proceso está bajo control, estos índices miden si es capaz de cumplir
+            las especificaciones del cliente. Se estima σ como σ̂ = R̄/d₂.
           </p>
           <div class="formula-box">
-            <strong>Cp</strong> (capacidad potencial) = (LES − LIE) / (6σ̂)<br><br>
-            <strong>Cpk</strong> (capacidad real) = mín [ (LES − X̄̄)/(3σ̂) , (X̄̄ − LIE)/(3σ̂) ]
+            <strong>Cp</strong> = (LES − LIE) / (6σ̂) — mide si el proceso cabe dentro de las especificaciones<br><br>
+            <strong>Cpk</strong> = mín [ (LES − X̄̄)/(3σ̂) , (X̄̄ − LIE)/(3σ̂) ] — considera si el proceso está centrado
           </div>
           <div class="tbl-wrap" style="margin-top:12px">
             <table>
-              <thead><tr><th>Valor</th><th>Cp / Cpk</th><th>Interpretación</th></tr></thead>
+              <thead><tr><th>Valor</th><th>Resultado</th><th>Qué significa</th></tr></thead>
               <tbody>
-                <tr><td class="assigned">&lt; 1.00</td><td>Incapaz</td><td>El proceso produce defectos inevitablemente</td></tr>
-                <tr><td class="highlight">1.00 – 1.33</td><td>Marginalmente capaz</td><td>Proceso capaz pero sensible a variaciones</td></tr>
+                <tr><td class="assigned">&lt; 1.00</td><td>No capaz</td><td>El proceso va a generar defectos</td></tr>
+                <tr><td class="highlight">1.00 – 1.33</td><td>Apenas capaz</td><td>Cumple pero con poco margen</td></tr>
                 <tr><td class="origin">≥ 1.33</td><td>Capaz</td><td>Proceso robusto con margen de seguridad</td></tr>
               </tbody>
             </table>
           </div>
           <p style="font-size:.84rem; margin-top:8px">
-            Cuando <strong>Cpk &lt; Cp</strong>, el proceso no está centrado en el valor objetivo:
-            hay más riesgo de defectos en uno de los dos extremos de especificación.
+            Si <strong>Cpk &lt; Cp</strong>, el proceso no está centrado: hay más riesgo de defectos
+            en uno de los dos extremos.
           </p>
         </div>
 
         <div class="callout">
-          <strong>Síntesis conceptual:</strong> El CEP no inspecciona la calidad — la construye en el
-          proceso. Un gráfico de control que muestra puntos fuera de los límites no es una mala noticia:
-          es una señal de que el proceso está "hablando". Ignorar esa señal es lo que genera costos de
-          calidad. Responder a ella con corrección y análisis de causa raíz es exactamente lo que el
-          CEP busca facilitar.
+          <strong>En resumen:</strong> El CEP no revisa la calidad al final del proceso — la controla mientras
+          se produce. Un punto fuera de los límites no es un fracaso sino una señal: algo cambió en el proceso
+          y hay que investigarlo. Ignorarlo es lo que termina generando costos por defectos.
         </div>
 
       </div><!-- /t6-resumen -->
